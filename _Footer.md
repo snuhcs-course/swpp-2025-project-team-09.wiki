@@ -1,1 +1,1 @@
-User Story 1: As a parent, I hope my child feels proud when looking at the learning reports provided by the app and thinks, 'Wow, I've learned so much!' The reason is that I want my child to see their own growth and gain greater motivation.
+User Story 2: As a parent, I hope my child feels proud when looking at the learning reports provided by the app and thinks, 'Wow, I've learned so much!' The reason is that I want my child to see their own growth and gain greater motivation.
