@@ -1,0 +1,2 @@
+User Story 1:
+As a 5-year-old Korean–Vietnamese child in a Korean kindergarten, I want my classroom’s Korean picture books to appear with Vietnamese text and an expressive read-aloud, so that I can follow the same books as my friends and grow my Korean and home-language skills together.
