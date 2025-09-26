@@ -14,7 +14,6 @@
 
 ## Motivation
 In Korean kindergartens, nearly all physical picture books and classroom reading materials are available only in Korean. StoryBridge addresses this limitation by transforming physical Korean picture books into interactive translations in each child’s preferred non-Korean language. This direction is intentional: it ensures that multicultural children can access the same classroom books in a language that supports their comprehension and engagement, making storytime inclusive.
-
 <br> <br>
 Beyond inclusivity, StoryBridge also supports multicultural children’s linguistic and cognitive growth. Studies show that a strong home-language foundation supports the learning of the majority language, with children in dual-language programs often achieving comparable or superior literacy to monolingual peers. Research also highlights that early exposure to both majority language and the home language is critical for cognitive, linguistic, and socio-emotional development.
 
