@@ -5,7 +5,7 @@
 | 09/22 |Kick-off 회의 참석|Kick-off 회의 참석|Kick-off 회의 참석|Kick-off 회의 참석|Kick-off 회의 참석|
 | 09/23 |깃업데이트/스케줄작성|번역/TTS 백엔드 TODO 작성|와이어프레임/프로토타입 작성|        |Too busy...        |
 | 09/24 |x|번역/감정분석 모델 테스팅|X|OCR 테스트|번역 결과 분석, latency 확인/ 모델 추가|
-| 09/25 |        |        |        |        |번역한 것 TTS로 flow integration/ 결과 확인|
+| 09/25 |중간회의1|        |        |        |번역한 것 TTS로 flow integration/ 결과 확인|
 | 09/26 |        |        |        |        |        |
 | 09/27 |        |        |        |        |        |
 | 09/28 |        |        |        |        |        |
