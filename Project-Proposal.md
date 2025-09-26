@@ -13,9 +13,16 @@
 : Multicultural children who have difficulty understanding Korean, as well as their parents and educators.
 
 ## Motivation
-For multicultural children to thrive, it is essential that they are exposed to all languages. However, many of these children do not get enough educational exposure to the Korean language during a crucial stage of their language development, leading to significant challenges. Families often face a practical challenge in finding educational methods and materials tailored to their child's specific needs. This issue is also recognized as a major social concern. According to a November 2023 survey by the Gyeonggi Provincial Office of Education, 55% of respondents identified Korean language education as the top priority for multicultural students.
+In Korean kindergartens, nearly all physical picture books and classroom reading materials are available only in Korean. StoryBridge addresses this limitation by transforming physical Korean picture books into interactive translations in each child’s preferred non-Korean language. This direction is intentional: it ensures that multicultural children can access the same classroom books in a language that supports their comprehension and engagement, making storytime inclusive.
+
 <br> <br>
-StoryBridge provides a much-needed solution by directly addressing the lack of tailored Korean language resources for multicultural children. The app focuses on the crucial kindergarten stage, transforming any physical picture book into a multilingual resource. This not only makes reading more inclusive and accessible but also helps children form a deeper connection with stories in both languages. With expressive AI narration, StoryBridge goes beyond simple translations, making story time a dynamic and engaging learning experience for young learners.
+Beyond inclusivity, StoryBridge also supports multicultural children’s linguistic and cognitive growth. Studies show that a strong home-language foundation supports the learning of the majority language, with children in dual-language programs often achieving comparable or superior literacy to monolingual peers. Research also highlights that early exposure to both majority language and the home language is critical for cognitive, linguistic, and socio-emotional development.
+
+StoryBridge sets itself apart by transforming a child's physical picture books into interactive experiences, a stark contrast to services limited to a fixed library of pre-selected digital content. While platforms like the National Library for Children and Young Adults’ ‘XR Book Play’ and ‘Epic!’ offer a limited selection of pre-produced stories, StoryBridge empowers users to utilize any Korean book.
+
+<br> <br>
+The service further distinguishes itself with its advanced Emotional Text-to-Speech (TTS). Unlike generic translation apps that simply overlay text (e.g., Papago), StoryBridge analyzes the story's emotional context to deliver a deeply engaging and expressive narration. This technology ensures the reading experience is not just functional but also emotionally resonant, making it far more far more immersive than a mechanical voice or a simple sound effect.
+
 
 ## Main Features
 Storybridge is a book translator app designed for children. The key features are: <br><br>
