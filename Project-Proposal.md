@@ -24,9 +24,10 @@ The service further distinguishes itself with its advanced Emotional Text-to-Spe
 
 ## Main Features
 * **Translation**: 
- ** Automatic Capture: Since children cannot easily hold a book and phone together and press a capture button, the system captures each page automatically using the CameraX API with edge or blur detection.
- ** OCR: OCR extracts text and bounding boxes from the captured page, enabling translation boxes to be placed near the original Korean text. gpt-4o is employed for its strong vision and multimodal capability. Another model can be used to get accurate bounding boxes.
- ** Translation: For translation, gpt-4o is also chosen for its multilingual contextual strength and integration consistency with OCR. A lightweight stopword filter will be added to ensure child-safe translation.
+ 
+> > Automatic Capture: Since children cannot easily hold a book and phone together and press a capture button, the system captures each page automatically using the CameraX API with edge or blur detection.
+ * OCR: OCR extracts text and bounding boxes from the captured page, enabling translation boxes to be placed near the original Korean text. gpt-4o is employed for its strong vision and multimodal capability. Another model can be used to get accurate bounding boxes.
+ * Translation: For translation, gpt-4o is also chosen for its multilingual contextual strength and integration consistency with OCR. A lightweight stopword filter will be added to ensure child-safe translation.
 
 **Emotion-Based Text-to-Speech (TTS)**: This is a crucial AI feature designed to bring stories to life. Instead of a monotone narration, the app will analyze the translated text to infer its emotional context (e.g., happy, sad, excited) and use an expressive TTS engine to read the story aloud with appropriate feeling and intonation. This creates a more natural and engaging storytelling experience for the child.
 
