@@ -28,5 +28,5 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
     - As a multicultural child, I can see the `Settings button` on the Main Page, so that I know I can change the app’s settings.
     - As a multicultural child, I can tap the `Settings button`, so that I can open the Settings Page and adjust preferences (e.g., language, voice).
 - Start New Reading button
-    - As a multicultural child, I can see the Start New Reading button on the Main Page, so that I know I can begin reading a new book.
-    - As a multicultural child, I can tap the Start New Reading button, so that I can scan and read new books.
+    - As a multicultural child, I can see the `Start New Reading button` on the Main Page, so that I know I can begin reading a new book.
+    - As a multicultural child, I can tap the `Start New Reading button`, so that I can scan and read new books.
