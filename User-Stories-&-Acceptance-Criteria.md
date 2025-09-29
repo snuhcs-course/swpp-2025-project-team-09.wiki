@@ -94,3 +94,29 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
 **5-2 Finish - Main Button**
 - As a multicultural child, I can see the `Go Back to Main button`, so that I know I can go back to the Main Page after reading.
 - As a multicultural child, I can tap the `Go Back to Main button`, so that I can go back to the Main Page after reading.
+
+# User Scenario
+### Scenario 1: App launch shows logo
+- **Given** that I open the app,
+- **When** the app is launching,
+- **Then** I should see the StoryBridge logo displayed on the screen,
+- **And** the logo should remain visible until the main page is ready to load.
+
+### Scenario 2: App launch without logo (negative case)
+### Scenario (1): No internet connection
+- **Given** that I open the app without internet connection,
+- **When** the landing screen appears,
+- **Then** I should see an error message saying “No internet connection,”
+- **And** I should stay on the landing page or get a “Retry” option.
+
+### Scenario (2): Backend server not responding
+- **Given** that I open the app with internet access,
+- **When** the app cannot reach the backend server,
+- **Then** I should see an error message saying “Server not responding,”
+- **And** I should be given the option to retry or continue in offline mode if available.
+
+### Scenario (3): Logo resource fails to load
+- **Given** that I open the app,
+- **When** the logo image cannot be loaded,
+- **Then** I should see fallback text “StoryBridge” instead of the logo,
+- **And** the app should still proceed to the main page.
