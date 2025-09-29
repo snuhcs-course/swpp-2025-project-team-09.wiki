@@ -10,13 +10,13 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
 
 - **A multicultural child should be 5-year-old child in a Korean kindergarten**
 
-### **[본 문서 요약]**
+### **Summary**
 
-- 유저 스토리와 인수 조건을 바탕으로 한 테스트 케이스 도출 (총 54개)
-    - **크게 See와 Tap으로 나누어서 관리**
-        - **See:** 해당 UI 요소를 볼 수 있는지 👀
-        - **Tap**: 해당 UI 요소를 누를 수 있는지  👇🏻
-- **LP, LS, MP, VS, CM, RP, FN**의 7가지 테스트 케이스 유형 존재
+- Extract Test cases based on User stories and Acceptance scenarios (54 cases)
+    - **Stories are separated into See and Tap**
+        - **See:** User can see the component of UI 👀
+        - **Tap**: User can  tap the component of UI  👇🏻
+- 7 Pages: **LP, LS, MP, VS, CM, RP, FN**
     - 그외 케이스는 **[Test Case] 표**에서 확인 및 추가
     
     | **페이지** | **대표 케이스** |
@@ -29,16 +29,6 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
     | **LD (Loading Page, 로딩 페이지)** | 이미지 처리 중 로딩 화면 See |
     | **RP (Reading Page, 책 읽기 페이지)** | 번역 텍스트 박스 See/Tap, 추가 메뉴 See/Tap |
     | **FN (Finish Reading, 읽기 종료 페이지)** | 학습 리포트 See, MP 이동 버튼 See/Tap |
-
-### **[추후 iter에서 추가할 부분 도출]**
-
-- 권한 허용 팝업
-- 앱 로딩 안 될 때 띄워줄 팝업 (네트워크, 서버, 리소스, 권한 문제)
-- 이전 독서 리스트 들어갈 내용 결정 - 책 표지/제목/읽은 날짜/요약?
-    - 아직 읽은 책 없을 때 보여줄 리스트 페이지 디자인 (No book 메시지 띄우는 등)
-    - 책 관리 기능 (삭제, 필터링, 정렬)
-- 세팅창 내용 결정 및 디자인
-- 학습 리포트 보여주는 페이지 디자인
 
 ### **[Test Case]**
 
