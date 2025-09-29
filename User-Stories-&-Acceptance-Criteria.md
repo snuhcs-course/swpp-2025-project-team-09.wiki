@@ -17,7 +17,7 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
         - **See:** User can see the component of UI 👀
         - **Tap**: User can  tap the component of UI  👇🏻
 - 7 Pages: **LP, LS, MP, VS, CM, RP, FN**
-    - 그외 케이스는 **[Test Case] 표**에서 확인 및 추가
+    - 그외 케이스는 아래 **Test Case 표**에서 확인 및 추가
     
     | **페이지** | **대표 케이스** |
     | --- | --- |
@@ -30,7 +30,7 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
     | **RP (Reading Page, 책 읽기 페이지)** | 번역 텍스트 박스 See/Tap, 추가 메뉴 See/Tap |
     | **FN (Finish Reading, 읽기 종료 페이지)** | 학습 리포트 See, MP 이동 버튼 See/Tap |
 
-### **[Test Case]**
+### **Test Case**
 
 [KR_TC](https://www.notion.so/27d7d78baf2f81c596c1cb4faaa9c17b?pvs=21)
 
