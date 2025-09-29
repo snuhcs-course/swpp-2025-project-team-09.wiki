@@ -36,7 +36,7 @@ As a parent, I hope my child feels proud when looking at the learning reports pr
 
 [EN_TC](https://www.notion.so/27d7d78baf2f81b79e0de4bebd1d7f1d?pvs=21)
 
-### **[User story & Acceptance criteria]**
+### **User story & Acceptance criteria**
 
 ### **1-1. Landing Page**
 
