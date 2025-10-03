@@ -1,21 +1,11 @@
-# What we already wrote in-class
-
-User Story 1:
-As a 5-year-old Korean–Vietnamese child in a Korean kindergarten, I want my classroom’s Korean picture books to appear with Vietnamese text and an expressive read-aloud, so that I can follow the same books as my friends and grow my Korean and home-language skills together.
-
-User Story 2:
-As a parent, I hope my child feels proud when looking at the learning reports provided by the app and thinks, 'Wow, I've learned so much!' The reason is that I want my child to see their own growth and gain greater motivation.
-
-# New User Stories & Acceptance Criteria
-
-- **A multicultural child should be 5-year-old child in a Korean kindergarten**
-
 ### **Summary**
 
-- Extract Test cases based on User stories and Acceptance scenarios (54 cases)
-    - **Stories are separated into See and Tap**
-        - **See:** User can see the component of UI 👀
-        - **Tap**: User can  tap the component of UI  👇🏻
+- Extract Acceptatnce test cases based on User stories and Acceptance scenarios (54 cases)
+    - **스토리는 See와 Tap으로 구분**
+        - **See:** 유저는 해당 UI 요소를 볼 수 있다 👀
+        - **Tap**: 유저는 해당 UI 요소를 누를 수 있다 👇🏻
+    - **A multicultural child should be 5-year-old child in a Korean kindergarten**
+
 - 7 Pages: **LP, LS, MP, VS, CM, RP, FN**
     - 그외 케이스는 아래 **Test Case 표**에서 확인 및 추가
     
