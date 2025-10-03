@@ -1,4 +1,4 @@
-### **Summary**
+# **Summary**
 
 - Extract Acceptatnce test cases based on User stories and Acceptance scenarios (54 cases)
     - **스토리는 See와 Tap으로 구분**
@@ -6,8 +6,7 @@
         - **Tap**: 유저는 해당 UI 요소를 누를 수 있다 👇🏻
     - **A multicultural child should be 5-year-old child in a Korean kindergarten**
 
-- 7 Pages: **LP, LS, MP, VS, CM, RP, FN**
-    - 그외 케이스는 아래 **Test Case 표**에서 확인 및 추가
+- Main test cases and Test case table Link 
     
     | **페이지** | **대표 케이스** |
     | --- | --- |
@@ -20,13 +19,11 @@
     | **RP (Reading Page, 책 읽기 페이지)** | 번역 텍스트 박스 See/Tap, 추가 메뉴 See/Tap |
     | **FN (Finish Reading, 읽기 종료 페이지)** | 학습 리포트 See, MP 이동 버튼 See/Tap |
 
-### **Test Case**
+- [KR_Test case](https://plump-link-8e8.notion.site/27d7d78baf2f81c596c1cb4faaa9c17b?v=27d7d78baf2f811d841b000cd7bd709d&source=copy_link)
+- [EN_Test case](https://plump-link-8e8.notion.site/27d7d78baf2f81b79e0de4bebd1d7f1d?v=27d7d78baf2f814cbc15000c09d66651&source=copy_link)
 
-[KR_TC](https://www.notion.so/27d7d78baf2f81c596c1cb4faaa9c17b?pvs=21)
 
-[EN_TC](https://www.notion.so/27d7d78baf2f81b79e0de4bebd1d7f1d?pvs=21)
-
-### **User story & Acceptance criteria**
+# **User story & Acceptance criteria**
 
 ### **1-1. Landing Page**
 
