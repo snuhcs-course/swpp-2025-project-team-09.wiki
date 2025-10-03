@@ -53,6 +53,18 @@
 - (유진) Wireframe 데모 완성
 
 ## Wrap-up meeting
+1. iteration-1-feedback
+- 코딩을 adhoc하게 함. 큰 틀을 잡고 개선 시도했으면 더 빨랐을 지도.
+- 프로젝트 스케줄 시간을 너무 크게 잡았다
+- 각 task를 빠듯하게 시작함. 너무 큰 단위로 task를 잡았음. 
 
+2. demo 제출 일정 수립
+- 유진: iteration-1-demo 브랜치에 app 데모 넣어줄 수 있는지? (10/4)
+    - test 이미지 넣기 → 하나 폴더로 따로 만들기
+    - loading page 추가
+- 신원: API integration 완료 (10/4), iteration-1-demo 브랜치에 넣기 (10/4)
+- 솔지: Class diagram (10/3), API integration test(10/4), readme 작성(10/5), 영상 촬영 (10/3), 제출 (10/5)
+- 리안: 동화책 찾기(3권), 유저테스트(iter5) 조정하기, Langchaing 사용 업데이트 (10/4), readme 작성 (10/5)
+- 태호: schedule sheet 마저 작성하기 (10/5)
 
 ***
