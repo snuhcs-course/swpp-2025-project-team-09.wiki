@@ -18,7 +18,7 @@
         1. 와이어프레임 화면 구현 시연
         2. OCR-번역-TTS Inference with one picture
 
-## midterm meeting
+## Midterm meeting
 1. API 테스트 결과 공유
 - OCR (신원)
     - 네이버 OCR로 이미지 전송, 응답 받는 과정 구현
