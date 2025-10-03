@@ -19,7 +19,7 @@
         2. OCR-번역-TTS Inference with one picture
 
 ## midterm meeting
-1. 테스트 결과 공유
+1. API 테스트 결과 공유
 - OCR (신원)
     - 네이버 OCR로 이미지 전송, 응답 받는 과정 구현
     - 단어별로 좌표가 나옴.
@@ -45,7 +45,10 @@
         - 언어별로 sentiment 분석이 달라질 수도 있음
     - 이번 iteration에는 정상 작동 정도로 충분함
 
- 2. iteration 목표 재설정
+2. (유진) Wireframe 데모 시연
+- 카메라 화면까지 구현된 상태
+
+3. iteration 목표 재설정
 - 이미지 → OCR → TTS 의 end-to-end 시연
 - (유진) Wireframe 데모 완성
 
