@@ -12,8 +12,8 @@
 | 09/29 |테스트케이스 도출 완료/다이어그램 작성|TTS 최적화|app flow and ui specification document 작성|좌표, 문장부호 기반으로 문장/문단 parsing 구현|X        |
 | 09/30 |X|X|프론트엔드 리딩, 종료 페이지 구현과 플로우|   X     |async 함수 순서 섞임 문제 확인/해결|
 | 10/01 |프론트엔드 테스트, 리뷰 머지|TTS 최적화|        |    X    |X        |
-| 10/02 |Wrap-up 준비|TTS 최적화|        |     OCR, TTS integration   |TTS voice 불안정한 문제 해결(단일하게 가기로 결정)|
-| 10/03 |        |        |        |        |        |
-| 10/04 |        |        |        |        |        |
+| 10/02 |Wrap-up 준비|TTS 최적화|wrap-up 참가|     OCR, TTS integration   |TTS voice 불안정한 문제 해결(단일하게 가기로 결정)|
+| 10/03 |        |        |X|        |        |
+| 10/04 |        |        |loading page, iteratoin-1-demo에 파일 추가|        |        |
 | 10/05 |        |        |        |        |        |
 
