@@ -12,5 +12,5 @@
 ### 2.2.1 Android Class Diagram
 <img width="900" height="1200" alt="Frontend_class" src="https://github.com/user-attachments/assets/14952029-f6b9-4dc7-a9b5-c07377a72239" />
 
-### 2.2.2 2.2.2 Backend Class Diagram
+### 2.2.2 Backend Class Diagram
 <img width="900" height="500" alt="backend_class" src="https://github.com/user-attachments/assets/f4f08b56-35ce-44af-9395-a7c943d9848c" />
