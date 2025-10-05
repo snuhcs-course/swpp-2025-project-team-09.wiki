@@ -9,6 +9,9 @@
     - [2.2.2 Backend Class Diagram](#222-backend-class-diagram)
   - [2.3 Database Model (ER Diagram)](#23-database-model-er-diagram)
   - [2.4 API Specification](#24-api-specification)
+    - [2.4.1 Overview](#241-overview)
+    - [2.4.2 Endpoints Summary](#242-endpoints-summary)
+    - [2.4.3 Data Flow](#243-data-flow)
 - [3. Testing Plan](#3-testing-plan)
   - [3.1 Unit & Integration Testing](#31-unit--integration-testing)
   - [3.2 Acceptance Testing (UAT)](#32-acceptance-testing-u)
@@ -110,7 +113,7 @@ All requests and responses use **JSON** format unless otherwise specified.
 | **POST** | `/api/pages/` | Adds a new processed page to an existing book. |
 | **GET** | `/api/sessions/<user_uid>/` | Fetches reading session history and metadata. |
 
-### 2.4.3 Data Flow (Request / Response Example)
+### 2.4.3 Data Flow
 
 - **POST** `/api/process_image/`
 
