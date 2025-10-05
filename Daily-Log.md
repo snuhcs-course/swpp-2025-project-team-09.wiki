@@ -39,10 +39,10 @@
 | 10/02(T) |Wrap-up 준비|TTS 최적화|Too busy...|OCR, TTS integration|TTS voice 불안정한 문제 해결(단일하게 가기로 결정)|
 | 10/02(B) |-|-|-|-|-|
 | **10/03(Y)** |Wrap-up 준비 완료|-|-|-|-|
-| 10/03(T) |design doc 수정|        |wrap-up 참가|        |wrap-up meeting|
+| 10/03(T) |design doc 수정|wrap-up 참가|wrap-up 참가|        |wrap-up meeting|
 | 10/03(B) |-|-|-|-|-|
 | **10/04(Y)** |design doc 수정 완료|-|loading page 수정|-|-|
-| 10/04(T) |위키업데이트,demo 준비|-|loading page, iteratoin-1-demo에 파일 추가| OCR, TTS의 api key를 위한 .env추가, iteration-1-demo에 추가 및 README작성 |project schedule에 iteration5까지 해야 할일 구상하고 채워넣기|
+| 10/04(T) |위키업데이트,demo 준비|Langchain Integration|loading page, iteratoin-1-demo에 파일 추가| OCR, TTS의 api key를 위한 .env추가, iteration-1-demo에 추가 및 README작성 |project schedule에 iteration5까지 해야 할일 구상하고 채워넣기|
 | 10/04(B) |-|-|-|-|-|
 | **10/05(Y)** |-|-|-|-|-|
 | 10/05(T) |        |        |        |        |        |
