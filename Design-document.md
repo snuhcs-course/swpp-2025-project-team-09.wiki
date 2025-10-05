@@ -16,6 +16,7 @@
 |Version|Date|Description|
 |---|---|---|
 |Rev 1.0|2025-10-4|Initial version|
+|Rev 1.1|2025-10-5|ER diagram update|
 
 # 2. System Design
 ## 2.1 System Architecture
@@ -30,7 +31,7 @@
 <img width="900" height="500" alt="backend_class" src="https://github.com/user-attachments/assets/f4f08b56-35ce-44af-9395-a7c943d9848c" />
 
 ## 2.3 Database Model (ER Diagram)
-<img width="900" height="500" alt="ER" src="https://github.com/user-attachments/assets/1bbde773-cb85-47a3-8f38-9641da1ce299" />
+<img width="900" height="400" alt="ER" src="https://github.com/user-attachments/assets/1bbde773-cb85-47a3-8f38-9641da1ce299" />
 
 # 3. Testing Plan
 
