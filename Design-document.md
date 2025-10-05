@@ -41,7 +41,7 @@
 | **Unit Test (Android)** | JUnit, Mockito | ≥ 80% | ViewModel, Camera Controller |
 | **Integration Test (Android)** | Espresso | ≥ 70% | Activity transitions, Retrofit API |
 | **Unit Test (Backend)** | Pytest | ≥ 80% | OCRProcessor, TranslationProcessor, TTSProcessor |
-| **Integration Test (Backend)** | FastAPI TestClient | ≥ 70% | API pipeline (OCR → TTS) |
+| **Integration Test (Backend)** | Django TestClient | ≥ 70% | API pipeline (OCR → TTS), Django Views, URLs, and Middleware|
 
 Coverage will be reported per component following the MVVM and modular backend structure.
 
