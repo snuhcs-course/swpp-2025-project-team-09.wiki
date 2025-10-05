@@ -37,6 +37,7 @@
 
 ## 3.1 Unit & Integration Testing
 * TBD
+
 | Type | Framework | Coverage Goal | Target Components |
 |------|------------|----------------|-------------------|
 | **Unit Test (Android)** | JUnit, Mockito | ≥ 80% | ViewModel, Camera Controller |
