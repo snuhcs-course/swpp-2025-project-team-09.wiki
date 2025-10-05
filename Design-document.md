@@ -21,7 +21,7 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
-<img width="660" height="328" alt="Architecture" src="https://github.com/user-attachments/assets/c03a7584-c921-49db-b202-a69902f6566c" />
+<img width="660" height="328" alt="Architecture" src="https://github.com/user-attachments/assets/88adce65-aecd-4ff1-842e-2076a4d30e48" />
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Android Class Diagram
