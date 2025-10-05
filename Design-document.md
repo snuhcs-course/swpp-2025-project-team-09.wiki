@@ -8,7 +8,7 @@
     - [2.2.1 Android Class Diagram](#221-android-class-diagram)
     - [2.2.2 Backend Class Diagram](#222-backend-class-diagram)
   - [2.3 Database Model (ER Diagram)](#23-database-model-er-diagram)
-  - [2.4 API Specification](#23-api-specification)
+  - [2.4 API Specification](#24-api-specification)
 - [3. Testing Plan](#3-testing-plan)
   - [3.1 Unit & Integration Testing](#31-unit--integration-testing)
   - [3.2 Acceptance Testing (UAT)](#32-acceptance-testing-u)
