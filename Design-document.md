@@ -8,6 +8,7 @@
     - [2.2.1 Android Class Diagram](#221-android-class-diagram)
     - [2.2.2 Backend Class Diagram](#222-backend-class-diagram)
   - [2.3 Database Model (ER Diagram)](#23-database-model-er-diagram)
+  - [2.4 API Specification](#23-api-specification)
 - [3. Testing Plan](#3-testing-plan)
   - [3.1 Unit & Integration Testing](#31-unit--integration-testing)
   - [3.2 Acceptance Testing (UAT)](#32-acceptance-testing-u)
@@ -92,6 +93,45 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
 | **ERROR_LOG** | Records any processing or system errors during a reading session, including error type, message, and timestamp. |
 
 
+## 2.4 API Specification
+
+### 2.4.1 Overview
+The backend exposes a set of RESTful APIs for processing images, managing books and pages, and retrieving user reading sessions.  
+All requests and responses use **JSON** format unless otherwise specified.
+
+### 2.4.2 Endpoints Summary
+
+| Method | Endpoint | Description |
+|---------|-----------|-------------|
+| **POST** | `/api/process_image/` | Uploads an image to process OCR → Translation → TTS. Returns JSON containing `translated_text`, `audio_url`, and metadata. |
+| **GET** | `/api/books/<user_uid>/` | Retrieves a list of books owned by the user. |
+| **GET** | `/api/pages/<book_id>/` | Retrieves all pages of a given book, including translation and audio info. |
+| **POST** | `/api/books/` | Creates a new book entry associated with a specific user. |
+| **POST** | `/api/pages/` | Adds a new processed page to an existing book. |
+| **GET** | `/api/sessions/<user_uid>/` | Fetches reading session history and metadata. |
+
+### 2.4.3 Data Flow (Request / Response Example)
+
+- **POST** `/api/process_image/`
+
+- **Request (from Android):**
+  - Sent as `multipart/form-data` via **Retrofit**
+  - Contains:
+    | Key | Type | Description |
+    |-----|------|-------------|
+    | `image` | File | Captured book page image |
+    | `lang` | String | Target translation language (e.g., `"en"`) |
+
+- **Response (from Backend):**
+  ```json
+  {
+    "image_url": "https://s3.amazonaws.com/storybridge/images/page_1.jpg",
+    "translated_text": "The little bird flew over the hill.",
+    "audio_url": "https://s3.amazonaws.com/storybridge/audio/page_1.mp3",
+    "status": "success",
+    "timestamp": "2025-10-05T12:30:00Z"
+  }
+
 # 3. Testing Plan
 
 ## 3.1 Unit & Integration Testing
@@ -105,8 +145,6 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
 | **Integration Test (Backend)** | Django TestClient | ≥ 70% | API pipeline (OCR → TTS), Django Views, URLs, and Middleware|
 
 Coverage will be reported per component following the MVVM and modular backend structure.
-
----
 
 ## 3.2 Acceptance Testing (UAT)
 * TBD
