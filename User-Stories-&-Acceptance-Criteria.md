@@ -1,32 +1,29 @@
-# **Summary**
+## 5.1 Summary
+* The user persona is a multicultural child who is a 5-year-old child in a Korean kindergarten.
+* The total number of required test cases is 54.
+  * Test Case Structure and Categorization
+  * user stories are categorized into two main action types: **See** and **Tap**
+    * **See:** The user should be able to see the specific UI element. 👀
+    * **Tap**: The user should be able to tap/press the specific UI element, and the expected action should follow. 👇🏻
 
-- Extract Acceptatnce test cases based on User stories and Acceptance scenarios (54 cases)
-    - **스토리는 See와 Tap으로 구분**
-        - **See:** 유저는 해당 UI 요소를 볼 수 있다 👀
-        - **Tap**: 유저는 해당 UI 요소를 누를 수 있다 👇🏻
-    - **A multicultural child should be 5-year-old child in a Korean kindergarten**
-
-- Main test cases and Test case table Link 
+## 5.2 Main Test Cases
     
-    | **페이지** | **대표 케이스** |
-    | --- | --- |
-    | **LP (Landing Page, 랜딩 페이지)**   | 앱 로고 See |
-    | **LS (Language Selection, 언어 선택 페이지)** | 영어, 베트남어 선택 버튼 See/Tap |
-    | **MP (Main Page, 메인 페이지)** | 이전 읽기 목록 See, 재생 버튼 See/Tap |
-    | **VS (Voice Selection, 목소리 선택 페이지)** | 여자/남자 목소리 선택 버튼 See/Tap |
-    | **CM (Camera and Capture, 카메라 페이지)** | 정렬/조명 조건 충족시 자동 캡처 |
-    | **LD (Loading Page, 로딩 페이지)** | 이미지 처리 중 로딩 화면 See |
-    | **RP (Reading Page, 책 읽기 페이지)** | 번역 텍스트 박스 See/Tap, 추가 메뉴 See/Tap |
-    | **FN (Finish Reading, 읽기 종료 페이지)** | 학습 리포트 See, MP 이동 버튼 See/Tap |
+| **Page** | **Main Test Cases** |
+|-----------|--------------------|
+| **LP (Landing Page)** | App logo — *See* |
+| **LS (Language Selection)** | English/Vietnamese selection buttons — *See / Tap* |
+| **MP (Main Page)** | Previous reading list — *See*; Play button — *See / Tap* |
+| **VS (Voice Selection)** | Female/Male voice selection buttons — *See / Tap* |
+| **CM (Camera & Capture)** | Auto-capture when alignment/lighting conditions are met |
+| **LD (Loading Page)** | Loading screen while processing image — *See* |
+| **RP (Reading Page)** | Translated text box — *See / Tap*; Additional menu — *See / Tap* |
+| **FN (Finish Reading)** | Learning report — *See*; Return to Main Page button — *See / Tap* |
 
-- [KR_Test case](https://plump-link-8e8.notion.site/27d7d78baf2f81c596c1cb4faaa9c17b?v=27d7d78baf2f811d841b000cd7bd709d&source=copy_link)
-- [EN_Test case](https://plump-link-8e8.notion.site/27d7d78baf2f81b79e0de4bebd1d7f1d?v=27d7d78baf2f814cbc15000c09d66651&source=copy_link)
+* [Full Test Case Table](https://plump-link-8e8.notion.site/27d7d78baf2f81b79e0de4bebd1d7f1d?v=27d7d78baf2f814cbc15000c09d66651&source=copy_link)
+  * Final User Acceptance Test Cases will be determined within those cases
 
-
-# **User story & Acceptance criteria**
-
+## 5.3 User story & Acceptance criteria
 ### **1-1. Landing Page**
-
 - As a user (both multicultural child and their parents), I can **see the app logo** when the app launches, so that I recognize it is starting.
 - **User Acceptance Criteria**
     1. **App launch shows logo**
