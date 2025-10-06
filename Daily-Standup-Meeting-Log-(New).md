@@ -1,0 +1,434 @@
+## Iteration 1 (09/22 ~ 10/05) (PM: 김솔지)
+<details>
+<summary>09/22</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: None
+* 🔧 Today: Kick-off 회의 참석
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: None
+* 🔧 Today: Kick-off 회의 참석
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: None
+* 🔧 Today: Kick-off 회의 참석
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: None
+* 🔧 Today: Kick-off 회의 참석
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: None
+* 🔧 Today: Kick-off 회의 참석
+* ⚠️ Blockers: None
+</details>
+
+<details>
+<summary>09/23</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: Kick-off 회의 참석
+* 🔧 Today: 깃 업데이트/스케줄 작성
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: Kick-off 회의 참석
+* 🔧 Today: 번역/TTS 백엔드 TODO 작성
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: Kick-off 회의 참석
+* 🔧 Today: 와이어프레임/프로토타입 작성
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: Kick-off 회의 참석
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: Kick-off 회의 참석
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>09/24</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 깃 업데이트/스케줄 작성 완료
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: 번역/TTS 백엔드 TODO 작성 완료
+* 🔧 Today: 번역/감정분석 모델 테스팅
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: 와이어프레임/프로토타입 작성 중
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: Too busy...
+* 🔧 Today: OCR 테스트
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: Too busy...
+* 🔧 Today: 번역 결과 분석, latency 확인/ 모델 추가
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>09/25</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: Too busy...
+* 🔧 Today: 중간회의 준비
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: 번역/감정분석 모델 테스팅
+* 🔧 Today: 중간회의 준비
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: Too busy...
+* 🔧 Today: 중간회의 준비
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: OCR 테스트
+* 🔧 Today: 중간회의 준비
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: 번역 결과 분석, latency 확인/ 모델 추가
+* 🔧 Today: 중간회의 준비
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>09/26</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 중간회의 준비
+* 🔧 Today: 스케줄 관리/다이어그램 작성 시작
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: 중간회의 준비
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: 중간회의 준비
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: 중간회의 준비
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: 중간회의 준비
+* 🔧 Today: 프롬프트 엔지니어링 (latency 줄이기 + voice 선정 자동화)
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>09/27</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 스케줄 관리/다이어그램 작성 시작
+* 🔧 Today: 유저스토리 작성/다이어그램 계속/깃허브 업데이트
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: Too busy...
+* 🔧 Today: TTS 결과물 확인
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: Too busy...
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: Too busy...
+* 🔧 Today: 온디바이스 OCR 확인
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: 프롬프트 최적화
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>09/28</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 유저스토리 작성 완료
+* 🔧 Today: 테스트 케이스 작성 시작
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: TTS 결과물 체크
+* 🔧 Today: TTS 목소리 로직 구체화
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: Too busy...
+* 🔧 Today: 프론트엔드 구현 (시작 -> 캡쳐 까지 플로우)
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: 온디바이스 OCR latency 확인
+* 🔧 Today: Naver OCR 사용 구현
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: Too busy...
+* 🔧 Today: TTS와 번역 비동기 실행을 통한 속도 향상 노력
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>09/29</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 테스트 케이스 작성
+* 🔧 Today: 다이어그램 작성
+* ⚠️ Blockers: None
+
+👤 김리안
+* ✅ Yesterday: TTS 목소리 바뀌는 로직 구체화
+* 🔧 Today: TTS 최적화
+* ⚠️ Blockers: None
+
+👤 손유진
+* ✅ Yesterday: 프론트엔드 구현 진행
+* 🔧 Today: app flow and ui specification document 작성
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: Naver OCR 사용 구현 완료
+* 🔧 Today: 좌표, 문장부호 기반으로 문장/문단 parsing 구현
+* ⚠️ Blockers: None
+
+👤 한태호
+* ✅ Yesterday: 비동기 구현
+* 🔧 Today: Too busy...
+* ⚠️ Blockers: None
+
+</details>
+
+
+<details>
+<summary>09/30</summary>
+<br>
+
+👤 김솔지
+  * ✅ Yesterday: 다이어그램 작성 진행
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+👤 김리안
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+👤 손유진
+  * ✅ Yesterday: document 작성 완료
+  * 🔧 Today: 프론트엔드 리딩, 종료 페이지 구현과 플로우
+  * ⚠️ Blockers: None
+
+👤 이신원
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+👤 한태호
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: async 함수 순서 섞임 문제 확인/해결
+  * ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>10/01</summary>
+<br>
+
+👤 김솔지
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: 프론트엔드 테스트, 리뷰 머지
+  * ⚠️ Blockers: None
+
+👤 김리안
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: TTS 최적화
+  * ⚠️ Blockers: None
+
+👤 손유진
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+👤 이신원
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+👤 한태호
+  * ✅ Yesterday: async 함수 문제 해결
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>10/02</summary>
+<br>
+
+👤 김솔지
+  * ✅ Yesterday: 프론트엔드 테스트, 리뷰 머지
+  * 🔧 Today: Wrap-up 준비
+  * ⚠️ Blockers: None
+
+👤 김리안
+  * ✅ Yesterday: TTS 최적화를 위한 리팩토링
+  * 🔧 Today: TTS 최적화
+  * ⚠️ Blockers: None
+
+👤 손유진
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: Too busy...
+  * ⚠️ Blockers: None
+
+👤 이신원
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: OCR, TTS integration
+  * ⚠️ Blockers: None
+
+👤 한태호
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: TTS voice 불안정한 문제 해결(단일하게 가기로 결정)
+  * ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>10/03</summary>
+<br>
+
+👤 김솔지
+  * ✅ Yesterday: Wrap-up 준비
+  * 🔧 Today: Wrap-up 준비 완료
+  * ⚠️ Blockers: None
+
+👤 김리안
+  * ✅ Yesterday: TTS 최적화
+  * 🔧 Today: wrap-up 참가
+  * ⚠️ Blockers: None
+
+👤 손유진
+  * ✅ Yesterday: Too busy...
+  * 🔧 Today: wrap-up 참가
+  * ⚠️ Blockers: None
+
+👤 이신원
+  * ✅ Yesterday: OCR, TTS integration
+  * 🔧 Today: wrap-up 참가
+  * ⚠️ Blockers: None
+
+👤 한태호
+  * ✅ Yesterday: TTS voice 불안정한 문제 해결(단일하게 가기로 결정)
+  * 🔧 Today: wrap-up meeting
+  * ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>10/04</summary>
+<br>
+
+👤 김솔지
+  * ✅ Yesterday: Wrap-up 준비 완료
+  * 🔧 Today: 위키 업데이트,demo 준비
+  * ⚠️ Blockers: None
+
+👤 김리안
+  * ✅ Yesterday: wrap-up 참가
+  * 🔧 Today: Langchain Integration
+  * ⚠️ Blockers: None
+
+👤 손유진
+  * ✅ Yesterday: wrap-up 참가
+  * 🔧 Today: loading page, iteratoin-1-demo에 파일 추가
+  * ⚠️ Blockers: None
+
+👤 이신원
+  * ✅ Yesterday: wrap-up 참가
+  * 🔧 Today: OCR, TTS의 api key를 위한 .env추가, iteration-1-demo에 추가 및 README작성
+  * ⚠️ Blockers: None
+
+👤 한태호
+  * ✅ Yesterday: wrap-up meeting
+  * 🔧 Today: project schedule에 iteration5까지 해야 할일 구상하고 채워넣기
+  * ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>10/05</summary>
+<br>
+
+👤 김솔지
+  * ✅ Yesterday: 위키업데이트,demo 준비
+  * 🔧 Today: 최종 테스트 및 깃 업데이트, demo 제출 완료
+  * ⚠️ Blockers: None
+
+👤 김리안
+  * ✅ Yesterday: Langchain Integration
+  * 🔧 Today: None
+  * ⚠️ Blockers: None
+
+👤 손유진
+  * ✅ Yesterday: loading page, iteratoin-1-demo에 파일 추가
+  * 🔧 Today: Iteration 2 kick-off meeting 준비
+  * ⚠️ Blockers: None
+
+👤 이신원
+  * ✅ Yesterday: OCR, TTS의 api key를 위한 .env추가, iteration-1-demo에 추가 및 README작성
+  * 🔧 Today: None
+  * ⚠️ Blockers: None
+
+👤 한태호
+  * ✅ Yesterday: project schedule에 iteration5까지 해야 할일 구상하고 채워넣기
+  * 🔧 Today: None
+  * ⚠️ Blockers: None
+
+</details>
