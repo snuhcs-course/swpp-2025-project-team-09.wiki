@@ -68,3 +68,61 @@
 - 태호: schedule sheet 마저 작성하기 (10/5)
 
 ***
+
+
+
+
+# Iteration 2
+## Kick-off meeting (10/06)
+1. Iteration 1 review
+
+* Metrics
+   * TM: 1.16
+   * Average PHM per iteration :1.37    
+   * Load Factor: 1.50
+
+* Iteration 1 완료 못한 task는 Iteration 2 태스크로 추가 
+* final commit ID → 업데이트 부탁
+* 전반적으로 task를 overestimate하는 경향이 있었음.
+* Task의 단위가 크다는 피드백
+
+<br><br>
+2. Iteration 2 Goal Setting
+가이드라인 상으로는 Feature Implementation 을 시작하는 iteration. iteration 3 부터는 Testing이 들어감
+이번 iteraton에 코드 구현 완성이 목표
+
+- Pair programming 본격적으로 시작
+  - Pair 1: 김리안, 이신원
+  - Pair 2: 김솔지, 한태호
+  - 자율적으로 스케줄 조정. pair programming log 남기기 (언제, 어디서, 어떤 내용)
+
+- 1주차: 10/06 ~ 10/12
+  - 각자 퀴즈 1 준비 (2주차에 팀 프로젝트에 집중하기 위해)
+  - skeleton code 작성 → 페어 2
+      - 각 함수 definition, argument, return
+      - 전체적인 flow
+      - 한 사람, 또는 한 페어가 전담
+  - http api specification 작성 → PM
+  - diagram 수정 → PM
+  - 아키텍쳐 결정 → 일단 이미지랑 오디오 로컬에 저장
+  - 카메라 + 자동캡쳐 + 보정 → 페어 1
+  - OCR 성능 개선 및 문단 클러스터링 → 페어 1
+
+- 2주차: 10/13 ~ 10/19 -> task는 mid-iteration meeting에서 분담
+  - skeleton에 따라 implementation + integration (백)
+  - skeleton에 따라 implementation + integration (프론트)
+  - api implementation (프론트-백)
+  - api implementation (백 - AI)
+  - code refactoring
+
+<br><br>
+3. 기타 논의 사항
+- 각자 로컬에 .env 파일 업데이트
+- commit message convention 숙지
+- github wiki 읽어보기
+- git LFS 권한 문제 문의하기
+
+<br><br>
+4. 다음 미팅 일정
+- mid-iteration meeting → 10/13 월 6시
+- iteration wrap-up meeting → 10/18(토) 밤
