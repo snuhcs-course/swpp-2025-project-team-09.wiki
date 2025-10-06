@@ -440,18 +440,18 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 최종 테스트 및 깃 업데이트, demo 제출 완료
+* 🔧 Today: Kick-off meeting 참가
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Kick-off meeting 참가
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Iteration 2 kick-off meeting 준비
+* 🔧 Today: Kick-off meeting 참가, 진행
 * ⚠️ Blockers: 
 
 👤 이신원
@@ -461,7 +461,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Kick-off meeting 참가
 * ⚠️ Blockers: 
 
 </details>
