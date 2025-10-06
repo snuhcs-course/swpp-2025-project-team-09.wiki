@@ -432,3 +432,253 @@
   * ⚠️ Blockers: None
 
 </details>
+
+
+## Iteration 2 (10/06 ~ 10/19) (PM: 손유진)
+<details>
+<summary>10/06</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/07</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/08</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/09</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/10</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/11</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/12</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/13</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
