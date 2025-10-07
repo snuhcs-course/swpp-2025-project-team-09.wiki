@@ -491,8 +491,8 @@
 * ⚠️ Blockers: 
 
 👤 한태호
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Kick-off meeting 참가
+* 🔧 Today: 프론트엔드 스켈레톤 코드 작성
 * ⚠️ Blockers: 
 
 </details>
