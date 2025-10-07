@@ -481,9 +481,9 @@
 * ⚠️ Blockers: ML Kit Doc Scanner말고 어린이에게 어울리는 Doc Scanner API가 있는지
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Kick-off meeting 참가, 진행
+* 🔧 Today: test_img 파일 제거
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
