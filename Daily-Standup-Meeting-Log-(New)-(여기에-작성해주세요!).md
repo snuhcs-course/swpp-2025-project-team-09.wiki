@@ -471,9 +471,9 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Kick-off meeting 참가
+* 🔧 Today: 백엔드 클래스 다이어그램에 로컬파일시스템 사용 반영, 백엔드 스켈레톤 코드 작성
+* ⚠️ Blockers: x
 
 👤 김리안
 * ✅ Yesterday: Kick-off meeting 참가
