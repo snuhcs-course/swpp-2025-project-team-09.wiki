@@ -523,7 +523,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: MainACtivity, VoiceSelectActivity 리팩토링 + 빈 공간 채워넣기
 * ⚠️ Blockers: 
 
 </details>
@@ -554,7 +554,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Camera부터 loading, reading activity 백엔드와 통신(소통) 과정 구체화
 * ⚠️ Blockers: 
 
 </details>
