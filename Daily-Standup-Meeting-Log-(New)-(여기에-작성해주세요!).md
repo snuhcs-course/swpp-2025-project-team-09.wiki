@@ -502,8 +502,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 백엔드 스켈레톤 작성
+* 🔧 Today: 태호님과 작성내용 공유
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -533,8 +533,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 스켈레톤 작성내용 공유
+* 🔧 Today: x
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -564,8 +564,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: x
+* 🔧 Today: 백엔드 스켈레톤 업데이트 (설명 등)
 * ⚠️ Blockers: 
 
 👤 김리안
