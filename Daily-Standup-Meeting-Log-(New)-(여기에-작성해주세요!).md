@@ -456,7 +456,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Too busy...
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -487,7 +487,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Kick-off meeting follow-up
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -580,7 +580,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Clustering Algorithm survey
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -611,7 +611,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: DBSCAN을 통한 문단 클러스터링 구현.
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -642,7 +642,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: OCR 성능 향상 (confidence, 단어순서)
 * ⚠️ Blockers: 
 
 👤 한태호
