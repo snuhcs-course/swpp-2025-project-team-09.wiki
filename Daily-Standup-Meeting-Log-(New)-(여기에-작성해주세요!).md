@@ -585,7 +585,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: busy
 * ⚠️ Blockers: 
 
 </details>
@@ -616,7 +616,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Setting 코드, 화면 관련 xml, supporoting class 구현
 * ⚠️ Blockers: 
 
 </details>
@@ -647,7 +647,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today:  
 * ⚠️ Blockers: 
 
 </details>
