@@ -508,7 +508,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: CameraActivity 코드 수정 (ML Kit Doc Scanner)
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -539,7 +539,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: x
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -570,7 +570,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: x
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -601,7 +601,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: x
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -632,7 +632,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid-iteration Meeting Prep (reference-free translation QE, profanity filtering research)
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -663,7 +663,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid-iteration meeting 참가
 * ⚠️ Blockers: 
 
 👤 손유진
