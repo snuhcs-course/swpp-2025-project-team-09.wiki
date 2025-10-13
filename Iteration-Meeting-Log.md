@@ -126,3 +126,84 @@
 4. 다음 미팅 일정
 - mid-iteration meeting → 10/13 월 6시
 - iteration wrap-up meeting → 10/18(토) 밤
+
+
+
+## Mid-Iteration meeting (10/13 18:00 ~ 18:54, ZOOM)
+
+1. 진행 상황 공유
+- 김리안
+  - CameraActivity 수정. camera, scan, warp 가능
+  - 테스트 유저 집단 변경으로 인한 지원 언어 변경: 베트남어 -> 중국어
+  - 괴물들이 사는 나라, 프레드릭 중국어 데이터셋 확보 완료
+  - 레퍼런스가 필요 없는 evaluation 기준 조사
+  - profanity filtering 조사
+- 김솔지
+  - class diagram 업데이트
+  - skeleton code (백) 작성
+  - 이미지, 오디오 파일 django local 에 저장하자는 의견
+  - POST 테스트 완료
+- 손유진
+  - REST API specification 작성 완료
+    - User, Session, Progress, Page로 구분
+    - 재사용 가능하도록 분리
+  - FE Class Diagram
+    - 솔지님이 작성하신 구조 + 플로우 + composition 관계 + Api 파일 + Retrofit singleton 명시
+  - BE Class Diagram
+    - 3가지 레이어: View(url), Entity, AI
+- 이신원
+  - OCR 문단 클러스터링 알고리즘 성능 개선 완료
+  - Hyper parameter 테스트 후 설정 완료
+- 한태호
+  - FE 앞 부분 skeleton 작성 완료
+  - 뒷 부분 플로우 구체화 필요 의견
+
+<br><br>
+
+2. 논의 사항
+
+- 세션 시작 시 책 표지를 찍는 플로우 과정 추가
+  - 이미지, 타이틀 세션 정보로 활용 가능
+  - 보이스 설정할 때 제목을 미리 들어볼 수 있음
+- 세선 종료 시 저장할 지 여부 선택하는 과정 추가
+- finish activity에서 보여줄 항목: 몇 분, 몇 페이지, 몇 단어
+  - 찍어놨던 표지에 motion을 추가해서 보여주자는 의견
+- LangChain 사용
+  - GPT 5o mini 사용하는 translation + TTS 과정에 사용
+  - LangSmith로 추적 가능
+- Coding Convention
+  - kotlin, python 공식 문서 따르기
+  - kotlin: 주로 PascalCase
+  - python: 클래스는 PascalCase, 이외는 대부분 snake_case
+- Conventional Commit Message 준수하기
+- 브랜치, PR 정리
+  - experiment 등 필요없는 브랜치 삭제
+  - skeleton code 작성한 내용 PR 날리기
+  - camera activity 수정한 브랜치 먼저 머지할 것
+- TTS concat
+  - 문장별로 생성된 오디오를 합치는데 상당한 시간 소요
+  - 오디오를 순서대로 재생하는 방식 채택
+- 파일 업로드 방식 조사 (솔지)
+- 오디오 파일 포맷 조사 (리안)
+- 목요일 조교님 랩 세션 준비
+  - 이론 수업 끝나고 작성하기로
+  - AWS 서버 세팅 도움 받기
+- 각자 daily log, project schedule 업데이트
+
+<br><br>
+
+3. 2주차 계획: 10/13 ~ 10/19
+- 본격적으로 페어 프로그래밍 시작
+- 페어 1: 김리안 - 이신원
+  - BE implementation, api implementation, langchain setup
+- 페어 2: 김솔지 - 한태호
+  - FE implementation, REST api between FE-BE implementation, code refactoring
+- PM: 손유진
+  - test case 작성
+  - linter, github action setup
+  - PR 관리 및 머지
+  - 이슈 발생 시 투입
+- 페어 프로그래밍 이외에도 시간되는 사람들끼리 자주 모이기
+- Wrap-up meeting: 토요일 오후 8시
+
+
