@@ -1,3 +1,46 @@
+## Summary
+
+### UserApi.kt
+Name | Endpoint | Type | Description | Related Activity
+-- | -- | -- | -- | --
+userRegister() |/user/register | POST | 앱을 처음 열었을  때 호출. 유저 등록.   |LandingActivity 
+userLogin() |/user/login | POST | 이미 등록된 유저가 앱을 열었을 때 호출.  |LandingActivity
+userLang() |/user/lang | PATCH | 유저가 학습을 원하는 언어 설정.  |LandingActivity <br> SettingsActivity
+userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이전에 학습한 세션 정보 호출. |LandingActivity
+
+<br><br>
+
+### SessionApi.kt
+| Name | Endpoint | Type | Description | Related Activity |
+|---|---|---|---|---|
+| sessionStart() | /session/start | POST | 새로운 리딩 세션 시작. | StartSessionActivity |
+| sessionVoice() | /session/voice | POST | TTS 목소리 선택. | VoiceSelectActivity|
+| sessionEnd() | /session/end | POST | 진행 중인 리딩 세션 종료. 사용자 선택에 따라 저장 결정. | FinishActivity|
+| sessionStats() | /session/stats | GET | 종료 화면에서 보여 줄 학습 관련 기록들 호출. | FinishActivity|
+| sessionInfo() | /session/{session_id}/info | GET | 메인 화면에서 보여줄 간략한 정보들 (title, cover, date) 호출.| MainActivity|
+| sessionReview() | /session/{session_id}/review | GET | 이전에 진행했던 세션의 정보를 모두 호출. Main에서 세션 카드를 눌렀을 때 호출.| MainActivity|
+
+<br><br>
+
+### ProceessApi.kt
+| Name | Endpoint | Type | Description | Related Activity |
+|---|---|---|---|---|
+|processUpload()|/process/upload|POST|캡쳐한 이미지 업로드.|StartSessionActivity <br> CameraActivity|
+|processCheckOCR()|/process/check_ocr|GET|OCR 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity|
+|processCheckTTS()|/process/check_tts|GET|TTS 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity <br> ReadingActivity|
+
+<br><br>
+
+### PageApi.kt
+| Name | Endpoint | Type | Description | Related Activity |
+|---|---|---|---|---|
+|pageGetImage()|/page/get_image|GET|이미지 받아오기.|LoadingActivity|
+|pageGetOCR()|/page/get_ocr|GET|원본 텍스트, 번역 텍스트, bounding box 정보 호출. response가 온 직후 ReadingActivity로 넘어감. |LoadingActivity|
+|pageGetTTS()|/page/get_tts|GET|TTS 오디오 호출. latency를 고려하여 ReadingActivity에서 처리|ReadingActivity|
+
+
+<br><br><br>
+
 ## FE ↔ BE
 
 ### 1. User : Initialization, Language preference
@@ -201,34 +244,7 @@
             ```
             
         - **Status: 500 Internal Server Error**
-- 2-3. Update Page Progress
-    - **Endpoint:** `/session/progress`
-    - **Request (POST)**
-        
-        ```python
-        {
-          "session_id": "string",
-          "page_index": 5
-        }
-        ```
-        
-    - **Response**
-        - **Status: 200 OK**
-            
-            ```python
-            {
-              "session_id": "string",
-              "page_index": 5,
-              "updated_at": "datetime"
-            }
-            ```
-            
-        - **Status: 400 Bad Request**
-            - invalid page index
-        - **Status: 404 Not Found**
-            - session_id not found
-        - **Status: 500 Internal Server Error**
-- 2-4. End Reading Session
+- 2-3. End Reading Session
     - **Endpoint:** `/session/end`
     - **Request (POST)**
         
@@ -251,7 +267,7 @@
             
         - **Status: 404 Not Found**
         - **Status: 500 Internal Server Error**
-- 2-5. Get Session Statistics
+- 2-4. Get Session Statistics
     - **Endpoint:** `/session/stats`
     - **Request (GET)**
         
@@ -281,7 +297,7 @@
             
         - **Status: 404 Not Found**
         - **Status: 500 Internal Server Error**
-- 2-6. Get Session Info
+- 2-5. Get Session Info
     - **Endpoint:** `/session/info`
     - **Request (GET)**
         
@@ -309,7 +325,7 @@
         - **Status: 400 Bad Request**
         - **Status: 404 Not Found**
         - **Status: 500 Internal Server Error**
-- 2-7. Review
+- 2-6. Review
     - **Endpoint:** `/session/review`
     - **Request (GET)**
         
