@@ -106,7 +106,7 @@
         - **Status: 404 Not Found**
         - **Status: 400 Bad Request**
         - **Status: 500 Internal Server Error**
-- 1-4. Get full user reading list
+- 1-4. Get user's full reading list
     - **Endpoint:** `/user/info`
     - **Request (GET)**
 
