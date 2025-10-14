@@ -106,6 +106,32 @@
         - **Status: 404 Not Found**
         - **Status: 400 Bad Request**
         - **Status: 500 Internal Server Error**
+- 1-4. Get full user reading list
+    - **Endpoint:** `/user/info`
+    - **Request (GET)**
+
+        ```python
+        {
+          "device_info": "string",
+        }
+        ```
+
+    - **Response**
+        - **Status: 200 OK**
+            
+            ```python
+            {
+              "user_id": "string",
+              "title": "string",
+              "image_base64": "string",
+              "started_at": "datetime"
+            }
+            ```
+            
+        - **Status: 400 Bad Request**
+        - **Status: 404 Not Found**
+        - **Status: 500 Internal Server Error**
+
 
 ### 2. Session: Start reading session, Voice preference, Get Info
 
