@@ -26,7 +26,7 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
 | Name | Endpoint | Type | Description | Related Activity |
 |---|---|---|---|---|
 |processUpload()|/process/upload|POST|캡쳐한 이미지 업로드.|StartSessionActivity <br> CameraActivity|
-|processCheckOCR()|/process/check_ocr|GET|OCR 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity|
+|processCheckOCRTranslation()|/process/check_ocr|GET|OCR, 번역 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity|
 |processCheckTTS()|/process/check_tts|GET|TTS 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity <br> ReadingActivity|
 
 <br><br>
@@ -35,7 +35,7 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
 | Name | Endpoint | Type | Description | Related Activity |
 |---|---|---|---|---|
 |pageGetImage()|/page/get_image|GET|이미지 받아오기.|LoadingActivity|
-|pageGetOCR()|/page/get_ocr|GET|원본 텍스트, 번역 텍스트, bounding box 정보 호출. response가 온 직후 ReadingActivity로 넘어감. |LoadingActivity|
+|pageGetOCRTranslation()|/page/get_ocr|GET|원본 텍스트, 번역 텍스트, bounding box 정보 호출. response가 온 직후 ReadingActivity로 넘어감. |LoadingActivity|
 |pageGetTTS()|/page/get_tts|GET|TTS 오디오 호출. latency를 고려하여 ReadingActivity에서 처리|ReadingActivity|
 
 
@@ -394,8 +394,8 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
             - OCR cannot detect any text in the image
             - Translation fails for some reason
         - **Status: 500 Internal Server Error**
-- 3-2. Check OCR Status
-    - **Endpoint:** `/process/check_ocr`
+- 3-2. Check OCR, Translation Status
+    - **Endpoint:** `/process/check_ocr_translation`
     - **Request (GET)**
         
         ```python
@@ -479,8 +479,8 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
         - **Status: 400 Bad Request**
         - **Status: 404 Not Found**
         - **Status: 500 Internal Server Error**
-- 4-2. Get OCR Results
-    - **Endpoint:** `/page/get_ocr`
+- 4-2. Get OCR, Translation Results
+    - **Endpoint:** `/page/get_ocr_translation`
     - **Request (GET)**
         
         ```python
