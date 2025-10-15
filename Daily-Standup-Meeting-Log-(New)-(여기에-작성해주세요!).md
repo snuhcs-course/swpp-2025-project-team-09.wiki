@@ -512,9 +512,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: test-img 파일 제거
+* 🔧 Today: none
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -543,9 +543,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: none
+* 🔧 Today: none
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -574,9 +574,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: none
+* 🔧 Today: class diagram 업데이트
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -605,9 +605,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: class diagram 업데이트
+* 🔧 Today: http specification 업데이트
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -636,9 +636,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: http specification 업데이트
+* 🔧 Today: none
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -667,7 +667,7 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
+* ✅ Yesterday: none
 * 🔧 Today: Mid-iteration meeting 준비, 참가
 * ⚠️ Blockers: none
 
