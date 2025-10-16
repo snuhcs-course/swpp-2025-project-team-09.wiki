@@ -48,8 +48,7 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Android Class Diagram
-<img width="900" height="1200" alt="Frontend_class" src="https://github.com/user-attachments/assets/14952029-f6b9-4dc7-a9b5-c07377a72239" />  
-
+<img width="900" height="1200" alt="Frontend_class" src="https://github.com/user-attachments/assets/6bb1cf2a-bd75-4004-9df3-57974757005d" />
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
