@@ -25,7 +25,7 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
-<img width="660" height="328" alt="Architecture" src="https://github.com/user-attachments/assets/88adce65-aecd-4ff1-842e-2076a4d30e48" />
+<img width="660" height="328" alt="Architecture" src="https://github.com/user-attachments/assets/6bb1cf2a-bd75-4004-9df3-57974757005d" />
 
 The system consists of **three main modules — Frontend, Backend, and AI —** with **External Storage** for managing image/audio data.
 
@@ -48,7 +48,7 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Android Class Diagram
-<img width="900" height="1200" alt="Frontend_class" src="https://github.com/user-attachments/assets/6bb1cf2a-bd75-4004-9df3-57974757005d" />
+<img width="900" height="1200" alt="Frontend_class" src="https://github.com/user-attachments/assets/6b97ad1b-2677-4f0a-9058-467cbdc4acfc" />
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
@@ -67,6 +67,7 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
 
 ### 2.2.2 Backend Class Diagram
 <img width="900" height="500" alt="backend_class" src="https://github.com/user-attachments/assets/f4f08b56-35ce-44af-9395-a7c943d9848c" />
+
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
