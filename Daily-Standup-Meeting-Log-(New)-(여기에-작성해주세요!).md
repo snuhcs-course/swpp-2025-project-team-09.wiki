@@ -595,8 +595,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 백엔드 스켈레톤 업데이트 (설명 등)
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -626,8 +626,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: 클래스 다이어그램 수정 바탕 백엔드 스켈레톤 마무리
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -657,8 +657,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: Mid-iteration meeting 참가
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -688,8 +688,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Mid-iteration meeting 참가
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -719,8 +719,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: BE 페어프로그래밍
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -750,8 +750,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: BE 페어프로그래밍
+* 🔧 Today: 미팅 참가
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -781,8 +781,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 미팅 참가
+* 🔧 Today: FE 구현 시작
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -812,8 +812,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: FE 구현 시작
+* 🔧 Today: API 명세 바탕 FE 구현
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -843,8 +843,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: API 명세 바탕 FE 구현
+* 🔧 Today: FE 구현 마무리 (아직 못 넣은 기능)
 * ⚠️ Blockers: 
 
 👤 김리안
