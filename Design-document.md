@@ -21,6 +21,7 @@
 |---|---|---|
 |Rev 1.0|2025-10-4|Initial version|
 |Rev 1.1|2025-10-5|ER diagram update|
+|Rev 1.2|2025-10-16|System Architecture update|
 
 # 2. System Design
 ## 2.1 System Architecture
@@ -42,9 +43,9 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
   - **Clova OCR** extracts Korean text from images.  
   - **OpenAI** translates the text into English and generates **emotion-based TTS**.
 
-- **External Storage (Amazon S3)**
-  - Stores captured images and generated audio files.  
-  - The backend retrieves file URLs for playback on the Android app.
+- **Deploy (Amazon EC2)**
+  - Server for deployment
+  - Now, we use local development server. We will deploy our code by EC2 instance in Iteration 3.
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Android Class Diagram
