@@ -128,7 +128,7 @@
 - iteration wrap-up meeting → 10/18(토) 밤
 
 
-
+<br><br>
 ## Mid-Iteration meeting (10/13 18:00 ~ 18:54, ZOOM)
 
 1. 진행 상황 공유
@@ -207,3 +207,39 @@
 - Wrap-up meeting: 토요일 오후 8시
 
 
+<br><br>
+## Wrap-up meeting (10/18 21:00 ~ 21:49, ZOOM)
+
+1. 진행 상황 공유
+- PM: 손유진 (fix/frontend-activity-connection)
+    - FE activity, component화
+    - 오늘 안으로
+- Pair 1: 김솔지 - 한태호 (feature/frontend-activity)
+    - HTTP API 작성 + 테스트
+    - landing - reading 완료.
+    - 오늘 안으로
+- Pair 2:김리안 - 이신원 (fix/backend)
+    - API 구현 거의 완료. 오늘 안으로 bounding box 좌표 api 완료
+    - backend-demo → (OCR, TTS) API 불러오고 받아오는 거 테스트 할 수 있는 파이썬 스크립트 포함하는 브랜치
+    - frontend image compression 추가되면 백엔드 구현도 바뀔 수 있음
+
+<br><br>
+
+2. 해야 할 일
+
+- 오늘 안으로 완료하기로 한 태스크 하기
+- PM 데모 촬영
+- document 정리 → 김리안
+    - main branch readme
+    - class figma (backend/frontend)
+        - 프론트 → feature/front-activity
+        - 백 → fix/backend
+- project schedule sheet 정리
+    - 작성 부탁
+
+
+
+***
+
+# Iteration 3
+## Kick-off meeting 
