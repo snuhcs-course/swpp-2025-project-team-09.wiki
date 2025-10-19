@@ -678,7 +678,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid-iteration meeting 참가
 * ⚠️ Blockers: 
 
 </details>
@@ -771,7 +771,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: FE skeleton refinement & delete unnecessary fiels
 * ⚠️ Blockers: 
 
 </details>
@@ -802,7 +802,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: busy..
 * ⚠️ Blockers: 
 
 </details>
@@ -833,7 +833,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: FE 구현 관련 소통
 * ⚠️ Blockers: 
 
 </details>
@@ -864,7 +864,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: FE pull request review, bounding ui 표현 문제 디버깅
 * ⚠️ Blockers: 
 
 </details>
