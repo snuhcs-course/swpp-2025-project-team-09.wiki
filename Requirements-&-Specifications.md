@@ -258,30 +258,7 @@ However, StoryBridge is designed specifically for **early education environments
         - **When** the app detects the book is not aligned,
         - **Then** I should see a guide message “Fit the page to the screen.”
 
-### **3-3 Adjust Position & Angle**
-
-- As a multicultural child, I can see a guide that says “Adjust Camera Position" so that I can position the page correctly.
-- **User Acceptance Criteria**
-    1. **Guide message for position & angle**
-        - **Given** that I am on the Camera Page,
-        - **When** the app detects the book is tilted or not centered,
-        - **Then** I should see a guide message “Adjust Camera Position.”
-
-### **3-4 Adjust Lighting**
-
-- As a multicultural child, I can see a guide that says “Too Dark" so that I can adjust the lighting around the book.
-- As a multicultural child, I can see a guide that says “Too Bright" so that I can adjust the lighting around the book.
-- **User Acceptance Criteria**
-    1. **Lighting too dark**
-        - **Given** that I am on the Camera Page,
-        - **When** the app detects low brightness,
-        - **Then** I should see a guide message “Too Dark.”
-    2. **Lighting too bright**
-        - **Given** that I am on the Camera Page,
-        - **When** the app detects high brightness,
-        - **Then** I should see a guide message “Too Bright.”
-
-### **3-5 Capture**
+### **3-3 Capture**
 
 - As a multicultural child, I can capture the page automatically without pressing a button, so that I can scan easily.
 - As a multicultural child, I can see a `Go Reading button`, so that I know the page was captured successfully.
