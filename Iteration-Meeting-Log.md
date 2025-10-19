@@ -73,7 +73,7 @@
 
 
 # Iteration 2
-## Kick-off meeting (10/06)
+## Kick-off meeting (10/06 18:00 ~ 18:59, ZOOM)
 1. Iteration 1 review
 
 * Metrics
