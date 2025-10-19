@@ -28,16 +28,18 @@
 ### 2.1.1 High-Level Architecture
 <img width="660" height="328" alt="Architecture" src="https://github.com/user-attachments/assets/6bb1cf2a-bd75-4004-9df3-57974757005d" />
 
-The system consists of **three main modules — Frontend, Backend, and AI —** with **External Storage** for managing image/audio data.
+The system consists of **three main modules — Frontend, Backend, and AI. —**
 
 - **Frontend (Android + Kotlin)**
-  - Built with **Kotlin** and **CameraX** for automatic page capture
-  - Uses **Retrofit** to send captured images to the backend and receive results (translated text, generated audio).
+  - Built with **Kotlin**
+  - Uses **Google ML Kit** for automatic page capture
+  - Communicates with the server via **Retrofit**, sending requests and receiving data such as translated text and generated audio
 
 - **Backend (Django + PostgreSQL)**
-  - Acts as a bridge between the Android client and AI services.  
-  - Stores metadata and results in **PostgreSQL**.  
+  - Serves as the bridge between the Android client and AI services.
+  - Stores metadata and processing results in **PostgreSQL**, a powerful open-source relational database.
   - Handles image upload, OCR (Clova), translation, and TTS (OpenAI).
+  - Utilizes **LangChain** and **LangGraph** to manage AI workflows and orchestrate multi-step language tasks.
 
 - **AI (Clova, OpenAI)**
   - **Clova OCR** extracts Korean text from images.  
@@ -45,7 +47,7 @@ The system consists of **three main modules — Frontend, Backend, and AI —** 
 
 - **Deploy (Amazon EC2)**
   - Server for deployment
-  - Now, we use local development server. We will deploy our code by EC2 instance in Iteration 3.
+  - Now, we use local development server(ngrok). We will deploy our code by EC2 instance in Iteration 3.
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Android Class Diagram
