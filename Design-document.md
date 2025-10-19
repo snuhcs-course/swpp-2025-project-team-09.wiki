@@ -55,18 +55,37 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
+| **LandingActivity** | The first screen shown when the app launches. Displays the app logo briefly before navigating to the main page. |
 | **MainActivity** | The main entry point of the app. Handles navigation to new reading sessions and the settings page. |
-| **SettingActivity** | Manages user preferences such as language and UI options. |
-| **TopNavigationBar** | A reusable top navigation component that sets the page title and handles settings button clicks. |
-| **VoiceSelectActivity** | Allows users to select a voice type (male/female) before starting a reading session. |
-| **CameraActivity** | Uses **CameraX** to automatically capture book pages and upload images to the backend. |
-| **LoadingActivity** | Displays a loading screen while waiting for the backend response and receives OCR/translation/TTS results. |
-| **ReadingActivity** | Shows the translated text and plays the generated audio. Loads image/audio URLs from **S3 storage**. |
-| **FinishActivity** | Appears after a reading session ends and shows a “Return to Main” button after a short delay. |
-| **S3Bucket** | Handles image/audio upload to **Amazon S3** and returns public URLs. |
-| **ProcessImageAPI** | Defines the **Retrofit** interface for sending images and language info to the Django backend (`/api/process_image/`). |
+| **SettingActivity** | Manages user preferences such as language, voice type, and UI options. Saves configurations to local storage. |
+| **StartSessionActivity** | Initializes a new reading session by communicating with the backend to create a session ID. |
+| **VoiceSelectActivity** | Allows users to select a preferred voice type (male/female) before starting a reading session. |
+| **CameraActivity** | Uses **CameraX** to automatically capture book pages and upload images to the backend for OCR and translation. |
+| **LoadingActivity** | Displays a loading screen while waiting for backend processing. Receives OCR/translation/TTS results and session metadata. |
+| **ReadingActivity** | Displays the translated text and plays the generated audio. Loads image and audio URLs from **S3 storage**. |
+| **FinishActivity** | Shown after a reading session ends. Provides a brief summary and a “Return to Main” button after a short delay. |
 
-  
+| Class / Component | Role & Description |
+|-------------------|--------------------|
+| **SessionCard** | Represents a visual card component summarizing past or ongoing reading sessions in the main view. |
+| **TopNavigation** | Common top navigation bar displayed across multiple activities, includes title and back button. |
+| **BottomNavigation** | Persistent bottom navigation menu enabling quick access to key sections (Home, Settings, History). |
+| **LeftOverlay** | Semi-transparent overlay used in **CameraActivity** to guide page alignment for automatic capture. |
+| **Page** | Data model representing a single page within a reading session (includes image URL, text, and audio link). |
+
+| Class / Component | Role & Description |
+|-------------------|--------------------|
+| **UserApi** | Defines API endpoints related to user data (e.g., preferences, login if applicable). |
+| **SessionApi** | Handles backend communication for creating, updating, and retrieving reading sessions. |
+| **ProgressApi** | Manages synchronization of user progress and reading history between client and server. |
+| **PageApi** | Fetches or uploads individual page data, including OCR and translation results. |
+
+| Class / Component | Role & Description |
+|-------------------|--------------------|
+| **RetrofitClient** | Singleton class configuring **Retrofit** with base URL, JSON converter, and authentication headers for all API calls. |
+| **AppSettings** | Utility class managing shared preferences, storing language, voice, and theme settings locally on the device. |
+
+<br><br>
 
 ### 2.2.2 Backend Class Diagram
 <img width="1000" alt="backend_class" src="https://github.com/user-attachments/assets/170c5099-4e5d-4961-bd65-8a449fc28882" />
