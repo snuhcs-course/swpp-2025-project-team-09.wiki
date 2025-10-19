@@ -57,7 +57,8 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Frontend Class Diagram
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6321287c-a9a5-43c5-8f91-9a930e8d8457" />
+<img width="1000" alt="FE class diagram image" src="https://github.com/user-attachments/assets/6c5c9ed1-5f93-4fc8-8088-696f1e1d592d" />
+
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
