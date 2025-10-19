@@ -760,9 +760,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: FE skeleton improvement, PR template
+* 🔧 Today: TA meeting check up 발표
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -791,9 +791,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: TA meeting check up 발표
+* 🔧 Today: none
+* ⚠️ Blockers: none
 
 👤 이신원
 * ✅ Yesterday: 
@@ -822,9 +822,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: none
+* 🔧 Today: FE flow update. skeleton implementation, wrap-up meeting 참가
+* ⚠️ Blockers: BE, FE implementation
 
 👤 이신원
 * ✅ Yesterday: 
@@ -853,9 +853,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: FE flow update. skeleton implementation
+* 🔧 Today: demo 촬영. 제출
+* ⚠️ Blockers: FE bbox, audio feature implementation
 
 👤 이신원
 * ✅ Yesterday: 
