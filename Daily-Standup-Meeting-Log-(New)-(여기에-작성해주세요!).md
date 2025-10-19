@@ -693,8 +693,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today:
+* ✅ Yesterday: Mid-iteration meeting 참가
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -724,8 +724,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today:
+* ✅ Yesterday: X
+* 🔧 Today: BE 페어프로그래밍
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -755,8 +755,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today:
+* ✅ Yesterday: BE 페어프로그래밍
+* 🔧 Today: TA meeting 참가
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -786,8 +786,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today:
+* ✅ Yesterday: TA meeting 참가
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -817,8 +817,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today:
+* ✅ Yesterday: X
+* 🔧 Today: Wrap-up meeting 참가
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -848,8 +848,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today:
+* ✅ Yesterday: Wrap-up meeting 참가
+* 🔧 Today: documentation(main readme, class diagram)
 * ⚠️ Blockers: 
 
 👤 손유진
