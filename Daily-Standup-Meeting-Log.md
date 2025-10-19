@@ -673,7 +673,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid-iteration meeting 참가
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -703,8 +703,8 @@
 * ⚠️ Blockers: none
 
 👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Mid-iteration meeting 참가
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -735,7 +735,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: BE 페어프로그래밍
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -765,8 +765,8 @@
 * ⚠️ Blockers: none
 
 👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: BE 페어프로그래밍
+* 🔧 Today: BE 구현 완성, API 테스트 파이썬 스크립트 작성
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -797,7 +797,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -828,7 +828,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Wrap-up meeting 참가, bounding box 인식 구현
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -858,8 +858,8 @@
 * ⚠️ Blockers: FE bbox, audio feature implementation
 
 👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Wrap-up meeting
+* 🔧 Today: bounding box 인식 개선
 * ⚠️ Blockers: 
 
 👤 한태호
