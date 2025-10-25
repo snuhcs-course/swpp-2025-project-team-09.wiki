@@ -901,3 +901,160 @@
 * ⚠️ Blockers: 
 
 </details>
+
+
+<details>
+<summary>10/21</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today:
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/22</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today:
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/23</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today:
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/24</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today:
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>10/25</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today:
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
