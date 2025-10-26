@@ -32,7 +32,7 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/45648dc2-5afe-4380-8ef5-619f1d248f66" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/76eb4922-19b6-46d2-a2c6-b694dc564345" />
 
 The system consists of **three main modules — Frontend, Backend, and AI. —**
 
