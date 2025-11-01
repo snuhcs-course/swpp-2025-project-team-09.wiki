@@ -870,7 +870,7 @@
 </details>
 
 
-## Iteration 3 (10/20 ~ 11/??) (PM: 이신원)
+## Iteration 3 (10/20 ~ 11/02) (PM: 이신원)
 <details>
 <summary>10/20</summary>
 <br>
@@ -897,7 +897,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: startSession Activity flow 변화 구현
 * ⚠️ Blockers: 
 
 </details>
@@ -991,7 +991,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today:
 * ⚠️ Blockers: 
 
 </details>
@@ -1053,7 +1053,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: pair programming(with 리안) 재생 버튼 - audio play button, progress bar, voice select option(읽어준 후 선택하게 하기)
 * ⚠️ Blockers: 
 
 </details>
