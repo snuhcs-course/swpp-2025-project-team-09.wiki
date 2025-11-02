@@ -5,7 +5,7 @@
   - [2.1 System Architecture](#21-system-architecture)
     - [2.1.1 High-Level Architecture](#211-high-level-architecture)
   - [2.2 Class Diagrams](#22-class-diagrams)
-    - [2.2.1 Frontend Class Diagram](#221-android-class-diagram)
+    - [2.2.1 Frontend Class Diagram](#221-frontend-class-diagram)
     - [2.2.2 Backend Class Diagram](#222-backend-class-diagram)
   - [2.3 Database Model (ER Diagram)](#23-database-model-er-diagram)
   - [2.4 API Specification](#24-api-specification)
@@ -17,8 +17,9 @@
     - [2.4.6 Page: Get Image, OCR, TTS](#246-page-get-image-ocr-tts)
     - [2.4.7 Backend ↔ AI](#247-backend--ai)
 - [3. Testing Plan](#3-testing-plan)
-  - [3.1 Unit & Integration Testing](#31-unit--integration-testing)
-  - [3.2 Acceptance Testing (UAT)](#32-acceptance-testing-uat)
+  - [3.1 Architecture & Testing Goal (MVVM)](#31-architecture--testing-goal-mvvm)
+  - [3.2 Who (Responsibility Assignment)](#32-who-responsibility-assignment)
+  - [3.3 When (Testing Schedule & Trigger)](#33-when-testing-schedule--trigger)
 
 
 # 1. Document Revision History
@@ -28,7 +29,7 @@
 |Rev 1.1|2025-10-5|ER diagram update|
 |Rev 1.2|2025-10-16|System Architecture update|
 |Rev 1.3|2025-10-19|Overall Update: class diagrams, api specification|
-|Rev 1.4|2025-11-2|Api specification update|
+|Rev 1.4|2025-11-2|Api specification & testing plan update|
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
@@ -898,7 +899,6 @@ and overall code quality is maintained across both frontend and backend componen
 | **PR Review Test** | **When Pull Request is created** | Reviewers must **run and verify all test suites** before approving merge | Reviewers |
 | **Integration Test** | After backend–frontend synchronization | Validate end-to-end functionality via staging API | Assigned tester |
 | **UAT (User Acceptance Test)** | After PM approval for release candidate | Verify UAT scenarios (UAT-01 ~ UAT-05) on real devices | PM + All members |
-| **Regression Test** | Before EC2 deployment | Run automated + manual tests for all major flows | Entire team |
 
 ---
 
