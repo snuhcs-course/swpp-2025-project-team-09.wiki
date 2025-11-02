@@ -20,7 +20,7 @@
 |Rev 1.0|2025-10-4|Initial version|
 |Rev 1.1|2025-10-5|Pages Integration|
 |Rev 1.2|2025-10-19|Update Test cases to align with new flow|
-|Rev 1.2|2025-11-2|Minor revision regarding voice selection & cover page|
+|Rev 1.2|2025-11-2|Minor revision on voice selection|
 
 # 2. Project Abstract
 **StoryBridge** is a software solution designed to ensure inclusive storytime for multicultural children who find Korean difficult to understand in Korean kindergartens. Recognizing that nearly all classroom books are exclusively in Korean, StoryBridge transforms physical Korean picture books into interactive, translated reading experiences in a child’s preferred non-Korean language. 
