@@ -876,8 +876,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: FE 구현 마무리
+* 🔧 Today: Kickoff Meeting 참여
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -908,8 +908,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Kickoff 미팅 참여 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -939,8 +939,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -970,8 +970,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: BE testing 코드 작성 with 유진
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1001,8 +1001,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: BE testing 코드 작성 with 유진
+* 🔧 Today: 다문화 통계 조사
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1032,8 +1032,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 다문화 통계 조사
+* 🔧 Today: 중간 회의 참여, 발표 PPT 작성
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1063,8 +1063,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 중간 회의 참여, 발표 PPT 작성
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1094,8 +1094,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1125,8 +1125,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: MVVM 모델 적용 리펙토링
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1156,8 +1156,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: MVVM 모델 적용 리펙토링
+* 🔧 Today: FE test 코드 작성
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1187,8 +1187,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: FE 테스트 코드 작성
+* 🔧 Today: MVVM 모델 분리 error 수정
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1218,8 +1218,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: MVVM 모델 분리 error 수정
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1250,8 +1250,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: 마무리 회의 참여 
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1281,8 +1281,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: 마무리 회의 참여
+* 🔧 Today: MVVM 모델 분리
 * ⚠️ Blockers: 
 
 👤 김리안
