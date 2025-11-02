@@ -892,7 +892,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Kickoff Meeting
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -924,7 +924,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -955,7 +955,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -986,7 +986,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: TA미팅 준비
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1017,7 +1017,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 책 표지 관련 api구현
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1048,7 +1048,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 발표자료 준비
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1079,7 +1079,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 중간미팅 진행, 발표ppt 제작
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1110,7 +1110,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 시험...
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1141,7 +1141,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: DB관련 버그 수정
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1172,7 +1172,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 중간발표 준비
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1203,7 +1203,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 중간발표, TA미팅
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1234,7 +1234,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 표지 및 음성선택 기능 구현 완료
 * ⚠️ Blockers: 
 
 👤 한태호
