@@ -1283,7 +1283,7 @@
 👤 김솔지
 * ✅ Yesterday: 마무리 회의 참여
 * 🔧 Today: MVVM 모델 분리
-* ⚠️ Blockers: 
+* ⚠️ Blockers: FE Feature (main to end) 계속 업데이트 중, mvvm 모델 분리 및 test 어려움
 
 👤 김리안
 * ✅ Yesterday: 
