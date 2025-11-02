@@ -487,8 +487,10 @@ However, StoryBridge is designed specifically for **early education environments
 <img width="200" alt="2-1 Main Page (other desing)" src="https://github.com/user-attachments/assets/346d1056-1976-43fb-8f40-75e348296ded" />
 
 ### 4. Voice Selection Page
+* Take photo of the cover page.
 * Similar layout to 2. Language Selection Page
 * User can choose their voice preference every reading 
+* Before selecting, the user can preview each voice reading the extracted book title aloud, helping them decide which tone they prefer.
 <img width="200" alt="3-1 Choose Voice" src="https://github.com/user-attachments/assets/3c97b269-fd12-4d4f-b576-1e695c660fad" />
 
 ### 5. Camera Page
