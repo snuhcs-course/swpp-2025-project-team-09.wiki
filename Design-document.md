@@ -28,7 +28,7 @@
 |Rev 1.1|2025-10-5|ER diagram update|
 |Rev 1.2|2025-10-16|System Architecture update|
 |Rev 1.3|2025-10-19|Overall Update: class diagrams, api specification|
-
+|Rev 1.4|2025-10-19|Api specification update|
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
@@ -585,6 +585,37 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
               "processed_at": "datetime or null" // when processing finished, null if not ready
             }
             ```
+            
+        - **Status: 400 Bad Request**
+        - **Status: 404 Not Found**
+        - **Status: 500 Internal Server Error**
+
+- 3-4. Upload Cover Image
+    - **Endpoint:** `/process/upload_cover`
+    - **Request (GET)**
+        
+        ```python
+        {
+          "session_id": "string",
+          "lang": "string",
+          "page_index": integer
+        }
+        ```
+        
+    - **Response**
+        - **Status: 200 OK**
+            
+        ```python
+        {
+           "session_id": "string",           # 입력과 동일한 세션 UUID
+           "page_index": 0,                  # 커버 페이지는 항상 0
+           "status": "ready",                # 즉시 완료 상태로 반환
+           "submitted_at": "datetime",       # 업로드 시각 (ISO8601)
+           "title": "string",                # OCR을 통해 추출된 책 제목
+           "tts_male": "string (base64)",    # 남성 보이스 (Echo) 오디오 base64
+           "tts_female": "string (base64)"   # 여성 보이스 (Shimmer) 오디오 base64
+         }
+         ```
             
         - **Status: 400 Bad Request**
         - **Status: 404 Not Found**
