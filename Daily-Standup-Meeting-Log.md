@@ -1246,7 +1246,7 @@
 
 
 <details>
-<summary>11/1</summary>
+<summary>11/01</summary>
 <br>
 
 👤 김솔지
@@ -1277,7 +1277,7 @@
 </details>
 
 <details>
-<summary>11/2</summary>
+<summary>11/02</summary>
 <br>
 
 👤 김솔지
