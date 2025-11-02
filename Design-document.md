@@ -28,7 +28,7 @@
 |Rev 1.1|2025-10-5|ER diagram update|
 |Rev 1.2|2025-10-16|System Architecture update|
 |Rev 1.3|2025-10-19|Overall Update: class diagrams, api specification|
-|Rev 1.4|2025-10-19|Api specification update|
+|Rev 1.4|2025-11-2|Api specification update|
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
