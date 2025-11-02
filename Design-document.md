@@ -841,31 +841,6 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
 
 # 3. Testing Plan
 
-## 3.1 Unit & Integration Testing
-* TBD
-
-| Type | Framework | Coverage Goal | Target Components |
-|------|------------|----------------|-------------------|
-| **Unit Test (Android)** | JUnit, Mockito | ≥ 80% | ViewModel, Camera Controller |
-| **Integration Test (Android)** | Espresso | ≥ 70% | Activity transitions, Retrofit API |
-| **Unit Test (Backend)** | Pytest | ≥ 80% | OCRProcessor, TranslationProcessor, TTSProcessor |
-| **Integration Test (Backend)** | Django TestClient | ≥ 70% | API pipeline (OCR → TTS), Django Views, URLs, and Middleware|
-
-Coverage will be reported per component following the MVVM and modular backend structure.
-
-## 3.2 Acceptance Testing (UAT)
-* TBD
-
-| ID | User Story | Expected Result |
-|----|-------------|-----------------|
-| **UAT-01** | Language selection | Selected language saved; next screen displayed |
-| **UAT-02** | Voice selection | Voice type saved and used for TTS generation |
-| **UAT-03** | Camera auto-capture | Automatically captures when alignment and lighting are good |
-| **UAT-04** | Translation + Emotional TTS | Translated text and expressive narration displayed |
-| **UAT-05** | Reading summary | Reading report shown with playback and session history |
-
-# 3. Testing Plan
-
 ## 3.1 Architecture & Testing Goal (MVVM)
 
 ### Architecture Overview
@@ -891,14 +866,15 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 
 ---
 
-### 🎯 **Testing Goals**
-- Ensure full end-to-end validation from **image upload → OCR → Translation → TTS → UI playback**
-- Maintain **consistent UX** under variable network conditions
-- Achieve **≥ 80% coverage** for all business logic (Model & ViewModel / Modules)
-- Achieve **≥ 70% coverage** for integration layers (UI & APIs)
-- Enable automated regression detection through **CI/CD pipelines**
+### Acceptance Testing (UAT)
 
----
+| ID | User Story | Expected Result |
+|----|-------------|-----------------|
+| **UAT-01** | Language selection | Selected language saved; next screen displayed |
+| **UAT-02** | Voice selection | Voice type saved and used for TTS generation |
+| **UAT-03** | Camera auto-capture | Automatically captures when alignment and lighting are good |
+| **UAT-04** | Translation + Emotional TTS | Translated text and expressive narration displayed |
+| **UAT-05** | Reading summary | Reading report shown with playback and session history |
 
 ## 3.2 Who (Responsibility Assignment)
 
