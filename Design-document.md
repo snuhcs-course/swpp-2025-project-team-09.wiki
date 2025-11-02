@@ -168,6 +168,7 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
 | Name | Endpoint | Type | Description | Related Activity |
 |---|---|---|---|---|
 |processUpload()|/process/upload|POST|캡쳐한 이미지 업로드.|StartSessionActivity <br> CameraActivity|
+|processUpload()|/process/upload_cover|POST|캡쳐한 표지 이미지 업로드. 책 제목 및, 남성/여성 TTS 샘플 받아오기|StartSessionActivity <br> CameraActivity|
 |processCheckOCRTranslation()|/process/check_ocr|GET|OCR, 번역 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity|
 |processCheckTTS()|/process/check_tts|GET|TTS 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity <br> ReadingActivity|
 
