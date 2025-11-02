@@ -868,37 +868,49 @@ Coverage will be reported per component following the MVVM and modular backend s
 
 ## 3.1 Architecture & Testing Goal (MVVM)
 
-### 🧩 Architecture Overview
-StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the Android frontend, and a **modular layered structure (Controller–Module–Model)** for the backend.  
-Each layer will be tested independently to ensure reliability and fault isolation.
+### Architecture Overview
+StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the Android frontend and a **modular layered structure (Controller–Module–Model)** for the Django backend.  
 
-| Component | Role | Test Focus | Framework | Coverage Target |
-|------------|------|-------------|------------|-----------------|
-| **Model** | Handles business logic, data persistence, and API integration | Validate business rules, data schema, and transformation logic | JUnit (Kotlin), Pytest (Python) | ≥ 80% |
-| **ViewModel** | Manages UI state, exposes LiveData, interacts with Model | Verify data flow between View and Model, state updates, and API call responses | JUnit, Mockito | ≥ 80% |
-| **View (Activity / Fragment)** | UI presentation and user interaction | UI flow, error displays, button logic, navigation, accessibility | Espresso (Android UI Test) | ≥ 70% |
-| **Backend Controller Layer** | Handles REST endpoints | Endpoint correctness, status codes, input validation | Django TestClient | ≥ 70% |
-| **Backend Module Layer** | OCR / Translation / TTS workflow orchestration | Mock AI responses, ensure sequential execution and data consistency | Pytest, Mock API | ≥ 80% |
-| **Database / Model Layer** | Entity relationships and data integrity | CRUD operations, cascading deletes, FK relationships | Pytest + Django ORM | ≥ 80% |
+---
 
-### 🎯 Testing Goals
-- Ensure end-to-end validation from **image upload → OCR → Translation → TTS → UI playback**  
-- Maintain **consistent user experience** under variable network latency  
-- Achieve **≥ 80% coverage** for business logic (Model & ViewModel) and **≥ 70%** for UI and backend endpoints  
-- Detect regressions automatically through **pre-merge CI testing**
+### **Frontend (Android – MVVM)**
+| Type | Framework | Coverage Goal | Target Components |
+|------|------------|----------------|-------------------|
+| **Unit Test (Android)** | **JUnit, Mockito** | ≥ 80% | **Model**, **ViewModel**, Camera Controller |
+| **Integration Test (Android)** | **Espresso** | ≥ 80% | Activity transitions, Retrofit API communication |
+| **Focus** |  |  | Validate MVVM data flow (View ↔ ViewModel ↔ Model), user interaction logic, lifecycle handling, and network response behavior. |
+
+---
+
+### **Backend (Django – Modular Layered)**
+| Type | Framework | Coverage Goal | Target Components |
+|------|------------|----------------|-------------------|
+| **Unit Test (Backend)** | **Pytest** | ≥ 80% | OCRProcessor, TranslationProcessor, TTSProcessor, Django Models |
+| **Integration Test (Backend)** | **Django TestClient** | ≥ 80% | Full API pipeline (OCR → Translation → TTS), Views, URLs, Middleware |
+| **Focus** |  |  | Validate AI workflow orchestration, endpoint responses, DB model logic, and REST API consistency. |
+
+---
+
+### 🎯 **Testing Goals**
+- Ensure full end-to-end validation from **image upload → OCR → Translation → TTS → UI playback**
+- Maintain **consistent UX** under variable network conditions
+- Achieve **≥ 80% coverage** for all business logic (Model & ViewModel / Modules)
+- Achieve **≥ 70% coverage** for integration layers (UI & APIs)
+- Enable automated regression detection through **CI/CD pipelines**
 
 ---
 
 ## 3.2 Who (Responsibility Assignment)
 
-| Team Role | Member | Responsibility |
-|------------|---------|----------------|
-| **PM (Project Manager)** | [Name] | Approves testing plan, reviews coverage reports, manages CI/CD integration |
-| **Frontend Developer 1 (Android)** | [Name] | Unit tests for ViewModel & Model classes (JUnit, Mockito) |
-| **Frontend Developer 2 (Android)** | [Name] | UI & integration tests for Activities and Navigation (Espresso) |
-| **Backend Developer 1** | [Name] | Unit tests for OCRProcessor, TTSProcessor, TranslationProcessor |
-| **Backend Developer 2** | [Name] | Integration tests for Django Views and REST APIs |
-| **All Members** | — | Perform regression testing before releases; peer review each other’s test PRs |
+All test codes for the existing implementation have been written by the **Solji Kim** and **Yujin Son** pair.  
+They were responsible for establishing the initial testing framework, including both unit and integration tests,  
+covering all modules developed up to the current iteration.  
+
+From this point onward, the **developer who writes the feature code will also be responsible for writing the corresponding test code**.  
+Every new feature or module must include its own test code within the same pull request (PR).  
+When a PR is submitted, **reviewers are required to run all test suites and verify the results** before approving the merge.  
+This approach ensures that testing remains consistent, early bugs are detected,  
+and overall code quality is maintained across both frontend and backend components.
 
 ---
 
@@ -906,20 +918,11 @@ Each layer will be tested independently to ensure reliability and fault isolatio
 
 | Stage | Trigger | Description | Responsible |
 |--------|----------|--------------|--------------|
-| **Local Unit Test** | On each feature branch commit | Run JUnit/Pytest locally; ensure individual component stability | Individual developer |
-| **Pre-Merge CI Test** | Before PR merge to `develop` branch | GitHub Actions or Jenkins automatically run full test suite | All developers |
-| **Integration Test** | After backend–frontend sync | Run end-to-end tests using staging API endpoints | Assigned test owner |
-| **UAT (User Acceptance Test)** | After PM approval for release candidate | Conduct on real device and server; verify user scenarios (UAT-01 ~ UAT-05) | PM + All Members |
-| **Regression Test** | Before deployment to EC2 | Automated + manual test of all major functions | Entire team |
+| **Local Unit Test** | On each feature branch commit | Run JUnit/Pytest locally to ensure stability before PR | Code author |
+| **PR Review Test** | **When Pull Request is created** | Reviewers must **run and verify all test suites** before approving merge | Reviewers |
+| **Integration Test** | After backend–frontend synchronization | Validate end-to-end functionality via staging API | Assigned tester |
+| **UAT (User Acceptance Test)** | After PM approval for release candidate | Verify UAT scenarios (UAT-01 ~ UAT-05) on real devices | PM + All members |
+| **Regression Test** | Before EC2 deployment | Run automated + manual tests for all major flows | Entire team |
 
 ---
 
-## 3.4 Reporting & Metrics
-
-- **Coverage Reports:**  
-  - Android: `jacocoTestReport` (Gradle) → generates `.xml` & HTML reports  
-  - Backend: `pytest --cov=.` → generates coverage summary in CI  
-- **CI Integration:**  
-  - Pull requests fail automatically if coverage falls below threshold  
-  - Weekly test summary shared via Slack or Notion  
-  - All test logs stored in `/reports/test/` folder for traceability
