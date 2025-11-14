@@ -1334,7 +1334,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Iteration Kick-off meeting
 * ⚠️ Blockers: 
 
 </details>
@@ -1366,7 +1366,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 예비군...
 * ⚠️ Blockers: 
 
 </details>
@@ -1397,7 +1397,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Heuristic evaluation 준비
 * ⚠️ Blockers: 
 
 </details>
@@ -1428,7 +1428,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 중국어 번역 후 tts 박스 띄우는 로직 구현 (완료)
 * ⚠️ Blockers: 
 
 </details>
