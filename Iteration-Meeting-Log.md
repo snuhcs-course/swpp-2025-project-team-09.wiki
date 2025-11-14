@@ -249,10 +249,10 @@
 # Iteration 4
 ## Kick-off meeting (11/10 17:30 ~ 18:10, ZOOM)
 
-* Metrics
-   * TM: 0.8214
 
 1. Iteration 3 review
+
+* Metrics
 TM: 0.9
 Average PHM per iteration :1.1
 Load Factor: 1.05 (Good)!
@@ -309,4 +309,30 @@ Heuristic Evaluation 전까지 (6일)
 
 <br><br>
 ## Mid-Iteration meeting (11/10 18:00 ~ 19:00, ZOOM)
+1. Pair Programming에서 완료한 것들 체크 (Schedule Sheet 작성 강조!)
+- Pair 1: 김솔지 - 김리안
+    - [x]  previous readings 재검토 및 실행 ← backend 확인
+    - [x]  finish button 통해서만 나갈 수 있도록
+    - [x]  세션에서 쉽게 나가지 못하도록
+    - [x]  중국어 번역 검토
+    - [x]  텍스트 박스 클립 문제 해결
+
+- Pair 2: 손유진 - 이신원 - 한태호
+    - [x]  Reading activity 컴포넌트 연결
+    - [x]  왼쪽 사이드 패널 제일 위로
+    - [x]  보이스 선택 아이콘 삭제
+    - [x]  앱 이름, 아이콘 수정
+    - [x]  커버 촬영 - 본문 촬영 페이지 지시 명확하게 (ml kit 중복도 해결)
+    - [x]  텍스트 박스 UI 변경
+    - [x]  Decide session / Content instruction
+        - [x]  activity → MVVM 으로 리팩토링
+    - [x]  배경색
+    - [x]  inset (보라색 테마 끔찍해) 삭제
+    - [x]  보이스 선택 내용 바꾸기 (조교님 피드백 반영)
+    - [x]  전체 flow에서의 redo button 만들기(각 화면에서 뒤로가기 눌렀을 때 어떤 화면이 나오는 것이 좋을지에 대한 논의 필요?)
+    - [x]  네비게이션 바 ui 자잘하게 오류 나는 거 (그림자!)
+    - [x]  left panel ui 수정
+    - [x]  인덱스 불일치 문제 해결
+
+
 
