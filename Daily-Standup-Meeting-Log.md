@@ -1713,34 +1713,3 @@
 
 </details>
 
-<details>
-<summary>11/16</summary>
-<br>
-
-👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: End of iteration meeting
-* ⚠️ Blockers: 
-
-👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 한태호
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-</details>
-
