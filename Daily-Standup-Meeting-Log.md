@@ -1572,7 +1572,7 @@
 
 👤 손유진
 * ✅ Yesterday: 
-* 🔧 Today: https://github.com/snuhcs-course/swpp-2025-project-team-09/wiki/_new
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 이신원
@@ -1588,111 +1588,17 @@
 </details>
 
 <details>
-<summary>10/29</summary>
+<summary>11/13</summary>
 <br>
 
 👤 김솔지
-* ✅ Yesterday: MVVM 모델 적용 리펙토링
-* 🔧 Today: FE test 코드 작성
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: X
-* ⚠️ Blockers: 
-
-👤 손유진
-* ✅ Yesterday: 
 * 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 중간발표 준비
-* ⚠️ Blockers: 
-
-👤 한태호
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-</details>
-
-<details>
-<summary>10/30</summary>
-<br>
-
-👤 김솔지
-* ✅ Yesterday: FE 테스트 코드 작성
-* 🔧 Today: MVVM 모델 분리 error 수정
-* ⚠️ Blockers: 
-
-👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: X
-* ⚠️ Blockers: 
-
-👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 중간발표, TA미팅
-* ⚠️ Blockers: 
-
-👤 한태호
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-</details>
-
-<details>
-<summary>10/31</summary>
-<br>
-
-👤 김솔지
-* ✅ Yesterday: MVVM 모델 분리 error 수정
-* 🔧 Today: X
-* ⚠️ Blockers: 
-
-👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: X
-* ⚠️ Blockers: 
-
-👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 표지 및 음성선택 기능 구현 완료
-* ⚠️ Blockers: 
-
-👤 한태호
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
-
-</details>
-
-
-<details>
-<summary>11/01</summary>
-<br>
-
-👤 김솔지
-* ✅ Yesterday: X
-* 🔧 Today: 마무리 회의 참여 
-* ⚠️ Blockers: 
-
-👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: pair programming(with 태호)
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1713,17 +1619,17 @@
 </details>
 
 <details>
-<summary>11/02</summary>
+<summary>11/15</summary>
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 마무리 회의 참여
-* 🔧 Today: MVVM 모델 분리
-* ⚠️ Blockers: FE Feature (main to end) 계속 업데이트 중, mvvm 모델 분리 및 test 어려움
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: X
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 손유진
