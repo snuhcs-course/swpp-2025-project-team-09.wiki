@@ -247,7 +247,7 @@
 ***
 
 # Iteration 4
-## Kick-off meeting 
+## Kick-off meeting (11/10 17:30 ~ 18:10, ZOOM)
 
 * Metrics
    * TM: 0.8214
@@ -306,3 +306,7 @@ Heuristic Evaluation 전까지 (6일)
 - 코드 refactoring
 - frontend testing github action set up
 - 변경된 구현 사항에 맞춰서 documentation update
+
+<br><br>
+## Mid-Iteration meeting (11/10 18:00 ~ 19:00, ZOOM)
+
