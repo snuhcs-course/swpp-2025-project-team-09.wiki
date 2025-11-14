@@ -1307,8 +1307,7 @@
 
 </details>
 
-<details> 
-<summary style="font-size:24px; font-weight:bold;">Iteration 4 (11/03 ~ 11/15) (PM: 한태호)</summary>
+## Iteration 3 (11/03 ~ 11/15) (PM: 한태호)
 <details>
 <summary>11/03</summary>
 <br>
@@ -1742,6 +1741,5 @@
 * 🔧 Today: 
 * ⚠️ Blockers: 
 
-</details>
 </details>
 
