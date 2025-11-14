@@ -252,7 +252,12 @@
 * Metrics
    * TM: 0.8214
 
-1. 수정 필요하다고 느낀 점 공유
+1. Iteration 3 review
+TM: 0.9
+Average PHM per iteration :1.1
+Load Factor: 1.05 (Good)!
+
+- 수정 필요하다고 느낀 점 공유
     - 기능
         - 중국어 기능
         - 카메라 글자 없는 곳 찍었을 때 에러 핸들링
