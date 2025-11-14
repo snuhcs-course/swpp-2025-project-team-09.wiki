@@ -1459,7 +1459,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: ngrok에서 EC2로 서버 변경
 * ⚠️ Blockers: 
 
 </details>
@@ -1490,7 +1490,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 </details>
@@ -1522,7 +1522,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair programming (with everybody)
 * ⚠️ Blockers: 
 
 </details>
@@ -1552,7 +1552,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid iteration Meeting
 * ⚠️ Blockers: 
 
 </details>
@@ -1583,7 +1583,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair prgramming 이후 추가된 버그와 기능 해결(DecideSave와 finish 사이의 무한 루프 문제 등)
 * ⚠️ Blockers: 
 
 </details>
@@ -1645,7 +1645,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Ta meeting preperation + Class Diagram 수정
 * ⚠️ Blockers: 
 
 </details>
@@ -1676,7 +1676,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Class Digram 수정 사항 반영 
 * ⚠️ Blockers: 
 
 </details>
