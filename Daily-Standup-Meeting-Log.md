@@ -1307,7 +1307,7 @@
 
 </details>
 
-## Iteration 3 (11/03 ~ 11/15) (PM: 한태호)
+## Iteration 4 (11/03 ~ 11/15) (PM: 한태호)
 <details>
 <summary>11/03</summary>
 <br>
@@ -1319,7 +1319,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Iteration Kick-off meeting
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1351,7 +1351,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 유치원 (User Study) 연락
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1382,7 +1382,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Heuristic evaluation 준비
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1413,7 +1413,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Heuristic evaluation
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1444,7 +1444,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: 어린이 친화적인 중국어로 변경
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1475,7 +1475,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1507,7 +1507,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair programming day
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1537,7 +1537,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid iteration Meeting
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1568,7 +1568,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair prgramming 이후 추가된 버그와 기능 해결
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1599,7 +1599,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair prgramming 이후 추가된 버그와 기능 해결
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1630,7 +1630,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Ta meeting
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1661,7 +1661,7 @@
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: View model testing code 작성
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1693,7 +1693,38 @@
 
 👤 김리안
 * ✅ Yesterday: 
+* 🔧 Today: View model testing code 작성
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
 * 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>11/16</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: End of iteration meeting
 * ⚠️ Blockers: 
 
 👤 손유진
