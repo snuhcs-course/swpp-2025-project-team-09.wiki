@@ -1308,7 +1308,7 @@
 </details>
 
 <details> 
-<summary> ## Iteration 4 (11/03 ~ 11/15) (PM: 한태호) </summary>
+<summary style="font-size:24px; font-weight:bold;">Iteration 4 (11/03 ~ 11/15) (PM: 한태호)</summary>
 <details>
 <summary>11/03</summary>
 <br>
