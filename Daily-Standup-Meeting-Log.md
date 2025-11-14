@@ -1438,13 +1438,13 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: BE testing 코드 작성 with 유진
-* 🔧 Today: 다문화 통계 조사
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: X
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1454,7 +1454,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 책 표지 관련 api구현
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1465,17 +1465,17 @@
 </details>
 
 <details>
-<summary>10/25</summary>
+<summary>11/09</summary>
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 다문화 통계 조사
-* 🔧 Today: 중간 회의 참여, 발표 PPT 작성
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: pair programming(with 태호) 재생 버튼 - audio play button, progress bar, voice select option(읽어준 후 선택하게 하기)
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1485,38 +1485,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 발표자료 준비
-* ⚠️ Blockers: 
-
-👤 한태호
-* ✅ Yesterday: 
-* 🔧 Today: pair programming(with 리안) 재생 버튼 - audio play button, progress bar, voice select option(읽어준 후 선택하게 하기)
-* ⚠️ Blockers: 
-
-</details>
-
-<details>
-<summary>10/26</summary>
-<br>
-
-👤 김솔지
-* ✅ Yesterday: 중간 회의 참여, 발표 PPT 작성
-* 🔧 Today: X
-* ⚠️ Blockers: 
-
-👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: X
-* ⚠️ Blockers: 
-
-👤 손유진
-* ✅ Yesterday: 
 * 🔧 Today: 
-* ⚠️ Blockers: 
-
-👤 이신원
-* ✅ Yesterday: 
-* 🔧 Today: 중간미팅 진행, 발표ppt 제작
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1527,17 +1496,16 @@
 </details>
 
 <details>
-<summary>10/27</summary>
+<summary>11/10</summary>
 <br>
-
 👤 김솔지
-* ✅ Yesterday: X
-* 🔧 Today: X
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: X
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1547,7 +1515,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 시험...
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1558,17 +1526,17 @@
 </details>
 
 <details>
-<summary>10/28</summary>
+<summary>11/11</summary>
 <br>
 
 👤 김솔지
-* ✅ Yesterday: X
-* 🔧 Today: MVVM 모델 적용 리펙토링
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: X
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1578,7 +1546,38 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: DB관련 버그 수정
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>11/12</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: https://github.com/snuhcs-course/swpp-2025-project-team-09/wiki/_new
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 한태호
