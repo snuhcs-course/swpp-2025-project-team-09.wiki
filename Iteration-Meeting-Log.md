@@ -334,5 +334,57 @@ Heuristic Evaluation 전까지 (6일)
     - [x]  left panel ui 수정
     - [x]  인덱스 불일치 문제 해결
 
+남아 있는 지점들 확인 
+- [x]  Discard or save 부분 검토
+- [ ]  previous readings 색 적용 (styles.xml에 정의되어 있음)
+- [x]  previous readings 끝낼 때 decide save 스킵하도록
+- [x]  Congratulations! 페이지 스탯 (신원)
+- [ ]  코드 리팩토링
+
+2. 앞으로 해야 할 TODO list 작성 
+- ~~Audio play button 잘 안 나오는 경우 다수 발생 (tts 오류인지 체크 해야 할 듯?)~~
+- bottom bar -> 버튼 옆에 스티커 기능으로 이동한 버튼의 원상 복구 기능 구현하기
+    - 섞였을 경우 어떤 텍스트 박스가 어디에 위치하는지 사용자가 모를 수도 있음
+- Latency 관련
+    - Loading bar - 조금 스무스하게 쭉 나아가는 게 가능할까? (현재 앞에가 너무 빠르고 뒤에가 느리니)
+    - UI 측면에서의 우회(본문 이미지 처리 시에는 단순한 로딩 화면 조금 interactive 혹은 더 informative/active 한 방향으로 수정?)
+- 제목 찍는 activity 관련  수정 (~~제목 tts는 이제 할 필요 없고- 표지 화면으로 previosu reading 업데이트 하기~~) - (backend 수정도 필요하니 deploy 잊지 말고!)
+
+3. Discussion
+- 두 가지 이상의 텍스트 박스가 있을 때/ tts 받아오기 전에 스티커 기능을 움직였을 경우 받아오면 다시 원래 위치로 돌아가는 상황 (해결 할 것인지)
+- 지금 신원이 구현해준 redo button android default로 제공하는 ui 사용하는 데/ xml 추가해서 테마 맞춰서 가는 게 맞을 듯?
+    - Button → android.widget.Button으로 수정
+
+4. Task 분배
+- PM: 한태호
+    - Design doc (figma로 이미지로 flow chart 그리기) / file md
+    - 내부 데이터베이스 한 번 확인해야 할 듯?
+    
+- Pair 1: 김솔지 - 김리안
+    - loading bar 비율/스텝/속도 자연스럽도록 조정
+    - TTS 로딩 때 bounding box 자동으로 원래 위치로 돌아가는 문제 해결
+    - TTS 오디오 제대로 나오는지 확인
+        - tts 실행 중에 page traversal 하면 오디오 버튼 play 버튼 누르면 기존에 play 하던 거 나옴
+    - 제목 NULL로 나오는 문제 해결
+    - ML kit 스캔 삭제 시에 reading 하고 있는 경우 main Activity 말고 기존 reading으로 돌아가야 함
+        - 고쳤던 기록 있음
+    - Main Activity 내 레이아웃 (의도는 3열, 위 아래 마진 추가 필요)
+
+- Pair 2: 손유진 - 이신원
+    - Congratulations!에 보이는 스탯 (페이지, 단어 수, 시간) (신원)
+        - 어떤 스탯을 보여줄 건지
+        - previous readings에는 무엇을 보여줄지? → 시간만 다시 체크.
+    - 제목이 잘못 설정되는 문제 → 알고리즘 수정 (신원) - 목요일까지 노력해봄..
+    - Redo 팝업 UI 추가 (신원)
+    - Bounding Box min_width 설정? (유진) → 해결
+    - previous readings 관련 (유진)
+        - 정렬 (최신 세션이 앞으로) (백엔드 구현) → 해결 (프론트 엔드)
+        - 사진을 눌러도 플레이 되도록  → 해결
+        - MM/DD 삭제하고 쓰레기 버튼 추가 → 해결
+            - 실제 기능은 안 될 수도?
+
+- 모두 → schedule sheet 업데이트
+- 조교님 → 중간에 나갈 경우의 handling은 어떻게 할 것인지 (데이터 베이스에서 삭제?). previous readings의 역할이 무엇인가. 유저에게 어느정도의 자유도를 줄 것인가
+
 
 
