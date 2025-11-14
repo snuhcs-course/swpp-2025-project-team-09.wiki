@@ -272,9 +272,10 @@ Load Factor: 1.05 (Good)!
         - frontend testing github action set up
         - 변경된 구현 사항에 맞춰서 documentation update
 
-2. 목표 (Heuristic Evaluation 전과 후로 구분)
+---
 
-### Heuristic Evaluation 전까지 (6일)
+2. 목표 (Heuristic Evaluation 전과 후로 구분)
+Heuristic Evaluation 전까지 (6일)
 - PR 병합
     - Deployment, Testing/backend, Feature/cover page
     - frontend ui 작업에 필요
