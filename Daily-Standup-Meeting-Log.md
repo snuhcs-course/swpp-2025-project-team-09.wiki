@@ -1465,6 +1465,38 @@
 </details>
 
 <details>
+<summary>11/08</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+
+<details>
 <summary>11/09</summary>
 <br>
 
@@ -1617,6 +1649,38 @@
 * ⚠️ Blockers: 
 
 </details>
+
+<details>
+<summary>11/14</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
 
 <details>
 <summary>11/15</summary>
