@@ -243,3 +243,60 @@
 
 # Iteration 3
 ## Kick-off meeting 
+
+***
+
+# Iteration 4
+## Kick-off meeting 
+
+* Metrics
+   * TM: 0.8214
+
+1. 수정 필요하다고 느낀 점 공유
+    - 기능
+        - 중국어 기능
+        - 카메라 글자 없는 곳 찍었을 때 에러 핸들링
+        - 번역 불확실성 줄이기 + 안전성 기능 추가(데이터셋 기반?)
+        - previous reading(card box 형태 - 이전 reading data set)
+        - finish reading 페이지 구현
+            - 세션 끝에 저장 여부 결정
+            - 세션 끝에 encouraging한 부분 추가
+    - 기타
+        - 코드 refactoring
+        - UI 업데이트
+        - frontend testing github action set up
+        - 변경된 구현 사항에 맞춰서 documentation update
+
+2. 목표 (Heuristic Evaluation 전과 후로 구분)
+
+### Heuristic Evaluation 전까지 (6일)
+- PR 병합
+    - Deployment, Testing/backend, Feature/cover page
+    - frontend ui 작업에 필요
+- UI 업데이트
+- 중국어 기능 (1순위)
+- previous reading(card box 형태 - 이전 reading data set) (2순위)
+- finish reading 페이지 구현 (3순위)
+    - 세션 끝에 저장 여부 결정
+    - 세션 끝에 encouraging한 부분 추가
+
+- PM (한태호)
+    - PR 병합
+    - CI 확인. 계속해서 빌드에서 에러 안 나는지 확인. 에러 확인.
+    - Heuristic Evaluation 준비
+- pair1 - (김리안, 김솔지) 구현
+    - MVVM 형태로 변경
+    - 중국어 기능
+    - previous reading
+- pair2 - (이신원, 손유진)
+    - PR 병합
+    - UI 업데이트
+
+
+### Heuristic Evaluation 이후
+
+- 카메라 글자 없는 곳 찍었을 때 에러 핸들링
+- 번역 불확실성 줄이기 + 안전성 기능 추가(데이터셋 기반?)
+- 코드 refactoring
+- frontend testing github action set up
+- 변경된 구현 사항에 맞춰서 documentation update
