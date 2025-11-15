@@ -33,7 +33,6 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/76eb4922-19b6-46d2-a2c6-b694dc564345" />
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/ac0d51ec-1a57-4eec-ba3b-4cdc4c427fe6" />
 
 The system consists of **three main modules — Frontend, Backend, and AI. —**
@@ -59,6 +58,7 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 ## 2.2. Class Diagrams
 ### 2.2.1 Frontend Class Diagram
 <img width="1000" alt="FE class diagram image" src="https://github.com/user-attachments/assets/6c5c9ed1-5f93-4fc8-8088-696f1e1d592d" />
+<img width="1000" alt="FE class diagram image" src="https://github.com/user-attachments/assets/62c99f38-f221-4866-b443-d8a21d307ade" />
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
