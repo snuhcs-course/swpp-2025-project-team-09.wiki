@@ -34,6 +34,7 @@
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/76eb4922-19b6-46d2-a2c6-b694dc564345" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ac0d51ec-1a57-4eec-ba3b-4cdc4c427fe6" />
 
 The system consists of **three main modules — Frontend, Backend, and AI. —**
 
@@ -42,9 +43,9 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
   - Uses **Google ML Kit** for automatic page capture
   - Communicates with the server via **Retrofit**, sending requests and receiving data such as translated text and generated audio
 
-- **Backend (Django + PostgreSQL)**
+- **Backend (Django + sqlite3)**
   - Serves as the bridge between the Android client and AI services.
-  - Stores metadata and processing results in **PostgreSQL**, a powerful open-source relational database.
+  - Stores metadata and processing results in **SQLite3**, a lightweight, serverless, and self-contained SQL database engine.
   - Handles image upload, OCR (Clova), translation, and TTS (OpenAI).
   - Utilizes **LangChain** and **LangGraph** to manage AI workflows and orchestrate multi-step language tasks.
 
@@ -54,12 +55,10 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 
 - **Deploy (Amazon EC2)**
   - Server for deployment
-  - Now, we use local development server(ngrok). We will deploy our code by EC2 instance in Iteration 3.
 
 ## 2.2. Class Diagrams
 ### 2.2.1 Frontend Class Diagram
 <img width="1000" alt="FE class diagram image" src="https://github.com/user-attachments/assets/6c5c9ed1-5f93-4fc8-8088-696f1e1d592d" />
-
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
@@ -877,21 +876,8 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 | **UAT-04** | Translation + Emotional TTS | Translated text and expressive narration displayed |
 | **UAT-05** | Reading summary | Reading report shown with playback and session history |
 
-## 3.2 Who (Responsibility Assignment)
 
-All test codes for the existing implementation have been written by the **Solji Kim** and **Yujin Son** pair.  
-They were responsible for establishing the initial testing framework, including both unit and integration tests,  
-covering all modules developed up to the current iteration.  
-
-From this point onward, the **developer who writes the feature code will also be responsible for writing the corresponding test code**.  
-Every new feature or module must include its own test code within the same pull request (PR).  
-When a PR is submitted, **reviewers are required to run all test suites and verify the results** before approving the merge.  
-This approach ensures that testing remains consistent, early bugs are detected,  
-and overall code quality is maintained across both frontend and backend components.
-
----
-
-## 3.3 When (Testing Schedule & Trigger)
+## 3.3 Coverage (Testing Schedule & Trigger)
 
 | Stage | Trigger | Description | Responsible |
 |--------|----------|--------------|--------------|
