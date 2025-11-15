@@ -74,6 +74,7 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 | **FinishActivity** | Shown after a reading session ends. Provides a brief summary about the session(time, pages, word counts) to encourage users. |
 | **DecideSaveActivity** | Shows save/discard option that user can decide whether to save session. Return to Main button shows up after selection.|
 
+
 | Class / Component | Role & Description |
 |-------------------|--------------------|
 | **SessionCard** | Represents a visual card component summarizing past or ongoing reading sessions in the main view. |
@@ -81,12 +82,14 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 | **BottomNavigation** | Persistent bottom navigation mene while reading that shows page information. Also provides buttons for adding page, and traversal to previous/next page. |
 | **LeftOverlay** | Semi-transparent overlay used in **ReadingActivity** to for traversal between arbitrary pages.|
 
+
 | Class / Component | Role & Description |
 |-------------------|--------------------|
 | **UserApi** | Defines API endpoints related to user data (e.g., preferences, login if applicable). |
 | **SessionApi** | Handles backend communication for creating, updating, and retrieving reading sessions. |
 | **ProgressApi** | Manages synchronization of user progress and reading history between client and server. |
 | **PageApi** | Fetches or uploads individual page data, including OCR and translation results. |
+
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
@@ -96,7 +99,7 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 <br><br>
 
 ### 2.2.2 Backend Class Diagram
-<img width="1000" alt="backend_class" src="https://github.com/user-attachments/assets/170c5099-4e5d-4961-bd65-8a449fc28882" />
+<img width="1000" alt="backend_class" src="https://github.com/user-attachments/assets/56930c91-30f5-4bfc-8fe9-5d64c55c3c5a" />
 
 **Module Layer**
 | Class / Component | Role & Description |
