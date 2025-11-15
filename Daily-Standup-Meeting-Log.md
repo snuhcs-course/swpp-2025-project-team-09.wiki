@@ -1324,8 +1324,8 @@
 
 👤 손유진
 * ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* 🔧 Today: Iteration Kick-off meeting
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1355,9 +1355,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Iteration Kick-off meeting
+* 🔧 Today: Making UI resources (xml, png, component)
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1386,9 +1386,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Making UI resources (xml, png, component)
+* 🔧 Today: Apply UI resources to real layout files
+* ⚠️ Blockers: Connect newly created component to reading activity
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1417,9 +1417,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Apply UI resources to real layout files
+* 🔧 Today: Heuristic evaluation day
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1448,9 +1448,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Heuristic evaluation day
+* 🔧 Today: None
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1479,9 +1479,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: None
+* 🔧 Today: None
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1511,9 +1511,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: None
+* 🔧 Today: Pair programming day (prdefined voice play, Reading activity UI connection, text box UI etc.)
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1541,9 +1541,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Pair programming day (prdefined voice play, Reading activity UI connection, text box UI etc.)
+* 🔧 Today: Mid iteration Meeting, Text box clipping and ui issue, page index issue, bottom nav and left panel ui issue
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1572,9 +1572,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Mid iteration Meeting, Text box clipping and ui issue, page index issue, bottom nav and left panel ui issue
+* 🔧 Today: Main Activity Session card UI layout and discard feature
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1603,8 +1603,8 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Main Activity Session card UI layout and discard feature
+* 🔧 Today: None
 * ⚠️ Blockers: 
 
 👤 이신원
@@ -1634,9 +1634,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: None
+* 🔧 Today: TA meeting
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1665,9 +1665,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: TA meeting
+* 🔧 Today: None
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1694,6 +1694,37 @@
 👤 김리안
 * ✅ Yesterday: 
 * 🔧 Today: View model testing code 작성
+* ⚠️ Blockers: 
+
+👤 손유진
+* ✅ Yesterday: None
+* 🔧 Today: BE testing code review
+* ⚠️ Blockers: None
+
+👤 이신원
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 한태호
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+</details>
+
+<details>
+<summary>11/16</summary>
+<br>
+
+👤 김솔지
+* ✅ Yesterday: 
+* 🔧 Today: 
+* ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: 
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 손유진
