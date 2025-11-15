@@ -96,6 +96,8 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 | **RetrofitClient** | Singleton class configuring **Retrofit** with base URL, JSON converter, and authentication headers for all API calls. |
 | **AppSettings** | Utility class managing shared preferences such as storing language. |
 
+For more information like specific member functions or MVVM pattern implementations refer to [FrontEnd Class diagram](https://github.com/snuhcs-course/swpp-2025-project-team-09/wiki/FrontEnd-Class-diagram) page.
+ 
 <br><br>
 
 ### 2.2.2 Backend Class Diagram
