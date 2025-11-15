@@ -65,19 +65,21 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 | **MainActivity** | The main entry point of the app. Handles navigation to new reading sessions and the settings page. |
 | **SettingActivity** | Manages user preferences such as language, voice type, and UI options. Saves configurations to local storage. |
 | **StartSessionActivity** | Initializes a new reading session by communicating with the backend to create a session ID. |
-| **VoiceSelectActivity** | Allows users to select a preferred voice type (male/female) before starting a reading session. |
+| **CameraSessionActivity** | Manages camera session workflow - Launches CameraActivity for image capture.|
 | **CameraActivity** | Uses **CameraX** to automatically capture book pages and upload images to the backend for OCR and translation. |
+| **VoiceSelectActivity** | Allows users to select a preferred voice type (male/female) before starting a reading session. |
+| **ContentInstructionActivity** | Indicate users that it's time to capture the content clearly. |
 | **LoadingActivity** | Displays a loading screen while waiting for backend processing. Receives OCR/translation/TTS results and session metadata. |
 | **ReadingActivity** | Displays the translated text and plays the generated audio. Loads image and audio URLs from **S3 storage**. |
-| **FinishActivity** | Shown after a reading session ends. Provides a brief summary and a “Return to Main” button after a short delay. |
+| **FinishActivity** | Shown after a reading session ends. Provides a brief summary about the session(time, pages, word counts) to encourage users. |
+| **DecideSaveActivity** | Shows save/discard option that user can decide whether to save session. Return to Main button shows up after selection.|
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
 | **SessionCard** | Represents a visual card component summarizing past or ongoing reading sessions in the main view. |
-| **TopNavigation** | Common top navigation bar displayed across multiple activities, includes title and back button. |
-| **BottomNavigation** | Persistent bottom navigation menu enabling quick access to key sections (Home, Settings, History). |
-| **LeftOverlay** | Semi-transparent overlay used in **CameraActivity** to guide page alignment for automatic capture. |
-| **Page** | Data model representing a single page within a reading session (includes image URL, text, and audio link). |
+| **TopNavigationBar** | Common top navigation bar for MainActivity, includes title and settings button for changing language. |
+| **BottomNavigation** | Persistent bottom navigation mene while reading that shows page information. Also provides buttons for adding page, and traversal to previous/next page. |
+| **LeftOverlay** | Semi-transparent overlay used in **ReadingActivity** to for traversal between arbitrary pages.|
 
 | Class / Component | Role & Description |
 |-------------------|--------------------|
@@ -89,7 +91,7 @@ The system consists of **three main modules — Frontend, Backend, and AI. —**
 | Class / Component | Role & Description |
 |-------------------|--------------------|
 | **RetrofitClient** | Singleton class configuring **Retrofit** with base URL, JSON converter, and authentication headers for all API calls. |
-| **AppSettings** | Utility class managing shared preferences, storing language, voice, and theme settings locally on the device. |
+| **AppSettings** | Utility class managing shared preferences such as storing language. |
 
 <br><br>
 
