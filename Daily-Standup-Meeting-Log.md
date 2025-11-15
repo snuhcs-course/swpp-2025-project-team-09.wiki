@@ -886,9 +886,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Demo 영상 촬영, 제출
+* 🔧 Today: Kick-off meeting
+* ⚠️ Blockers: None
 
 👤 이신원
 * ✅ Yesterday: 
@@ -918,9 +918,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Kick-off meeting
+* 🔧 Today: X
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -949,9 +949,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: X
+* ⚠️ Blockers: X 
 
 👤 이신원
 * ✅ Yesterday: 
@@ -980,9 +980,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: TA meeting
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1011,9 +1011,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: TA meeting
+* 🔧 Today: X
+* ⚠️ Blockers: X 
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1042,13 +1042,13 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: 발표자료 준비
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 발표자료 준비
+* 🔧 Today: 발표 자료 준비
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1073,9 +1073,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: 발표 자료 준비
+* 🔧 Today: Setting up EC2, RDS
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1104,9 +1104,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Setting up EC2, RDS
+* 🔧 Today: Setting up EC2, RDS
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1135,9 +1135,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Setting up RDS, EC2
+* 🔧 Today: Github action for CD
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1166,9 +1166,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Github action for CD
+* 🔧 Today: Write backend testing code
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1197,9 +1197,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Write backend testing code
+* 🔧 Today: Github action for automated testing
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1228,9 +1228,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Github action for automated testing
+* 🔧 Today: Make UI prototype
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1260,9 +1260,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: Make UI prototype
+* 🔧 Today: wrap-up meeting
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1291,9 +1291,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: wrap-up meeting
+* 🔧 Today: Fix EC2 problem for demo
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1323,9 +1323,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
+* ✅ Yesterday: Fix EC2 problem for demo
 * 🔧 Today: Iteration Kick-off meeting
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1357,7 +1357,7 @@
 👤 손유진
 * ✅ Yesterday: Iteration Kick-off meeting
 * 🔧 Today: Making UI resources (xml, png, component)
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1419,7 +1419,7 @@
 👤 손유진
 * ✅ Yesterday: Apply UI resources to real layout files
 * 🔧 Today: Heuristic evaluation day
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1449,8 +1449,8 @@
 
 👤 손유진
 * ✅ Yesterday: Heuristic evaluation day
-* 🔧 Today: None
-* ⚠️ Blockers: None
+* 🔧 Today: X
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1479,9 +1479,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: None
-* 🔧 Today: None
-* ⚠️ Blockers: None
+* ✅ Yesterday: X
+* 🔧 Today: X
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1511,9 +1511,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: None
-* 🔧 Today: Pair programming day (prdefined voice play, Reading activity UI connection, text box UI etc.)
-* ⚠️ Blockers: None
+* ✅ Yesterday: X
+* 🔧 Today: Pair programming day (predefined voice play, Reading activity UI connection, text box UI etc.)
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1543,7 +1543,7 @@
 👤 손유진
 * ✅ Yesterday: Pair programming day (prdefined voice play, Reading activity UI connection, text box UI etc.)
 * 🔧 Today: Mid iteration Meeting, Text box clipping and ui issue, page index issue, bottom nav and left panel ui issue
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1574,7 +1574,7 @@
 👤 손유진
 * ✅ Yesterday: Mid iteration Meeting, Text box clipping and ui issue, page index issue, bottom nav and left panel ui issue
 * 🔧 Today: Main Activity Session card UI layout and discard feature
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1604,8 +1604,8 @@
 
 👤 손유진
 * ✅ Yesterday: Main Activity Session card UI layout and discard feature
-* 🔧 Today: None
-* ⚠️ Blockers: 
+* 🔧 Today: X
+* ⚠️ Blockers: X 
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1634,9 +1634,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: None
+* ✅ Yesterday: X
 * 🔧 Today: TA meeting
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1666,8 +1666,8 @@
 
 👤 손유진
 * ✅ Yesterday: TA meeting
-* 🔧 Today: None
-* ⚠️ Blockers: None
+* 🔧 Today: X
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1697,9 +1697,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: None
+* ✅ Yesterday: X
 * 🔧 Today: BE testing code review
-* ⚠️ Blockers: None
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
