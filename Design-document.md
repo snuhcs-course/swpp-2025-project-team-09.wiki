@@ -374,44 +374,44 @@ All requests and responses use **JSON** format unless otherwise specified.
 **UserApi.kt**
 Name | Endpoint | Type | Description | Related Activity
 -- | -- | -- | -- | --
-userRegister() |/user/register | POST | 앱을 처음 열었을  때 호출. 유저 등록.   |LandingActivity 
-userLogin() |/user/login | POST | 이미 등록된 유저가 앱을 열었을 때 호출.  |LandingActivity
-userLang() |/user/lang | PATCH | 유저가 학습을 원하는 언어 설정.  |LandingActivity <br> SettingsActivity
-userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이전에 학습한 세션 정보 호출. |LandingActivity
+userRegister() |/user/register | POST | Called when app is first opened. Register new user.   |LandingActivity 
+userLogin() |/user/login | POST | Called when registered user opens the app.  |LandingActivity
+userLang() |/user/lang | PATCH | Set user's preferred learning language.  |LandingActivity <br> SettingsActivity
+userInfo() |/user/info | GET | Retrieve user's previous session information to load in MainActivity. |LandingActivity
 
 <br><br>
 
 **SessionApi.kt**
 | Name | Endpoint | Type | Description | Related Activity |
 |---|---|---|---|---|
-| sessionStart() | /session/start | POST | 새로운 리딩 세션 시작. | StartSessionActivity |
-| sessionVoice() | /session/voice | POST | TTS 목소리 선택. | VoiceSelectActivity|
-| sessionEnd() | /session/end | POST | 진행 중인 리딩 세션 종료. 사용자 선택에 따라 저장 결정. | FinishActivity|
-| sessionStats() | /session/stats | GET | 종료 화면에서 보여 줄 학습 관련 기록들 호출. | FinishActivity|
-| sessionInfo() | /session/info | GET | 메인 화면에서 보여줄 간략한 정보들 (title, cover, date) 호출.| MainActivity|
-| sessionReview() | /session/review | GET | 이전에 진행했던 세션의 정보를 모두 호출. Main에서 세션 카드를 눌렀을 때 호출.| MainActivity|
-| sessionReload() | /session/reload | GET | 특정 페이지를 이어보기 위한 세션 및 페이지 정보 호출. | ReadingActivity|
-| sessionReloadAll() | /session/reload_all | GET | 전체 세션의 모든 페이지 정보 호출. | MainActivity|
-| sessionDiscard() | /session/discard | POST | 세션과 관련된 모든 데이터 삭제 (Session, Pages, BBs, image files). | DecideSaveActivity|
+| sessionStart() | /session/start | POST | Start a new reading session. | StartSessionActivity |
+| sessionVoice() | /session/voice | POST | Select TTS voice preference. | VoiceSelectActivity|
+| sessionEnd() | /session/end | POST | End ongoing reading session. Save decision based on user selection. | FinishActivity|
+| sessionStats() | /session/stats | GET | Retrieve learning statistics to display on finish screen. | FinishActivity|
+| sessionInfo() | /session/info | GET | Retrieve brief information (title, cover, date) to display on main screen.| MainActivity|
+| sessionReview() | /session/review | GET | Retrieve all information of a previous session. Called when session card is clicked on Main.| MainActivity|
+| sessionReload() | /session/reload | GET | Retrieve session and page information to resume reading from a specific page. | ReadingActivity|
+| sessionReloadAll() | /session/reload_all | GET | Retrieve all page information of the entire session. | MainActivity|
+| sessionDiscard() | /session/discard | POST | Delete all data related to session (Session, Pages, BBs, image files). | DecideSaveActivity|
 
 <br><br>
 
 **ProceessApi.kt**
 | Name | Endpoint | Type | Description | Related Activity |
 |---|---|---|---|---|
-|processUpload()|/process/upload|POST|캡쳐한 이미지 업로드.|StartSessionActivity <br> CameraActivity|
-|processUpload()|/process/upload_cover|POST|캡쳐한 표지 이미지 업로드. 책 제목 및, 남성/여성 TTS 샘플 받아오기|StartSessionActivity <br> CameraActivity|
-|processCheckOCRTranslation()|/process/check_ocr|GET|OCR, 번역 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity|
-|processCheckTTS()|/process/check_tts|GET|TTS 진행도 호출. progress bar을 표시하는 데 사용.|LoadingActivity <br> ReadingActivity|
+|processUpload()|/process/upload|POST|Upload captured image.|StartSessionActivity <br> CameraActivity|
+|processUpload()|/process/upload_cover|POST|Upload captured cover image. Retrieve book title and male/female TTS samples|StartSessionActivity <br> CameraActivity|
+|processCheckOCRTranslation()|/process/check_ocr|GET|Check OCR and translation progress. Used to display progress bar.|LoadingActivity|
+|processCheckTTS()|/process/check_tts|GET|Check TTS progress. Used to display progress bar.|LoadingActivity <br> ReadingActivity|
 
 <br><br>
 
 **PageApi.kt**
 | Name | Endpoint | Type | Description | Related Activity |
 |---|---|---|---|---|
-|pageGetImage()|/page/get_image|GET|이미지 받아오기.|LoadingActivity|
-|pageGetOCRTranslation()|/page/get_ocr|GET|원본 텍스트, 번역 텍스트, bounding box 정보 호출. response가 온 직후 ReadingActivity로 넘어감. |LoadingActivity|
-|pageGetTTS()|/page/get_tts|GET|TTS 오디오 호출. latency를 고려하여 ReadingActivity에서 처리|ReadingActivity|
+|pageGetImage()|/page/get_image|GET|Retrieve image.|LoadingActivity|
+|pageGetOCRTranslation()|/page/get_ocr|GET|Retrieve original text, translated text, and bounding box information. Navigate to ReadingActivity immediately after response. |LoadingActivity|
+|pageGetTTS()|/page/get_tts|GET|Retrieve TTS audio. Processed in ReadingActivity considering latency|ReadingActivity|
 
 <br><br>
 
@@ -979,13 +979,13 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
             
         ```python
         {
-           "session_id": "string",           # 입력과 동일한 세션 UUID
-           "page_index": 0,                  # 커버 페이지는 항상 0
-           "status": "ready",                # 즉시 완료 상태로 반환
-           "submitted_at": "datetime",       # 업로드 시각 (ISO8601)
-           "title": "string",                # OCR을 통해 추출된 책 제목
-           "tts_male": "string (base64)",    # 남성 보이스 (Echo) 오디오 base64
-           "tts_female": "string (base64)"   # 여성 보이스 (Shimmer) 오디오 base64
+           "session_id": "string",           # Session UUID (same as input)
+           "page_index": 0,                  # Cover page is always 0
+           "status": "ready",                # Returns immediately with completed status
+           "submitted_at": "datetime",       # Upload timestamp (ISO8601)
+           "title": "string",                # Book title extracted via OCR
+           "tts_male": "string (base64)",    # Male voice (Echo) audio base64
+           "tts_female": "string (base64)"   # Female voice (Shimmer) audio base64
          }
          ```
             
@@ -1168,7 +1168,7 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
         
         ```python
         {
-            "text_with_context": "[PREVIOUS]: ...\n[CURRENT]: 한국어 문장\n[NEXT]: ...",
+            "text_with_context": "[PREVIOUS]: ...\n[CURRENT]: Korean sentence\n[NEXT]: ...",
             "target_lang": "English"
         }
         ```
