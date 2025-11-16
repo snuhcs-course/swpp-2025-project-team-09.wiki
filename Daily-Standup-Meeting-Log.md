@@ -1329,7 +1329,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Backend가 test 모두 통과하도록 수정, DB변화에도 CI가 잘 대응할수있도록 수정
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1361,7 +1361,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1423,7 +1423,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Heuristic evaluation
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1454,7 +1454,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1485,7 +1485,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1517,7 +1517,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Group coding day
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1547,7 +1547,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid iteration meeting, 
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1578,7 +1578,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1609,7 +1609,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: implement finish reading page
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1640,7 +1640,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1671,7 +1671,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Implement better Title detection algorithm
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1703,7 +1703,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Implement Redo popup UI
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1734,7 +1734,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Minor BE bug fix & 중국어 지원
 * ⚠️ Blockers: 
 
 👤 한태호
