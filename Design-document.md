@@ -1071,7 +1071,7 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 | **Local Unit Test – Parsing** | JUnit + Gson | Retrofit response models (OCR, TTS, Session, Page); JSON parsing correctness |
 | **Local Unit Test – ViewModel** | JUnit + Coroutines Test + MockK | StateFlow logic, state transitions (save / discard / loading), error handling |
 | **Local Unit Test – Repository** | JUnit + MockWebServer | Retrofit networking, HTTP edge cases, null-body handling, Result wrapping |
-| **UI Instrumentation Test** | Espresso (real device) | Activity navigation, button behavior, ViewModel interaction, visibility and toast validation |
+| **UI Instrumentation Test (including View and ViewModelFactory test)** | Espresso (real device) | Activity navigation, button behavior, ViewModel interaction, visibility and toast validation |
 | **Focus** |  | **Achieve ≥ 80% Instruction Coverage** and **≥ 70% Branch Coverage** across the Android frontend. Ensure reliable JSON parsing, correct ViewModel behavior, stable Repository–API interaction, and validated end-to-end UI flows on real devices. |
 
 ---
