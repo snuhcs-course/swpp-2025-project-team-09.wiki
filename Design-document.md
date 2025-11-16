@@ -10,11 +10,10 @@
     - [2.2.1 Frontend Class Diagram](#221-frontend-class-diagram)
     - [2.2.2 Backend Class Diagram](#222-backend-class-diagram)
   - [2.3 Database Model (ER Diagram)](#23-database-model-er-diagram)
-  - [Database Schema Details](#database-schema-details)
-    - [1. USER Table](#1-user-table)
-    - [2. SESSION Table](#2-session-table)
-    - [3. PAGE Table](#3-page-table)
-    - [4. BB (Bounding Box) Table](#4-bb-bounding-box-table)
+    - [USER Table](#user-table)
+    - [SESSION Table](#session-table)
+    - [PAGE Table](#page-table)
+    - [BB (Bounding Box) Table](#bb-bounding-box-table)
   - [Relationship Summary](#relationship-summary)
     - [Cardinality Details](#cardinality-details)
   - [Key Constraints Summary](#key-constraints-summary)
@@ -149,9 +148,7 @@ For more information refer to [Backend Class diagram](https://github.com/snuhcs-
 ## 2.3 Database Model (ER Diagram)
 <img width="1000" height="180" alt="er update_1116" src="https://github.com/user-attachments/assets/aee2d2e1-272d-4521-b035-2a3a6da57f9d" />
 
-## Database Schema Details
-
-### 1. USER Table
+### USER Table
 
 **Table Name:** `apis_user`
 
@@ -169,7 +166,7 @@ For more information refer to [Backend Class diagram](https://github.com/snuhcs-
 
 ---
 
-### 2. SESSION Table
+### SESSION Table
 
 **Table Name:** `apis_session`
 
@@ -197,7 +194,7 @@ For more information refer to [Backend Class diagram](https://github.com/snuhcs-
 
 ---
 
-### 3. PAGE Table
+### PAGE Table
 
 **Table Name:** `apis_page`
 
@@ -220,12 +217,11 @@ For more information refer to [Backend Class diagram](https://github.com/snuhcs-
 - **One-to-Many**: PAGE → BB (reverse: `bbs`)
 
 **Notes:**
-- `audio_url`, `translation_text`, `bbox_json` are deprecated fields
 - All text/audio data is now stored in BB (Bounding Box) table
 
 ---
 
-### 4. BB (Bounding Box) Table
+### BB (Bounding Box) Table
 
 **Table Name:** `apis_bb`
 
@@ -351,7 +347,6 @@ USER (1) ──────────── (N) SESSION
 - JSON fields are used for flexible storage of coordinates and audio data
 - The `audio_url`, `translation_text`, and `bbox_json` fields in PAGE are deprecated and kept for backward compatibility
 - Current architecture stores all text/audio data in BB (Bounding Box) table for granular control
-
 
 
 ## 2.4 API Specification
