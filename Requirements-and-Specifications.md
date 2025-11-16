@@ -92,17 +92,22 @@ However, StoryBridge is designed specifically for **early education environments
     * **Tap**: The user should be able to tap/press the specific UI element, and the expected action should follow. 👇🏻
 
 ## 5.2 Main Test Cases
-    
+
 | **Page** | **Main Test Cases** |
 |-----------|--------------------|
 | **LP (Landing Page)** | App logo — *See* |
-| **LS (Language Selection)** | English/Vietnamese selection buttons — *See / Tap* |
-| **MP (Main Page)** | Previous reading list — *See*; Play button — *See / Tap* |
+| **LS (Language Selection)** | English/Chinese selection buttons — *See / Tap* |
+| **MP (Main Page)** | Previous reading list — *See*; Book covers — *See / Tap*; Discard button — *See / Tap*; Start New Reading button — *See / Tap* |
+| **CI (Cover Instruction)** | Instruction text — *See*; Start button — *See / Tap* |
+| **CC (Camera - Cover)** | Auto-capture when alignment/lighting conditions are met; Next button — *See / Tap* |
 | **VS (Voice Selection)** | Female/Male voice selection buttons — *See / Tap* |
-| **CM (Camera & Capture)** | Auto-capture when alignment/lighting conditions are met |
+| **CNI (Content Instruction)** | Instruction text — *See*; Start button — *See / Tap* |
+| **CCT (Camera - Content)** | Auto-capture when alignment/lighting conditions are met; Go Reading button — *See / Tap* |
 | **LD (Loading Page)** | Loading screen while processing image — *See* |
 | **RP (Reading Page)** | Translated text box — *See / Tap*; Additional menu — *See / Tap* |
-| **FN (Finish Reading)** | Learning report — *See*; Return to Main Page button — *See / Tap* |
+| **FR (Finish - Report)** | Learning report — *See*; Next button — *See / Tap* |
+| **SD (Save Decision)** | "Do you want to save this session?" — *See*; YES/NO buttons — *See / Tap* |
+| **GM (Go Back to Main)** | Go Back to Main button — *See / Tap* |
 
 * [Full Test Case Table](https://plump-link-8e8.notion.site/27d7d78baf2f81b79e0de4bebd1d7f1d?v=27d7d78baf2f814cbc15000c09d66651&source=copy_link)
   * Final User Acceptance Test Cases will be determined within those cases
@@ -141,24 +146,24 @@ However, StoryBridge is designed specifically for **early education environments
 
 ### **1-2. Language Selection Page**
 
-- As a multicultural child, I can see the language selection buttons for English and Vietnamese, so that I know which languages I can choose from.
+- As a multicultural child, I can see the language selection buttons for English and Chinese, so that I know which languages I can choose from.
 - As a multicultural child, I can choose my preferred language as English, so that I can read and listen to books in a language I understand.
-- As a multicultural child, I can choose my preferred language as Vietnamese, so that I can read and listen to books in a language I understand.
+- As a multicultural child, I can choose my preferred language as Chinese, so that I can read and listen to books in a language I understand.
 - **User Acceptance Criteria**
     1. **Language selection buttons are visible**
         - **Given** that the app has launched,
         - **When** I am on the Language Selection Page,
-        - **Then** I should see two buttons labeled “English” and “Vietnamese.”
+        - **Then** I should see two buttons labeled “English” and “Chinese.”
     2. **English button is chosen**
         - **Given** that the Language Selection Page is displayed,
         - **When** I tap the “English” button,
         - **Then** the app should set my preferred language to English,
         - **And** I should be able to proceed with reading and listening in English.
-    3.  **Vietnamese button is chosen**
+    3.  **Chinese button is chosen**
         - **Given** that the Language Selection Page is displayed,
-        - **When** I tap the “Vietnamese” button,
-        - **Then** the app should set my preferred language to Vietnamese,
-        - **And** I should be able to proceed with reading and listening in Vietnamese.
+        - **When** I tap the “Chinese” button,
+        - **Then** the app should set my preferred language to Chinese,
+        - **And** I should be able to proceed with reading and listening in Chinese.
 
 ### **2-1 Main Page**
 
@@ -167,13 +172,15 @@ However, StoryBridge is designed specifically for **early education environments
     - As a multicultural child, I can see the book covers in my previous reading list, so that I can easily recognize each book.
     - As a multicultural child, I can see the book titles in my previous reading list, so that I can identify the name of each book.
     - As a multicultural child, I can see the reading dates of the books in my previous reading list, so that I can recall when I read them.
-    - As a multicultural child, I can tap the `Continue button` on one of the books in my reading list,
-    - As a multicultural child, I can tap the `Continue button` on one of the books in my reading list, so that I can continue reading from where I left off.
+    - As a multicultural child, I can tap on a book cover, so that I can continue reading from where I left off.
+    - As a multicultural child, I can see the `Discard button` on each book in my reading list, so that I know I can remove previous reading sessions.
+    - As a multicultural child, I can tap the `Discard button`, so that I can delete a previous reading session from my list.
     - **User Acceptance Criteria**
         1. **Previous reading list is visible**
             - **Given** that I am on the Main Page,
             - **When** I open the Book Selection section,
-            - **Then** I should see my previous reading list.
+            - **Then** I should see my previous reading list,
+            - **And** the most recently read books should appear first.
         2. **Book covers are visible**
             - **Given** that my previous reading list is displayed,
             - **When** I look at the list,
@@ -186,15 +193,19 @@ However, StoryBridge is designed specifically for **early education environments
             - **Given** that my previous reading list is displayed,
             - **When** I look at the list,
             - **Then** I should see the reading date for each book.
-        5. **Continue button is visible**
+        5. **Book cover is tappable**
             - **Given** that my previous reading list is displayed,
-            - **When** I look at the list,
-            - **Then** I should see a Continue button for each book.
-        6. **Continue button works**
-            - **Given** that my previous reading list is displayed,
-            - **When** I tap the Continue button on one of the books,
+            - **When** I tap on a book cover,
             - **Then** the app should open that book,
             - **And** I should continue reading from where I left off.
+        6. **Discard button is visible**
+            - **Given** that my previous reading list is displayed,
+            - **When** I look at the list,
+            - **Then** I should see a Discard button for each book.
+        7. **Discard button works**
+            - **Given** that my previous reading list is displayed,
+            - **When** I tap the Discard button on one of the books,
+            - **Then** that reading session should be removed from my previous reading list.
 - **Settings**
     - As a multicultural child, I can see the `Settings button` on the Main Page, so that I know I can change the app’s settings.
     - As a multicultural child, I can tap the `Settings button`, so that I can open the Settings Page and adjust preferences (e.g., language, voice).
@@ -222,7 +233,56 @@ However, StoryBridge is designed specifically for **early education environments
             - **Then** the app should navigate to the Camera Page,
             - **And** I should be able to start scanning a new book.
 
-### **3-1 Choose Voice**
+### **3-1 Cover Instruction**
+
+- As a multicultural child, I can see the instruction "Take a photo of your book cover," so that I know what to do next.
+- As a multicultural child, I can see the `Start button`, so that I know I can begin taking a photo.
+- As a multicultural child, I can tap the `Start button`, so that I can proceed to the camera to take a photo of the book cover.
+- **User Acceptance Criteria**
+    1. **Cover instruction visible**
+        - **Given** that I tapped the Start New Reading button on the Main Page,
+        - **When** the Cover Instruction Page loads,
+        - **Then** I should see the instruction "Take a photo of your book cover."
+    2. **Start button visible**
+        - **Given** that I am on the Cover Instruction Page,
+        - **When** I look at the screen,
+        - **Then** I should see a button labeled "Start!"
+    3. **Start button works**
+        - **Given** that I am on the Cover Instruction Page,
+        - **When** I tap the "Start!" button,
+        - **Then** the app should navigate to the Camera Page for taking a photo of the book cover.
+
+### **3-2 Camera (Cover)**
+
+- As a multicultural child, I can open the camera view, so that I can see the book cover I want to scan.
+- As a multicultural child, I can see a guide that says "Fit the page to the screen," so that I can position the cover correctly.
+- As a multicultural child, I can capture the cover automatically without pressing a button, so that I can scan easily.
+- As a multicultural child, I can see a `Next button`, so that I know the cover was captured successfully.
+- As a multicultural child, I can tap the `Next button`, so that I can proceed to the Voice Selection Page.
+- **User Acceptance Criteria**
+    1. **Camera view opens for cover**
+        - **Given** that I tapped the Start button on the Cover Instruction Page,
+        - **When** the Camera Page opens,
+        - **Then** I should see the live camera preview.
+    2. **Guide message for fitting cover**
+        - **Given** that I am on the Camera Page for taking a photo of the book cover,
+        - **When** the app detects the cover is not aligned,
+        - **Then** I should see a guide message "Fit the page to the screen."
+    3. **Cover is captured automatically**
+        - **Given** that I am on the Camera Page for taking a photo of the book cover,
+        - **When** the app detects the cover is properly aligned and well-lit,
+        - **Then** the app should capture the cover automatically without me pressing a button.
+    4. **Next button appears**
+        - **Given** that the book cover has been successfully captured,
+        - **When** the capture is complete,
+        - **Then** I should see a "Next" button,
+        - **And** I should know the capture process was successful.
+    5. **Next button works**
+        - **Given** that the "Next" button is displayed,
+        - **When** I tap the button,
+        - **Then** the app should navigate to the Voice Selection Page.
+
+### **3-3 Voice Selection**
 
 - As a multicultural child, I can see the male voice option, so that I know I can listen to books with a male narrator.
 - As a multicultural child, I can tap the male voice option, so that I can set the narration voice to male.
@@ -230,53 +290,70 @@ However, StoryBridge is designed specifically for **early education environments
 - As a multicultural child, I can tap the female voice option, so that I can set the narration voice to female.
 - **User Acceptance Criteria**
     1. **Male voice option visible**
-        - **Given** that I am on the Choose Voice Page,
-        - **When** the page loads,
+        - **Given** that I have captured the book cover,
+        - **When** the Voice Selection Page loads,
         - **Then** I should see the male voice option.
     2. **Male voice option selected**
-        - **Given** that I am on the Choose Voice Page,
+        - **Given** that I am on the Voice Selection Page,
         - **When** I tap the male voice option,
-        - **Then** the app should set the narration voice to male.
+        - **Then** the app should set the narration voice to male,
+        - **And** I should proceed to the Content Instruction Page.
     3. **Female voice option visible**
-        - **Given** that I am on the Choose Voice Page,
-        - **When** the page loads,
+        - **Given** that I have captured the book cover,
+        - **When** the Voice Selection Page loads,
         - **Then** I should see the female voice option.
     4. **Female voice option selected**
-        - **Given** that I am on the Choose Voice Page,
+        - **Given** that I am on the Voice Selection Page,
         - **When** I tap the female voice option,
-        - **Then** the app should set the narration voice to female.
+        - **Then** the app should set the narration voice to female,
+        - **And** I should proceed to the Content Instruction Page.
 
-### **3-2 Camera**
+### **3-4 Content Instruction**
 
-- As a multicultural child, I can open the camera view, so that I can see the book page I want to scan.
-- As a multicultural child, I can see a guide that says "Fit the page to the screen," so that I can position the page correctly.
+- As a multicultural child, I can see the instruction "Now take a photo of the page you are reading!," so that I know what to do next.
+- As a multicultural child, I can see the `Start button`, so that I know I can begin taking a photo.
+- As a multicultural child, I can tap the `Start button`, so that I can proceed to the camera to take a photo of the page.
 - **User Acceptance Criteria**
-    1. **Camera view opens**
-        - **Given** that I tapped Start New Reading,
+    1. **Content instruction visible**
+        - **Given** that I have selected a voice,
+        - **When** the Content Instruction Page loads,
+        - **Then** I should see the instruction "Now take a photo of the page you are reading!"
+    2. **Start button visible**
+        - **Given** that I am on the Content Instruction Page,
+        - **When** I look at the screen,
+        - **Then** I should see a button labeled "Start!"
+    3. **Start button works**
+        - **Given** that I am on the Content Instruction Page,
+        - **When** I tap the "Start!" button,
+        - **Then** the app should navigate to the Camera Page for taking a photo of the page.
+
+### **3-5 Camera (Content) & Capture**
+
+- As a multicultural child, I can open the camera view, so that I can see the page I want to scan.
+- As a multicultural child, I can see a guide that says "Fit the page to the screen," so that I can position the page correctly.
+- As a multicultural child, I can capture the page automatically without pressing a button, so that I can scan easily.
+- As a multicultural child, I can see a `Go Reading button`, so that I know the page was captured successfully.
+- As a multicultural child, I can tap the `Go Reading button`, so that I can proceed to the Loading Page.
+- **User Acceptance Criteria**
+    1. **Camera view opens for content**
+        - **Given** that I tapped the Start button on the Content Instruction Page,
         - **When** the Camera Page opens,
         - **Then** I should see the live camera preview.
     2. **Guide message for fitting page**
-        - **Given** that I am on the Camera Page,
-        - **When** the app detects the book is not aligned,
-        - **Then** I should see a guide message “Fit the page to the screen.”
-
-### **3-3 Capture**
-
-- As a multicultural child, I can capture the page automatically without pressing a button, so that I can scan easily.
-- As a multicultural child, I can see a `Go Reading button`, so that I know the page was captured successfully.
-- As a multicultural child, I can tap a `Go Reading button`, so that I can proceed to the Loading Page.
-- **User Acceptance Criteria**
-    1. **Page is captured automatically**
-        - **Given** that I am on the Camera Page,
+        - **Given** that I am on the Camera Page for taking a photo of the page to read,
+        - **When** the app detects the page is not aligned,
+        - **Then** I should see a guide message "Fit the page to the screen."
+    3. **Page is captured automatically**
+        - **Given** that I am on the Camera Page for taking a photo of the page to read,
         - **When** the app detects the page is properly aligned and well-lit,
         - **Then** the app should capture the page automatically without me pressing a button.
-    2. **`Go Reading button` appears**
+    4. **Go Reading button appears**
         - **Given** that a page has been successfully captured,
         - **When** the capture is complete,
-        - **Then** I should see a `button Go Reading`,
+        - **Then** I should see a "Go Reading" button,
         - **And** I should know the capture process was successful.
-    3. **`Go Reading button` works**
-        - **Given** that the “Go Reading” button is displayed,
+    5. **Go Reading button works**
+        - **Given** that the "Go Reading" button is displayed,
         - **When** I tap the button,
         - **Then** the app should navigate to the Loading Page.
 
@@ -421,33 +498,63 @@ However, StoryBridge is designed specifically for **early education environments
         - **When** I tap the right arrow button,
         - **Then** the app should navigate to the next page.
 
-### **5-1 Finish**
+### **5-1 Finish (Report)**
 
 - As a multicultural child, I can see learning reports, so that I can check my reading progress.
-- As a multicultural child, I can see badges I got, so that I feel rewarded for my reading.
+- As a multicultural child, I can see the `Next button`, so that I know I can proceed to the next step.
+- As a multicultural child, I can tap the `Next button`, so that I can decide whether to save my reading session.
 - **User Acceptance Criteria**
     1. **Learning reports visible**
         - **Given** that I have finished a reading session,
         - **When** the Finish Page loads,
-        - **Then** I should see a learning report showing my reading progress.
-    2. **Badges visible**
-        - **Given** that I have finished a reading session,
-        - **When** the Finish Page loads,
-        - **Then** I should see the badges I earned,
-        - **And** I should feel rewarded for my reading.
-
-### **5-2 Finish - Main Button**
-
-- As a multicultural child, I can see the `Go Back to Main button`, so that I know I can go back to the Main Page after reading.
-- As a multicultural child, I can tap the `Go Back to Main button`, so that I can go back to the Main Page after reading.
-- **User Acceptance Criteria**
-    1. **Go Back to Main button visible**
+        - **Then** I should see a learning report showing my reading progress (pages, word counts, minutes).
+    2. **Next button visible**
         - **Given** that I am on the Finish Page,
         - **When** I look at the screen,
-        - **Then** I should see a button labeled “Go Back to Main.”
-    2. **Go Back to Main button works**
+        - **Then** I should see a button labeled "Next."
+    3. **Next button works**
         - **Given** that I am on the Finish Page,
-        - **When** I tap the “Go Back to Main” button,
+        - **When** I tap the "Next" button,
+        - **Then** the app should navigate to the Save Decision Page.
+
+### **5-2 Save or Discard Decision**
+
+- As a multicultural child, I can see the question "Do you want to save this session?", so that I know I can choose to save or discard my reading session.
+- As a multicultural child, I can see the `YES button` and `NO button`, so that I know I can choose whether to save or discard.
+- As a multicultural child, I can tap the `YES button`, so that I can save my reading session.
+- As a multicultural child, I can tap the `NO button`, so that I can discard my reading session.
+- **User Acceptance Criteria**
+    1. **Save decision question visible**
+        - **Given** that I tapped the "Next" button on the Finish Page,
+        - **When** the Save Decision Page loads,
+        - **Then** I should see the question "Do you want to save this session?"
+    2. **YES and NO buttons visible**
+        - **Given** that I am on the Save Decision Page,
+        - **When** the page loads,
+        - **Then** I should see both a "YES" button and a "NO" button.
+    3. **YES button works**
+        - **Given** that I am on the Save Decision Page,
+        - **When** I tap the "YES" button,
+        - **Then** my reading session should be saved,
+        - **And** the "Go Back to Main" button should appear.
+    4. **NO button works**
+        - **Given** that I am on the Save Decision Page,
+        - **When** I tap the "NO" button,
+        - **Then** my reading session should be discarded,
+        - **And** the "Go Back to Main" button should appear.
+
+### **5-3 Go Back to Main**
+
+- As a multicultural child, I can see the `Go Back to Main button` after making a save/discard decision, so that I know I can return to the Main Page.
+- As a multicultural child, I can tap the `Go Back to Main button`, so that I can go back to the Main Page.
+- **User Acceptance Criteria**
+    1. **Go Back to Main button visible**
+        - **Given** that I have tapped either "YES" or "NO" on the Save Decision Page,
+        - **When** the decision is processed,
+        - **Then** I should see a button labeled "Go Back to Main."
+    2. **Go Back to Main button works**
+        - **Given** that the "Go Back to Main" button is visible,
+        - **When** I tap the "Go Back to Main" button,
         - **Then** the app should navigate back to the Main Page.
 
 # 6. Non-functional Requirements
@@ -475,7 +582,7 @@ However, StoryBridge is designed specifically for **early education environments
 ### 2. Language Selection Page
 * A text prompt appears asking for the native language (or mother tongue).
   * Language buttons for the languages supported by the service appear. Tapping a button moves to the main page.
-  * Currently supporting English and Vietnamese.
+  * Currently supporting English and Chinese.
 * This screen appears only when the app is launched for the first time. The language can be changed later in Settings.
 <img width="200" alt="1-2  Language Selection Page" src="https://github.com/user-attachments/assets/9887c064-3efb-4069-bfaa-f7cffb47fdc6" />
 
