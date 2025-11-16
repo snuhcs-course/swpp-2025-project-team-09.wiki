@@ -643,23 +643,19 @@ However, StoryBridge is designed specifically for **early education environments
   * Bottom Navigation Bar: Contains a Start New Capture button. Tapping this button moves to the camera screen. If there are previous capture records, a button or option to navigate to them will also be available (implicitly needed for navigation to past captures).
 * Tapping the Menu button opens an overlay from the left, showing previous capture history as images. This section is scrollable.
   * Tapping an image navigates the user to that specific page. Translation and TTS are provided on this page, and the rest of the UI remains the same.
-<img width="200" alt="4-2 Reading Page" src="https://github.com/user-attachments/assets/2c1a3406-2091-4331-8b34-5182d7683958" />
-<img width="200" alt="4-3 Reading Page + UI (Second Scan)" src="https://github.com/user-attachments/assets/530cee99-78b7-4acd-90fb-6eecbcd05907" />
-<img width="200" alt="4-4 Menu Page" src="https://github.com/user-attachments/assets/540cc06f-266f-4c61-9984-4a31665482f8" />
-<img width="200" alt="4-5 Reading Page + UI (Back to the First Scan)" src="https://github.com/user-attachments/assets/ccce4d5b-d152-411d-9dd4-1ea093fa7b7a" />
+
 
 <img width="200" alt="4-2 Reading (4)" src="https://github.com/user-attachments/assets/5e1107e5-d68c-4fc4-864e-3173e7526282" />
 <img width="200" alt="4-2 Reading (3)" src="https://github.com/user-attachments/assets/9e1fc851-38ec-48d5-a67d-dc21260a31fb" />
+<img width="200" alt="4-2 Reading (1)" src="https://github.com/user-attachments/assets/2256bc38-4685-47ba-a0cb-aeea77a83782" />
 <img width="200" alt="4-2 Reading (2)" src="https://github.com/user-attachments/assets/154a34d6-ff4e-438c-b545-63660ddddc14" />
-
-
 
 ### 10. Finish - Report
 * Click the Finish Reading button to navigate to this page.
 * A learning report is displayed showing reading progress (pages, word counts, minutes).
 * Congratulations message "Congratulations! You achieved..." appears.
 * A Next button appears at the bottom to proceed to the Save Decision Page.
-<img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/11dd3f4a-343a-40e8-b1f7-34dc3345e06f" />
+<img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/73e94f5f-b6f3-4342-abdb-e22c7a0fa834" />
 
 ### 11. Save Decision Page
 * Question "Do you want to save this session?" is displayed.
@@ -667,4 +663,4 @@ However, StoryBridge is designed specifically for **early education environments
 * Tapping YES saves the reading session to the previous reading list.
 * Tapping NO discards the reading session.
 * After making a decision, the Go Back to Main button appears at the bottom.
-<img width="200"  alt="5-1 Finish - Main button" src="https://github.com/user-attachments/assets/722b3b75-ee29-4fe8-8536-123f2616f7a4" />
+<img width="200" alt="5-1 Finish-3" src="https://github.com/user-attachments/assets/94d36de2-1ff2-423e-8f70-6f0088422566" />
