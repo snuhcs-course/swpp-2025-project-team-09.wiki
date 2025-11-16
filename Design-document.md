@@ -1,25 +1,43 @@
 # Project: StoryBridge
 ### **Table of Contents**
+- [Project: StoryBridge](#project-storybridge)
+    - [**Table of Contents**](#table-of-contents)
 - [1. Document Revision History](#1-document-revision-history)
 - [2. System Design](#2-system-design)
   - [2.1 System Architecture](#21-system-architecture)
     - [2.1.1 High-Level Architecture](#211-high-level-architecture)
-  - [2.2 Class Diagrams](#22-class-diagrams)
+  - [2.2. Class Diagrams](#22-class-diagrams)
     - [2.2.1 Frontend Class Diagram](#221-frontend-class-diagram)
     - [2.2.2 Backend Class Diagram](#222-backend-class-diagram)
   - [2.3 Database Model (ER Diagram)](#23-database-model-er-diagram)
+  - [Database Schema Details](#database-schema-details)
+    - [1. USER Table](#1-user-table)
+    - [2. SESSION Table](#2-session-table)
+    - [3. PAGE Table](#3-page-table)
+    - [4. BB (Bounding Box) Table](#4-bb-bounding-box-table)
+  - [Relationship Summary](#relationship-summary)
+    - [Cardinality Details](#cardinality-details)
+  - [Key Constraints Summary](#key-constraints-summary)
+    - [Primary Keys (PK)](#primary-keys-pk)
+    - [Unique Keys (UK)](#unique-keys-uk)
+    - [Foreign Keys (FK)](#foreign-keys-fk)
+  - [Data Flow Example](#data-flow-example)
+  - [Notes](#notes)
   - [2.4 API Specification](#24-api-specification)
     - [2.4.1 Overview](#241-overview)
     - [2.4.2 Summary](#242-summary)
-    - [2.4.3 User: Initialization, Language Preference](#243-user-initialization-language-preference)
-    - [2.4.4 Session: Start, Voice Preference, Info](#244-session-start-voice-preference-info)
-    - [2.4.5 Process: Send Image & Check Results](#245-process-send-image--check-results)
-    - [2.4.6 Page: Get Image, OCR, TTS](#246-page-get-image-ocr-tts)
-    - [2.4.7 Backend ↔ AI](#247-backend--ai)
+    - [2.4.3  1. User : Initialization, Language preference](#243--1-user--initialization-language-preference)
+    - [2.4.4 2. Session: Start reading session, Voice preference, Get Info](#244-2-session-start-reading-session-voice-preference-get-info)
+    - [2.4.5 3. Process: Send Image \& Check Results](#245-3-process-send-image--check-results)
+    - [2.4.6 4. Page: Get Image, OCR, TTS](#246-4-page-get-image-ocr-tts)
+    - [2.4.7 5. BE ↔ AI](#247-5-be--ai)
 - [3. Testing Plan](#3-testing-plan)
-  - [3.1 Architecture & Testing Goal (MVVM)](#31-architecture--testing-goal-mvvm)
-  - [3.2 Who (Responsibility Assignment)](#32-who-responsibility-assignment)
-  - [3.3 When (Testing Schedule & Trigger)](#33-when-testing-schedule--trigger)
+  - [3.1 Architecture \& Testing Goal (MVVM)](#31-architecture--testing-goal-mvvm)
+    - [Architecture Overview](#architecture-overview)
+    - [**Frontend (Android – MVVM)**](#frontend-android--mvvm)
+    - [**Backend (Django – Modular Layered)**](#backend-django--modular-layered)
+    - [Acceptance Testing (UAT)](#acceptance-testing-uat)
+  - [3.3 Coverage (Testing Schedule \& Trigger)](#33-coverage-testing-schedule--trigger)
 
 
 # 1. Document Revision History
@@ -131,14 +149,209 @@ For more information refer to [Backend Class diagram](https://github.com/snuhcs-
 ## 2.3 Database Model (ER Diagram)
 <img width="1000" height="180" alt="er update_1116" src="https://github.com/user-attachments/assets/aee2d2e1-272d-4521-b035-2a3a6da57f9d" />
 
-| Table / Entity | Role & Description |
-|----------------|--------------------|
-| **USER** | Stores basic user information such as name, preferred language, and selected voice style. A single user can have multiple reading sessions. |
-| **BOOK** | Contains metadata of the book being read, including title, author, ISBN, and cover image URL. |
-| **READING_SESSION** | Represents one reading instance where a user reads a specific book. Tracks the selected voice style and creation time. |
-| **PAGE_RESULT** | Stores results for each processed page, including image URL, translated text, audio URL, OCR confidence score, and processing status. |
-| **STORAGE_S3** | Manages files uploaded to **Amazon S3**, storing URLs, file type, size, and upload timestamps. |
-| **ERROR_LOG** | Records any processing or system errors during a reading session, including error type, message, and timestamp. |
+## Database Schema Details
+
+### 1. USER Table
+
+**Table Name:** `apis_user`
+
+| Column | Type | Constraints | Description |
+|--------|------|-------------|-------------|
+| uid | UUID | **PK** | Primary Key, auto-generated UUID |
+| device_info | VARCHAR(255) | **UK, NOT NULL** | Unique device identifier |
+| language_preference | VARCHAR(20) | NOT NULL, DEFAULT 'en' | User's target language |
+| created_at | DATETIME | NOT NULL | Account creation timestamp |
+| updated_at | DATETIME | NOT NULL, AUTO | Last update timestamp |
+
+**Indexes:**
+- PRIMARY KEY: `uid`
+- UNIQUE KEY: `device_info`
+
+---
+
+### 2. SESSION Table
+
+**Table Name:** `apis_session`
+
+| Column | Type | Constraints | Description |
+|--------|------|-------------|-------------|
+| id | UUID | **PK** | Primary Key, auto-generated UUID |
+| user_id | UUID | **FK → USER.uid, NOT NULL, CASCADE** | Foreign Key to User |
+| title | VARCHAR(255) | NOT NULL | Book title (Korean) |
+| translated_title | VARCHAR(255) | NULLABLE | Translated book title |
+| cover_img_url | TEXT | NULLABLE | Cover image file path |
+| created_at | DATETIME | NOT NULL | Session start time |
+| ended_at | DATETIME | NULLABLE | Session end time |
+| isOngoing | BOOLEAN | NOT NULL, DEFAULT TRUE | Session status flag |
+| totalPages | INTEGER | NOT NULL, DEFAULT 0 | Total number of pages |
+| totalWords | INTEGER | NOT NULL, DEFAULT 0 | Total words read |
+| voicePreference | VARCHAR(50) | NULLABLE | Voice style ('echo'/'shimmer') |
+
+**Indexes:**
+- PRIMARY KEY: `id`
+- FOREIGN KEY: `user_id` → `USER.uid`
+
+**Relationships:**
+- **Many-to-One**: SESSION → USER (via `user_id`)
+- **One-to-Many**: SESSION → PAGE (reverse: `pages`)
+
+---
+
+### 3. PAGE Table
+
+**Table Name:** `apis_page`
+
+| Column | Type | Constraints | Description |
+|--------|------|-------------|-------------|
+| id | INTEGER | **PK, AUTO_INCREMENT** | Primary Key |
+| session_id | UUID | **FK → SESSION.id, NOT NULL, CASCADE** | Foreign Key to Session |
+| img_url | TEXT | NULLABLE | Page image file path |
+| audio_url | TEXT | NULLABLE | Deprecated (use BB.audio_base64) |
+| translation_text | TEXT | NULLABLE | Deprecated (use BB.translated_text) |
+| bbox_json | JSON | DEFAULT {} | Deprecated (use BB table) |
+| created_at | DATETIME | NOT NULL | Page creation timestamp |
+
+**Indexes:**
+- PRIMARY KEY: `id`
+- FOREIGN KEY: `session_id` → `SESSION.id`
+
+**Relationships:**
+- **Many-to-One**: PAGE → SESSION (via `session_id`)
+- **One-to-Many**: PAGE → BB (reverse: `bbs`)
+
+**Notes:**
+- `audio_url`, `translation_text`, `bbox_json` are deprecated fields
+- All text/audio data is now stored in BB (Bounding Box) table
+
+---
+
+### 4. BB (Bounding Box) Table
+
+**Table Name:** `apis_bb`
+
+| Column | Type | Constraints | Description |
+|--------|------|-------------|-------------|
+| id | INTEGER | **PK, AUTO_INCREMENT** | Primary Key (implicit) |
+| page_id | INTEGER | **FK → PAGE.id, NOT NULL, CASCADE** | Foreign Key to Page |
+| original_text | TEXT | NOT NULL | Korean OCR text |
+| translated_text | TEXT | NULLABLE | Translated text (English/Chinese) |
+| audio_base64 | JSON | DEFAULT [] | List of base64-encoded audio clips |
+| coordinates | JSON | DEFAULT {} | Bounding box coordinates {x1,y1,x2,y2,x3,y3,x4,y4} |
+| tts_status | VARCHAR(20) | NOT NULL, DEFAULT 'pending' | TTS processing status |
+
+**Indexes:**
+- PRIMARY KEY: `id`
+- FOREIGN KEY: `page_id` → `PAGE.id`
+
+**Relationships:**
+- **Many-to-One**: BB → PAGE (via `page_id`)
+
+**Enumerations:**
+- `tts_status`: ['pending', 'processing', 'ready', 'failed']
+
+**JSON Field Schemas:**
+- `coordinates`:
+  ```json
+  {
+    "x1": float,
+    "y1": float,
+    "x2": float,
+    "y2": float,
+    "x3": float,
+    "y3": float,
+    "x4": float,
+    "y4": float
+  }
+  ```
+- `audio_base64`:
+  ```json
+  ["base64_string_1", "base64_string_2", ...]
+  ```
+
+---
+
+## Relationship Summary
+
+```
+USER (1) ──────────── (N) SESSION
+                        │
+                        │
+                        └── (1) ──────────── (N) PAGE
+                                                │
+                                                │
+                                                └── (1) ──────────── (N) BB
+```
+
+### Cardinality Details
+
+| Parent | Relationship | Child | Cardinality | ON DELETE |
+|--------|--------------|-------|-------------|-----------|
+| USER | creates | SESSION | 1:N | CASCADE |
+| SESSION | contains | PAGE | 1:N | CASCADE |
+| PAGE | has | BB | 1:N | CASCADE |
+
+**Cascade Behavior:**
+- Deleting a `USER` → Deletes all `SESSION` records → Deletes all `PAGE` records → Deletes all `BB` records
+- Deleting a `SESSION` → Deletes all `PAGE` records → Deletes all `BB` records
+- Deleting a `PAGE` → Deletes all `BB` records
+
+---
+
+## Key Constraints Summary
+
+### Primary Keys (PK)
+- `USER.uid` - UUID (auto-generated)
+- `SESSION.id` - UUID (auto-generated)
+- `PAGE.id` - INTEGER (auto-increment)
+- `BB.id` - INTEGER (auto-increment, implicit)
+
+### Unique Keys (UK)
+- `USER.device_info` - Ensures one user per device
+
+### Foreign Keys (FK)
+- `SESSION.user_id` → `USER.uid` (CASCADE)
+- `PAGE.session_id` → `SESSION.id` (CASCADE)
+- `BB.page_id` → `PAGE.id` (CASCADE)
+
+---
+
+## Data Flow Example
+
+```
+1. User registers
+   └─> USER record created with unique device_info
+
+2. User starts reading session
+   └─> SESSION record created (linked to USER)
+
+3. User uploads page image
+   └─> PAGE record created (linked to SESSION)
+       └─> OCR detects text regions
+           └─> Multiple BB records created (linked to PAGE)
+               ├─> Each BB has original_text (Korean)
+               ├─> Translation pipeline populates translated_text
+               └─> TTS pipeline populates audio_base64
+
+4. User ends session
+   └─> SESSION.ended_at updated
+   └─> SESSION.isOngoing set to False
+
+5. User deletes session
+   └─> SESSION deleted (CASCADE)
+       └─> All PAGE records deleted
+           └─> All BB records deleted
+```
+
+---
+
+## Notes
+
+- All UUID fields use `uuid.uuid4()` for generation
+- All DATETIME fields use `timezone.now()` for defaults
+- JSON fields are used for flexible storage of coordinates and audio data
+- The `audio_url`, `translation_text`, and `bbox_json` fields in PAGE are deprecated and kept for backward compatibility
+- Current architecture stores all text/audio data in BB (Bounding Box) table for granular control
+
 
 
 ## 2.4 API Specification
