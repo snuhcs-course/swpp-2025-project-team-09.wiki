@@ -1113,9 +1113,9 @@ After execution, the Jacoco coverage report can be viewed at:
 ### Coverage Breakdown
 | Test Type | Description | Coverage Contribution |
 |----------|-------------|-----------------------|
-| **Local Unit Test – Parsing** | Gson parsing tests for OCR/TTS/Session/Page response models | High (stable deterministic cases) |
-| **Local Unit Test – ViewModel** | StateFlow transitions, error handling | Medium–High |
-| **Local Unit Test – Repository** | Retrofit + MockWebServer endpoint tests | High |
+| **Local Unit Test – Parsing** | Gson parsing tests for OCR/TTS/Session/Page response models | High (100%) |
+| **Local Unit Test – ViewModel** | StateFlow transitions, error handling | High (100%) except branch coverage(50%) |
+| **Local Unit Test – Repository** | Retrofit + MockWebServer endpoint tests | Medium |
 | **UI Instrumentation Test** | Espresso test on real device (navigation, visibility, button logic) | Low (UI tests have lower branch tracking) |
 
 ### Covered Components
