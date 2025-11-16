@@ -37,6 +37,18 @@
     - [**Backend (Django – Modular Layered)**](#backend-django--modular-layered)
     - [Acceptance Testing (UAT)](#acceptance-testing-uat)
   - [3.3 Coverage (Testing Schedule \& Trigger)](#33-coverage-testing-schedule--trigger)
+    - [Overall FE Test Coverage (Jacoco, 25.11.16)](#overall-fe-test-coverage-jacoco-251116)
+    - [Trigger](#trigger)
+    - [Coverage Breakdown](#coverage-breakdown)
+    - [Covered Components](#covered-components)
+    - [Known Gaps / Future Improvements](#known-gaps--future-improvements)
+    - [Overall BE Test Coverage (Pytest, 25.11.16)](#overall-be-test-coverage-pytest-251116)
+    - [Trigger](#trigger-1)
+    - [Test Folder Structure](#test-folder-structure)
+    - [Coverage Breakdown](#coverage-breakdown-1)
+    - [Covered Components](#covered-components-1)
+    - [Test Categories](#test-categories)
+    - [Known Gaps / Future Improvements](#known-gaps--future-improvements-1)
 
 
 # 1. Document Revision History
@@ -376,8 +388,11 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
 | sessionVoice() | /session/voice | POST | TTS 목소리 선택. | VoiceSelectActivity|
 | sessionEnd() | /session/end | POST | 진행 중인 리딩 세션 종료. 사용자 선택에 따라 저장 결정. | FinishActivity|
 | sessionStats() | /session/stats | GET | 종료 화면에서 보여 줄 학습 관련 기록들 호출. | FinishActivity|
-| sessionInfo() | /session/{session_id}/info | GET | 메인 화면에서 보여줄 간략한 정보들 (title, cover, date) 호출.| MainActivity|
-| sessionReview() | /session/{session_id}/review | GET | 이전에 진행했던 세션의 정보를 모두 호출. Main에서 세션 카드를 눌렀을 때 호출.| MainActivity|
+| sessionInfo() | /session/info | GET | 메인 화면에서 보여줄 간략한 정보들 (title, cover, date) 호출.| MainActivity|
+| sessionReview() | /session/review | GET | 이전에 진행했던 세션의 정보를 모두 호출. Main에서 세션 카드를 눌렀을 때 호출.| MainActivity|
+| sessionReload() | /session/reload | GET | 특정 페이지를 이어보기 위한 세션 및 페이지 정보 호출. | ReadingActivity|
+| sessionReloadAll() | /session/reload_all | GET | 전체 세션의 모든 페이지 정보 호출. | MainActivity|
+| sessionDiscard() | /session/discard | POST | 세션과 관련된 모든 데이터 삭제 (Session, Pages, BBs, image files). | DecideSaveActivity|
 
 <br><br>
 
@@ -685,16 +700,16 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
 - 2-6. Review
     - **Endpoint:** `/session/review`
     - **Request (GET)**
-        
+
         ```python
         {
           "session_id": "string",
         }
         ```
-        
+
     - **Response**
         - **Status: 200 OK**
-            
+
             ```python
             {
               "session_id": "string",
@@ -704,10 +719,149 @@ userInfo() |/user/info | GET | MainActivity에 로드하기 위해 유저가 이
               "total_pages": "integer",
             }
             ```
-            
+
         - **Status: 400 Bad Request**
         - **Status: 404 Not Found**
         - **Status: 500 Internal Server Error**
+- 2-7. Reload Session
+    - **Endpoint:** `/session/reload`
+    - **Request (GET)**
+
+        ```python
+        {
+          "user_id": "string",
+          "started_at": "datetime",
+          "page_index": "integer"
+        }
+        ```
+
+    - **Response**
+        - **Status: 200 OK**
+
+            ```python
+            {
+              "session_id": "string",
+              "page_index": "integer",
+              "image_base64": "string",
+              "translation_text": "string",
+              "audio_url": "string"
+            }
+            ```
+
+        - **Status: 400 Bad Request**
+
+            ```python
+            {
+              "error_code": 400,
+              "message": "Missing required parameters"
+            }
+            ```
+
+        - **Status: 404 Not Found**
+
+            ```python
+            {
+              "error_code": 404,
+              "message": "SESSION__NOT_FOUND"
+            }
+            ```
+
+        - **Status: 500 Internal Server Error**
+- 2-8. Reload All Session
+    - **Endpoint:** `/session/reload_all`
+    - **Request (GET)**
+
+        ```python
+        {
+          "user_id": "string",
+          "started_at": "datetime"
+        }
+        ```
+
+    - **Response**
+        - **Status: 200 OK**
+
+            ```python
+            {
+              "session_id": "string",
+              "started_at": "datetime",
+              "pages": [
+                {
+                  "page_index": "integer",
+                  "img_url": "string",
+                  "translation_text": "string",
+                  "audio_url": "string",
+                  "ocr_results": [
+                    {
+                      "bbox": {
+                        "x": "integer",
+                        "y": "integer",
+                        "width": "integer",
+                        "height": "integer"
+                      },
+                      "original_txt": "string",
+                      "translated_text": "string"
+                    }
+                  ]
+                }
+              ]
+            }
+            ```
+
+        - **Status: 400 Bad Request**
+        - **Status: 404 Not Found**
+
+            ```python
+            {
+              "error_code": 404,
+              "message": "SESSION__NOT_FOUND"
+            }
+            ```
+
+        - **Status: 500 Internal Server Error**
+- 2-9. Discard Session
+    - **Endpoint:** `/session/discard`
+    - **Request (POST)**
+
+        ```python
+        {
+          "session_id": "string"
+        }
+        ```
+
+    - **Response**
+        - **Status: 200 OK**
+
+            ```python
+            {
+              "message": "Session discarded successfully"
+            }
+            ```
+
+        - **Status: 400 Bad Request**
+
+            ```python
+            {
+              "error": "Missing session_id"
+            }
+            ```
+
+        - **Status: 404 Not Found**
+
+            ```python
+            {
+              "error_code": 404,
+              "message": "SESSION__NOT_FOUND"
+            }
+            ```
+
+        - **Status: 500 Internal Server Error**
+
+            ```python
+            {
+              "error": "Internal server error message"
+            }
+            ```
 
 ### 2.4.5 3. Process: Send Image & Check Results
 
@@ -1147,7 +1301,7 @@ After execution, the Jacoco coverage report can be viewed at:
 
 - **Overall Coverage:** 94% (Exceeds the 80% goal)
 - **Total Tests:** 353 passed
-- **Execution Time:** 14.96 seconds
+- **Execution Time:** 7.67 seconds
 
 ### Trigger
 
