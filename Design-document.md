@@ -129,7 +129,7 @@ For more information refer to [Backend Class diagram](https://github.com/snuhcs-
 <br><br>
 
 ## 2.3 Database Model (ER Diagram)
-<img width="528" height="98" alt="er update_1116" src="https://github.com/user-attachments/assets/aee2d2e1-272d-4521-b035-2a3a6da57f9d" />
+<img width="1000" height="180" alt="er update_1116" src="https://github.com/user-attachments/assets/aee2d2e1-272d-4521-b035-2a3a6da57f9d" />
 
 | Table / Entity | Role & Description |
 |----------------|--------------------|
