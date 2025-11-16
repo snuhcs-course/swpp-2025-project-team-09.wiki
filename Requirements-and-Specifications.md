@@ -33,9 +33,9 @@ This intentional direction fosters linguistic and cognitive growth. A strong hom
 
 **Automatic Page Capture**: Utilizes the CameraX API with edge/blur detection for automatic, hands-free page capture, accommodating the difficulty children have holding a book and a device.
 
-**OCR and Translation**: Naver OCR extracts text and bounding boxes for accurate placement of translated overlays near the original Korean text. GPT-3.5 handles the translation due to its multilingual strength.
+**OCR and Translation**: Naver OCR extracts text and bounding boxes for accurate placement of translated overlays near the original Korean text. GPT-4o-mini handles the translation due to its multilingual strength.
 
-**Emotional Text-to-Speech (TTS)**: The system employs a prompt-based approach using GPT-3.5 to infer dynamic emotional context from the translated text. This analysis generates fine-grained prompts (e.g., "whisper suspensefully") to vocalize the story with appropriate feeling, maximizing engagement.
+**Emotional Text-to-Speech (TTS)**: The system employs a prompt-based approach using GPT-4o-mini to infer dynamic emotional context from the translated text. This analysis generates fine-grained prompts (e.g., "whisper suspensefully") to vocalize the story with appropriate feeling, maximizing engagement.
 
 ## 3. Customer
 
