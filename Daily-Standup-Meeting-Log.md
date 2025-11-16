@@ -1314,7 +1314,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Iteration Kick-off meeting
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1346,7 +1346,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1376,8 +1376,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today:  Session Reload 추가
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1407,8 +1407,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: Session Reload 추가
+* 🔧 Today: Heuristic evaluation
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1439,7 +1439,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1470,7 +1470,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1502,7 +1502,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair programming day
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1532,7 +1532,7 @@
 <br>
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Mid iteration Meeting
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1563,7 +1563,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Pair prgramming 이후 추가된 버그와 기능 해결
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1594,7 +1594,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1624,8 +1624,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1655,8 +1655,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: X
+* 🔧 Today: repository testing code 작성
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1687,8 +1687,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: repository testing code 작성
+* 🔧 Today: instrument test 작성
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1718,8 +1718,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: instrument test 작성
+* 🔧 Today: test coverage 증가시키기
 * ⚠️ Blockers: 
 
 👤 김리안
