@@ -1096,12 +1096,30 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 
 ## 3.3 Coverage (Testing Schedule & Trigger)
 
-| Stage | Trigger | Description | Responsible |
-|--------|----------|--------------|--------------|
-| **Local Unit Test** | On each feature branch commit | Run JUnit/Pytest locally to ensure stability before PR | Code author |
-| **PR Review Test** | **When Pull Request is created** | Reviewers must **run and verify all test suites** before approving merge | Reviewers |
-| **Integration Test** | After backend–frontend synchronization | Validate end-to-end functionality via staging API | Assigned tester |
-| **UAT (User Acceptance Test)** | After PM approval for release candidate | Verify UAT scenarios (UAT-01 ~ UAT-05) on real devices | PM + All members |
+### Overall FE Test Coverage (Jacoco, 25.11.16)
+<img width="1192" height="351" alt="image" src="https://github.com/user-attachments/assets/53c9f4f0-bfbc-44c8-9f6c-03476750c16f" />
+
+- **Instruction Coverage:** 82% (Meets the criteria)
+- **Branch Coverage:** 64% 
+
+### Coverage Breakdown
+| Test Type | Description | Coverage Contribution |
+|----------|-------------|-----------------------|
+| **Local Unit Test – Parsing** | Gson parsing tests for OCR/TTS/Session/Page response models | High (stable deterministic cases) |
+| **Local Unit Test – ViewModel** | StateFlow transitions, error handling | Medium–High |
+| **Local Unit Test – Repository** | Retrofit + MockWebServer endpoint tests | High |
+| **UI Instrumentation Test** | Espresso test on real device (navigation, visibility, button logic) | Low (UI tests have lower branch tracking) |
+
+### Covered Components
+- Retrofit data models (OCR, TTS, Session, Page)
+- ViewModel state machines (DecideSaveViewModel)
+- Repository API logic and HTTP edge cases
+- Activity-level UI flows (Save / Discard flow)
+
+### Known Gaps / Future Improvements
+- CameraX / MLKit pipeline excluded from coverage
+- Navigation + lifecycle branches not fully captured
+- Instrumentation tests contribute limited branch coverage
 
 ---
 
