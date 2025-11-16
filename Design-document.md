@@ -59,7 +59,7 @@
 |Rev 1.2|2025-10-16|System Architecture update|
 |Rev 1.3|2025-10-19|Overall Update: class diagrams, api specification|
 |Rev 1.4|2025-11-2|Api specification & testing plan update|
-|Rev 1.5|2025-11-16|Testing plan & result update|
+|Rev 1.5|2025-11-16|Class Digram, Database model, api specification, Testing plan & result update|
 
 # 2. System Design
 ## 2.1 System Architecture
