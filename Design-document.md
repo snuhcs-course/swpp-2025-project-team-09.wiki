@@ -1102,6 +1102,12 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 - **Instruction Coverage:** 82% (Meets the criteria)
 - **Branch Coverage:** 64% 
 
+### Trigger
+Run `./gradlew clean jacocoTestReport` with a real device connected.  
+
+After execution, the Jacoco coverage report can be viewed at:
+`app/build/reports/jacoco/jacocoTestReport/html/index.html`
+
 ### Coverage Breakdown
 | Test Type | Description | Coverage Contribution |
 |----------|-------------|-----------------------|
