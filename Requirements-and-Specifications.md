@@ -574,7 +574,7 @@ However, StoryBridge is designed specifically for **early education environments
 
 ## 7.2 App Flow & UI Specification
 ### 1. Landing Page
-* A service named “STORY BRIDGE” appears
+* A service named "STORY BRIDGE" appears
 * **handling of failure cases**: If there is no internet connection, the service will show pop-up alerting the user that an internet connection is required to proceed.
   * Failure cases will be handled in iteration 3 (TBD)
 <img width="200" alt="1-1  Landing Page " src="https://github.com/user-attachments/assets/b5fd895e-2cae-42ae-aa50-3acde1c21e14" />
@@ -588,30 +588,51 @@ However, StoryBridge is designed specifically for **early education environments
 
 ### 3. Main Page
 * Top Navigation Bar
-   * A button to access the Settings screen is located on the left.
-   * This design may change as features are added.
-*Below the title "Previous Readings," past learning records are displayed in a card format.
-*The book cover image, title (name), and learning date are shown. Tapping the Play button allows you to enter the Reading page screen.
+   * A button to access the Settings screen is located on the right.
+* Below the title "Previous Sessions," past learning records are displayed in a card format.
+* The book cover image, title (name), and learning date are shown.
+* Tapping a book cover allows you to continue reading from where you left off.
+* Each book card has a Discard button (trash icon) to remove the reading session from the list.
+* The most recently read books appear first.
+* Start New Reading button at the bottom to begin a new reading session.
 <img width="800" height="1280" alt="2-1 Main Page" src="https://github.com/user-attachments/assets/e5cbadb7-674d-40f1-92d3-000aea3e6b1f" />
 
-### 4. Voice Selection Page
-* Take photo of the cover page.
-* Similar layout to 2. Language Selection Page
-* User can choose their voice preference every reading 
-* Before selecting, the user can preview each voice reading the extracted book title aloud, helping them decide which tone they prefer.
-<img width="200" alt="3-1 Choose Voice" src="https://github.com/user-attachments/assets/3c97b269-fd12-4d4f-b576-1e695c660fad" />
+### 4. Cover Instruction Page
+* Instruction text "Take a photo of your book cover" is displayed.
+* A Start! button appears at the bottom.
+* Tapping the Start! button navigates to the Camera Page for taking a photo of the book cover.
 
 ### 5. Camera Page
+* Used for both cover and content page capture.
 * Automatic capture and warping in conjunction with the camera API.
-* **handling of failure cases**: An instructional message is displayed in the position of the bottom button.
-* Once the capture is complete, the button changes to a "Go Reading" button.
+* **handling of failure cases**: An instructional message is displayed in the position of the bottom button (e.g., "Fit the page to the screen").
+* For cover capture: Once the capture is complete, a "Next" button appears.
+* For content capture: Once the capture is complete, a "Go Reading" button appears.
 <img width="200"  alt="3-2 Camera" src="https://github.com/user-attachments/assets/da370be9-63c9-4bf9-b727-64fe0d9b5882" />
 <img width="200"  alt="3-3 Adjust Position   Angle" src="https://github.com/user-attachments/assets/b90be5a9-26fa-4459-81e1-2efc8d2ff3eb" />
 <img width="200"  alt="3-4 Adjust Lighting-1" src="https://github.com/user-attachments/assets/8cf8088d-e77b-4420-ae89-684fd4f755d5" />
 <img width="200"  alt="3-4 Adjust Lighting" src="https://github.com/user-attachments/assets/bd9dd78e-eb66-434c-92df-294f99d0f311" />
 <img width="200"  alt="3-5 Capture" src="https://github.com/user-attachments/assets/11e1bee6-72ac-4e78-add0-2333a149a79e" />
 
-### 6. Reading Page
+### 6. Voice Selection Page
+* Similar layout to Language Selection Page.
+* User can choose their voice preference for every reading session.
+* Male and Female voice options are displayed.
+* Before selecting, the user can preview each voice reading the extracted book title aloud, helping them decide which tone they prefer.
+* After selection, navigates to the Content Instruction Page.
+<img width="200" alt="3-1 Choose Voice" src="https://github.com/user-attachments/assets/3c97b269-fd12-4d4f-b576-1e695c660fad" />
+
+### 7. Content Instruction Page
+* Instruction text "Now take a photo of the page you are reading!" is displayed.
+* A Start! button appears at the bottom.
+* Tapping the Start! button navigates to the Camera Page for taking a photo of the content page.
+
+### 8. Loading Page
+* A loading animation is displayed while the app processes the scanned page.
+* OCR extraction, translation, and TTS preparation occur during this time.
+<img width="200" alt="4-1 Loading" src="https://github.com/user-attachments/assets/c7e2af78-7bb8-4467-964c-228e1c68f5a9" />
+
+### 9. Reading Page
 * The translated text is presented on a black, translucent background.
 * A Text-to-Speech (TTS) button is located in the top-right corner of the text box. It is initially disabled and becomes active once the TTS function has loaded.
 * Tapping the page reveals the top and bottom navigation bars.
@@ -619,15 +640,22 @@ However, StoryBridge is designed specifically for **early education environments
   * Bottom Navigation Bar: Contains a Start New Capture button. Tapping this button moves to the camera screen. If there are previous capture records, a button or option to navigate to them will also be available (implicitly needed for navigation to past captures).
 * Tapping the Menu button opens an overlay from the left, showing previous capture history as images. This section is scrollable.
   * Tapping an image navigates the user to that specific page. Translation and TTS are provided on this page, and the rest of the UI remains the same.
-<img width="200" alt="4-1 Loading" src="https://github.com/user-attachments/assets/c7e2af78-7bb8-4467-964c-228e1c68f5a9" />
 <img width="200" alt="4-2 Reading Page" src="https://github.com/user-attachments/assets/2c1a3406-2091-4331-8b34-5182d7683958" />
 <img width="200" alt="4-3 Reading Page + UI (Second Scan)" src="https://github.com/user-attachments/assets/530cee99-78b7-4acd-90fb-6eecbcd05907" />
 <img width="200" alt="4-4 Menu Page" src="https://github.com/user-attachments/assets/540cc06f-266f-4c61-9984-4a31665482f8" />
 <img width="200" alt="4-5 Reading Page + UI (Back to the First Scan)" src="https://github.com/user-attachments/assets/ccce4d5b-d152-411d-9dd4-1ea093fa7b7a" />
 
-### 7. Finish Reading
-* Click the End Learning button to move.
-* A summary of what user has learned and an encouraging number will be displayed.
-* A button to return to the main page will appear later.
+### 10. Finish - Report
+* Click the Finish Reading button to navigate to this page.
+* A learning report is displayed showing reading progress (pages, word counts, minutes).
+* Congratulations message "Congratulations! You achieved..." appears.
+* A Next button appears at the bottom to proceed to the Save Decision Page.
 <img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/11dd3f4a-343a-40e8-b1f7-34dc3345e06f" />
+
+### 11. Save Decision Page
+* Question "Do you want to save this session?" is displayed.
+* Two buttons appear: YES and NO.
+* Tapping YES saves the reading session to the previous reading list.
+* Tapping NO discards the reading session.
+* After making a decision, the Go Back to Main button appears at the bottom.
 <img width="200"  alt="5-1 Finish - Main button" src="https://github.com/user-attachments/assets/722b3b75-ee29-4fe8-8536-123f2616f7a4" />
