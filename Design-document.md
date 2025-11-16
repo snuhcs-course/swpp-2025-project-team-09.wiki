@@ -1097,7 +1097,7 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 ## 3.3 Coverage (Testing Schedule & Trigger)
 
 ### Overall FE Test Coverage (Jacoco, 25.11.16)
-<img width="1192" height="351" alt="image" src="https://github.com/user-attachments/assets/53c9f4f0-bfbc-44c8-9f6c-03476750c16f" />
+<img width="950" height="351" alt="image" src="https://github.com/user-attachments/assets/53c9f4f0-bfbc-44c8-9f6c-03476750c16f" />
 
 - **Instruction Coverage:** 82% (Meets the criteria)
 - **Branch Coverage:** 64% 
