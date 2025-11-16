@@ -605,18 +605,11 @@ However, StoryBridge is designed specifically for **early education environments
 * Tapping the Start! button navigates to the Camera Page for taking a photo of the book cover.
 <img width="200" alt="3-1 Cover" src="https://github.com/user-attachments/assets/05572267-5249-4774-aada-b8e8fa80b0a4" />
 
-
 ### 5. Camera Page
 * Used for both cover and content page capture.
-* Automatic capture and warping in conjunction with the camera API.
+* Automatic capture and warping in conjunction with the camera API (ML kit).
 * **handling of failure cases**: An instructional message is displayed in the position of the bottom button (e.g., "Fit the page to the screen").
 * For cover capture: Once the capture is complete, a "Next" button appears.
-* For content capture: Once the capture is complete, a "Go Reading" button appears.
-<img width="200"  alt="3-2 Camera" src="https://github.com/user-attachments/assets/da370be9-63c9-4bf9-b727-64fe0d9b5882" />
-<img width="200"  alt="3-3 Adjust Position   Angle" src="https://github.com/user-attachments/assets/b90be5a9-26fa-4459-81e1-2efc8d2ff3eb" />
-<img width="200"  alt="3-4 Adjust Lighting-1" src="https://github.com/user-attachments/assets/8cf8088d-e77b-4420-ae89-684fd4f755d5" />
-<img width="200"  alt="3-4 Adjust Lighting" src="https://github.com/user-attachments/assets/bd9dd78e-eb66-434c-92df-294f99d0f311" />
-<img width="200"  alt="3-5 Capture" src="https://github.com/user-attachments/assets/11e1bee6-72ac-4e78-add0-2333a149a79e" />
 
 ### 6. Voice Selection Page
 * Similar layout to Language Selection Page.
