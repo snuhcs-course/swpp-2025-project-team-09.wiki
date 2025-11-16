@@ -646,7 +646,7 @@ However, StoryBridge is designed specifically for **early education environments
 
 
 <img width="200" alt="4-2 Reading (4)" src="https://github.com/user-attachments/assets/5e1107e5-d68c-4fc4-864e-3173e7526282" />
-<img width="200" alt="4-2 Reading (3)" src="https://github.com/user-attachments/assets/9e1fc851-38ec-48d5-a67d-dc21260a31fb" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/c046952e-e400-40bd-9820-f57d383a8305" />
 <img width="200" alt="4-2 Reading (1)" src="https://github.com/user-attachments/assets/2256bc38-4685-47ba-a0cb-aeea77a83782" />
 <img width="200" alt="4-2 Reading (2)" src="https://github.com/user-attachments/assets/154a34d6-ff4e-438c-b545-63660ddddc14" />
 
