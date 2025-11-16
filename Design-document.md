@@ -1140,3 +1140,139 @@ After execution, the Jacoco coverage report can be viewed at:
 
 ---
 
+### Overall BE Test Coverage (Pytest, 25.11.16)
+
+```
+======================== tests coverage ==========================
+_______ coverage: platform darwin, python 3.10.11-final-0 ________
+Name                                              Stmts   Miss  Cover
+---------------------------------------------------------------------
+apis/__init__.py                                      0      0   100%
+apis/admin.py                                         0      0   100%
+apis/apps.py                                          4      0   100%
+apis/controller/page_controller/urls.py               3      0   100%
+apis/controller/page_controller/views.py             65      2    97%
+apis/controller/process_controller/urls.py            3      0   100%
+apis/controller/process_controller/views.py         204      0   100%
+apis/controller/session_controller/urls.py            3      0   100%
+apis/controller/session_controller/views.py         174      3    98%
+apis/controller/user_controller/urls.py               3      0   100%
+apis/controller/user_controller/views.py             80      0   100%
+apis/migrations/0001_initial.py                       8      0   100%
+apis/migrations/__init__.py                           0      0   100%
+apis/models/__init__.py                               0      0   100%
+apis/models/bb_model.py                              25      0   100%
+apis/models/page_model.py                            21      0   100%
+apis/models/session_model.py                         24      0   100%
+apis/models/user_model.py                            17      0   100%
+apis/modules/ocr_processor.py                       200      6    97%
+apis/modules/tts_processor.py                       201     56    72%
+apis/urls.py                                          2      0   100%
+---------------------------------------------------------------------
+TOTAL                                              1037     67    94%
+
+===================== 353 passed in 14.96s ======================
+```
+
+- **Overall Coverage:** 94% (Exceeds the 80% goal)
+- **Total Tests:** 353 passed
+- **Execution Time:** 14.96 seconds
+
+### Trigger
+
+**Option 1: Coverage report**
+```bash
+cd backend
+pytest --cov=apis
+```
+
+**Option 2: CLI interface**
+```bash
+cd backend
+python run_tests.py
+```
+
+### Test Folder Structure
+
+```
+tests/
+├── integration/
+│   ├── __init__.py
+│   ├── controller/
+│   │   ├── test_page_controller_integration.py
+│   │   ├── test_process_controller_integration.py
+│   │   ├── test_session_controller_integration.py
+│   │   └── test_user_controller_integration.py
+│   └── models/
+│       ├── test_page_bb_integration.py
+│       ├── test_session_page_integration.py
+│       └── test_user_session_integration.py
+└── unit/
+    ├── controller/
+    │   ├── test_page_controller.py
+    │   ├── test_process_controller.py
+    │   ├── test_session_controller.py
+    │   └── test_user_controller.py
+    ├── models/
+    │   ├── test_bb_model.py
+    │   ├── test_page_model.py
+    │   ├── test_session_model.py
+    │   └── test_user_model.py
+    └── modules/
+        ├── test_ocr_processor.py
+        └── test_tts_processor.py
+```
+
+### Coverage Breakdown
+
+| Test Type | Description | Coverage Contribution |
+|----------|-------------|-----------------------|
+| **Integration Test – Controllers** | Full pipeline testing with real model objects for user, session, page, and process controllers | High (97-100%) |
+| **Integration Test – Models** | Multi-model interaction tests (User-Session, Session-Page, Page-BB relationships) | High (100%) |
+| **Unit Test – Controllers** | Isolated view logic tests for each controller endpoint | High (97-100%) |
+| **Unit Test – Models** | Database model logic and methods (User, Session, Page, BB) | High (100%) |
+| **Unit Test – Modules** | OCR and TTS processing logic, internal algorithm validation | Medium-High (OCR: 97%, TTS: 72%) |
+
+**Component-Level Coverage:**
+- **Controllers:** 97-100% (process_controller: 100%, session_controller: 98%, page_controller: 97%, user_controller: 100%)
+- **Models:** 100% across all models (User, Session, Page, BB)
+- **Modules:** OCR 97%, TTS 72%
+
+### Covered Components
+
+- **Controller Layer:**
+  - User registration, login, language preference management
+  - Session lifecycle (start, voice selection, end, stats, review)
+  - Image upload and AI processing pipeline orchestration
+  - Page-level OCR, translation, and TTS retrieval endpoints
+
+- **Model Layer:**
+  - User model (device registration, language preference)
+  - Session model (metadata, page management, statistics calculation)
+  - Page model (image storage, processing status)
+  - BB (Bounding Box) model (OCR text, translation, TTS audio, coordinates)
+
+- **Module Layer:**
+  - OCR processing workflow (Naver Clova API integration, text extraction)
+  - TTS processing workflow (OpenAI TTS API integration, emotion-based audio generation)
+
+### Test Categories
+
+**Integration Tests:**
+- **controller/**: Real database operations with model persistence, full request-response cycle validation
+- **models/**: Cross-model relationship testing (CASCADE deletion, foreign key constraints)
+
+**Unit Tests:**
+- **controller/**: Endpoint logic, request validation, error handling, response formatting
+- **models/**: Model methods, field validation, default values, business logic
+- **modules/**: Internal processing algorithms, API call mocking, error recovery
+
+### Known Gaps / Future Improvements
+
+- **TTS module coverage (72%):** Some edge cases in emotion detection and audio chunking logic not fully tested
+- **External API dependency:** Tests use mocked responses; integration with actual Clova OCR and OpenAI TTS should be validated in staging environment
+- **Concurrency testing:** Multi-user concurrent session processing not extensively covered
+- **Performance testing:** Load testing for batch OCR/TTS processing not included in current test suite
+
+---
+
