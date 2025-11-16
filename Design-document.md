@@ -1116,7 +1116,13 @@ After execution, the Jacoco coverage report can be viewed at:
 | **Local Unit Test – Parsing** | Gson parsing tests for OCR/TTS/Session/Page response models | High (100%) |
 | **Local Unit Test – ViewModel** | StateFlow transitions, error handling | High (100%) except branch coverage(50%) |
 | **Local Unit Test – Repository** | Retrofit + MockWebServer endpoint tests | Medium |
-| **UI Instrumentation Test** | Espresso test on real device (navigation, visibility, button logic) | Low (UI tests have lower branch tracking) |
+| **UI Instrumentation Test - Activity(View)** | Espresso test on real device (navigation, visibility, button logic) | Low (UI tests have lower branch tracking) |
+
+- Repository test
+<img width="950" height="250" alt="image" src="https://github.com/user-attachments/assets/28f226c4-9115-440f-a636-649bd4a0db19" />
+
+- MVVM test example (Main page)
+<img width="950" height="250" alt="image" src="https://github.com/user-attachments/assets/8f270472-962a-43c7-8b62-4599dbde9e93" />
 
 ### Covered Components
 - Retrofit data models (OCR, TTS, Session, Page)
