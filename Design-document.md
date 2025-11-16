@@ -47,6 +47,8 @@
 |Rev 1.2|2025-10-16|System Architecture update|
 |Rev 1.3|2025-10-19|Overall Update: class diagrams, api specification|
 |Rev 1.4|2025-11-2|Api specification & testing plan update|
+|Rev 1.5|2025-11-16|Testing plan & result update|
+
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 High-Level Architecture
@@ -1100,7 +1102,7 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 <img width="950" height="250" alt="image" src="https://github.com/user-attachments/assets/53c9f4f0-bfbc-44c8-9f6c-03476750c16f" />
 
 - **Instruction Coverage:** 82% (Meets the criteria)
-- **Branch Coverage:** 64% 
+- **Branch Coverage:** 64% (70% achievement goal before iter5 UAT)
 
 ### Trigger
 Run `./gradlew clean jacocoTestReport` with a real device connected.  
