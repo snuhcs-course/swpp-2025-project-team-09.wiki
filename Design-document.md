@@ -1142,37 +1142,8 @@ After execution, the Jacoco coverage report can be viewed at:
 
 ### Overall BE Test Coverage (Pytest, 25.11.16)
 
-```
-======================== tests coverage ==========================
-_______ coverage: platform darwin, python 3.10.11-final-0 ________
-Name                                              Stmts   Miss  Cover
----------------------------------------------------------------------
-apis/__init__.py                                      0      0   100%
-apis/admin.py                                         0      0   100%
-apis/apps.py                                          4      0   100%
-apis/controller/page_controller/urls.py               3      0   100%
-apis/controller/page_controller/views.py             65      2    97%
-apis/controller/process_controller/urls.py            3      0   100%
-apis/controller/process_controller/views.py         204      0   100%
-apis/controller/session_controller/urls.py            3      0   100%
-apis/controller/session_controller/views.py         174      3    98%
-apis/controller/user_controller/urls.py               3      0   100%
-apis/controller/user_controller/views.py             80      0   100%
-apis/migrations/0001_initial.py                       8      0   100%
-apis/migrations/__init__.py                           0      0   100%
-apis/models/__init__.py                               0      0   100%
-apis/models/bb_model.py                              25      0   100%
-apis/models/page_model.py                            21      0   100%
-apis/models/session_model.py                         24      0   100%
-apis/models/user_model.py                            17      0   100%
-apis/modules/ocr_processor.py                       200      6    97%
-apis/modules/tts_processor.py                       201     56    72%
-apis/urls.py                                          2      0   100%
----------------------------------------------------------------------
-TOTAL                                              1037     67    94%
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/586a1175-1157-4976-a2b1-cc23360a2761" />
 
-===================== 353 passed in 14.96s ======================
-```
 
 - **Overall Coverage:** 94% (Exceeds the 80% goal)
 - **Total Tests:** 353 passed
