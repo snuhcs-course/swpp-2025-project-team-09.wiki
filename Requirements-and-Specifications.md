@@ -584,7 +584,7 @@ However, StoryBridge is designed specifically for **early education environments
   * Language buttons for the languages supported by the service appear. Tapping a button moves to the main page.
   * Currently supporting English and Chinese.
 * This screen appears only when the app is launched for the first time. The language can be changed later in Settings.
-<img width="800" height="1280" alt="1-2  Language Selection Page-1" src="https://github.com/user-attachments/assets/1954f86b-dd09-4920-ba8b-ada375970410" />
+<img width="200" alt="1-2  Language Selection Page-1" src="https://github.com/user-attachments/assets/1954f86b-dd09-4920-ba8b-ada375970410" />
 
 ### 3. Main Page
 * Top Navigation Bar
@@ -595,12 +595,14 @@ However, StoryBridge is designed specifically for **early education environments
 * Each book card has a Discard button (trash icon) to remove the reading session from the list.
 * The most recently read books appear first.
 * Start New Reading button at the bottom to begin a new reading session.
-<img width="800" height="1280" alt="2-1 Main Page" src="https://github.com/user-attachments/assets/e5cbadb7-674d-40f1-92d3-000aea3e6b1f" />
+<img width="200" alt="2-1 Main Page" src="https://github.com/user-attachments/assets/e5cbadb7-674d-40f1-92d3-000aea3e6b1f" />
 
 ### 4. Cover Instruction Page
 * Instruction text "Take a photo of your book cover" is displayed.
 * A Start! button appears at the bottom.
 * Tapping the Start! button navigates to the Camera Page for taking a photo of the book cover.
+<img width="200" alt="3-1 Cover" src="https://github.com/user-attachments/assets/05572267-5249-4774-aada-b8e8fa80b0a4" />
+
 
 ### 5. Camera Page
 * Used for both cover and content page capture.
@@ -620,17 +622,18 @@ However, StoryBridge is designed specifically for **early education environments
 * Male and Female voice options are displayed.
 * Before selecting, the user can preview each voice reading the extracted book title aloud, helping them decide which tone they prefer.
 * After selection, navigates to the Content Instruction Page.
-<img width="200" alt="3-1 Choose Voice" src="https://github.com/user-attachments/assets/3c97b269-fd12-4d4f-b576-1e695c660fad" />
+<img width= "200" alt="3-3 Voice (confirmed)" src="https://github.com/user-attachments/assets/5b3de5e4-06e7-4600-9467-dea8399311e1" />
 
 ### 7. Content Instruction Page
 * Instruction text "Now take a photo of the page you are reading!" is displayed.
 * A Start! button appears at the bottom.
 * Tapping the Start! button navigates to the Camera Page for taking a photo of the content page.
+<img width="200" alt="3-1 Content" src="https://github.com/user-attachments/assets/a3762fb7-df89-4b3d-b164-376368c06adf" />
 
 ### 8. Loading Page
 * A loading animation is displayed while the app processes the scanned page.
 * OCR extraction, translation, and TTS preparation occur during this time.
-<img width="200" alt="4-1 Loading" src="https://github.com/user-attachments/assets/c7e2af78-7bb8-4467-964c-228e1c68f5a9" />
+<img width="200" alt="4-1 Loading" src="https://github.com/user-attachments/assets/6a2559ea-a916-4090-9489-0722bc6792f8" />
 
 ### 9. Reading Page
 * The translated text is presented on a black, translucent background.
@@ -644,6 +647,12 @@ However, StoryBridge is designed specifically for **early education environments
 <img width="200" alt="4-3 Reading Page + UI (Second Scan)" src="https://github.com/user-attachments/assets/530cee99-78b7-4acd-90fb-6eecbcd05907" />
 <img width="200" alt="4-4 Menu Page" src="https://github.com/user-attachments/assets/540cc06f-266f-4c61-9984-4a31665482f8" />
 <img width="200" alt="4-5 Reading Page + UI (Back to the First Scan)" src="https://github.com/user-attachments/assets/ccce4d5b-d152-411d-9dd4-1ea093fa7b7a" />
+
+<img width="200" alt="4-2 Reading (4)" src="https://github.com/user-attachments/assets/5e1107e5-d68c-4fc4-864e-3173e7526282" />
+<img width="200" alt="4-2 Reading (3)" src="https://github.com/user-attachments/assets/9e1fc851-38ec-48d5-a67d-dc21260a31fb" />
+<img width="200" alt="4-2 Reading (2)" src="https://github.com/user-attachments/assets/154a34d6-ff4e-438c-b545-63660ddddc14" />
+
+
 
 ### 10. Finish - Report
 * Click the Finish Reading button to navigate to this page.
