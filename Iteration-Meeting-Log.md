@@ -551,11 +551,7 @@ Testing이 iteration4 메인 standard인 것 같아서 좀 집중하는 것이 �
 - pair1 - 김솔지, 김리안
     
     pair1 브랜치에서 작업. test 코드 추가, factory 사용, ui 변경
-    
-    ![image.png](attachment:feb01036-2be4-4479-b113-c2e3ec9b3846:image.png)
-    
-    ![image.png](attachment:05a5ef1b-ba93-48b3-8305-96881c60b685:image.png)
-    
+        
 - pair2 - 손유진, 이신원
     - 이신원
         - Congratulations!에 보이는 스탯 (페이지, 단어 수, 시간) (신원)
@@ -567,7 +563,7 @@ Testing이 iteration4 메인 standard인 것 같아서 좀 집중하는 것이 �
 - PM
     - 지금까지 변호한 로직에 대해 class diagram update
     - Detailed Digram 페이지 새로 만들어 놓음
-    - 일단 Demo 자체는 Sqllite로 하는 걸로? (digram 바꿔놓음)
+    - Demo 자체는 Sqllite로 digram 바꿔놓음
 
 ### Demo 계획
 
