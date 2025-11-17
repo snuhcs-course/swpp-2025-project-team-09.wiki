@@ -542,5 +542,63 @@ Heuristic Evaluation 전까지 (6일)
 - 모두 → schedule sheet 업데이트
 - 조교님 → 중간에 나갈 경우의 handling은 어떻게 할 것인지 (데이터 베이스에서 삭제?). previous readings의 역할이 무엇인가. 유저에게 어느정도의 자유도를 줄 것인가
 
+## Iteration 4 Wrap-up (11.16 10:00 ~ 10:30)
+
+Testing이 iteration4 메인 standard인 것 같아서 좀 집중하는 것이 좋을 것 같습니다
+
+### 진행사항
+
+- pair1 - 김솔지, 김리안
+    
+    pair1 브랜치에서 작업. test 코드 추가, factory 사용, ui 변경
+    
+    ![image.png](attachment:feb01036-2be4-4479-b113-c2e3ec9b3846:image.png)
+    
+    ![image.png](attachment:05a5ef1b-ba93-48b3-8305-96881c60b685:image.png)
+    
+- pair2 - 손유진, 이신원
+    - 이신원
+        - Congratulations!에 보이는 스탯 (페이지, 단어 수, 시간) (신원)
+            - 어떤 스탯을 보여줄 건지
+            - previous readings에는 무엇을 보여줄지? → 시간만 다시 체크.
+            - 오늘중으로 버그 수정
+        - 제목이 잘못 설정되는 문제 → 알고리즘 수정 (신원)
+        - Redo 팝업 UI 추가 (신원)
+- PM
+    - 지금까지 변호한 로직에 대해 class diagram update
+    - Detailed Digram 페이지 새로 만들어 놓음
+    - 일단 Demo 자체는 Sqllite로 하는 걸로? (digram 바꿔놓음)
+
+### Demo 계획
+
+일단 Demo 자체는 Sqllite로 하는 걸로
+Daily log 작성 부탁(iteration4 부분부터 2주)
+솔지- reloadSession이랑 reloadAllSession이랑 이거 둘다 있어야 해?
+
+reloadAllSession은 지금  “””  “”” 로 처음 명세 부분 없음
+
+신원 - 단어수 세고 congratulation에 띄우는 건 sessionReview 쪽에서 하는 게 맞지 않을까요? (지금 sessioninfo() 쪽으로 되어있는 듯)
+→ 현재 sessionStats로 구현되어있음, sessionReview는 없애도 될듯
+
+### For iteration5
+- reference 찾아보기 (당연히 있을 것 같은 것들) - Main feature에 넣을 수 있을지도? (requirements & specifications)
+    - 학습에 tts이 가져오는 효용성 같은거)
+    - 피드백을 주면 더 좋은 학습 효과 난다.
+    - 과거의 학습을 다시 읽으면 좋다는 이야기도? (previous readings 관련?)
+- Desing patterns
+    - (긴 api 분리)
+- 긴 함수 모음
+    - MainActivity: observeUserInfo (기능 너무 많은 듯?) - 70줄
+    - VoiceSelectActivity: onCreate(100줄) - 표지 관련 이미지 업로드 아직 담당하고 있어서 수정필요?
+    - FinishActivity: onCreate ⇒ Congratulations랑 분리해야할 듯
+- 안 쓰는 API 정리 + flow 바뀐 것들 찌거기 제거
+    - Cover 올릴 때 아직 제목 관련해서 tts 만드는 함수들 있음
+    - User model에서 getSessions, deleteSession 안 쓰는 듯?
+- 주석 영어 - 한국어 통일
+- 표지 찍는 activity error 로직 어떻게 처리할 것인가? (기존에는 텍스트 추출 실패 시 다시 찍으라는 flow가 존재)
+- 지금 decideSaveActivity unclick이 안된다. (그냥 한번 누르면 결정되는 과정)
+- 지금 언어 연동이 온전하지 않음. (중국어로 되어있을 때 처음에 앱을 들어가면 아직 영어로 나오다가 번역에 가서야 중국어로 연동되는 문제)
+
+***
 
 
