@@ -1708,7 +1708,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: reqspecification & Desing doc 수정 
 * ⚠️ Blockers: 
 
 </details>
@@ -1739,7 +1739,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: tts 버그 fix & document 수정, iter4 제출
 * ⚠️ Blockers: 
 
 </details>
