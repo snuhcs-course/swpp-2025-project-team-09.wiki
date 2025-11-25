@@ -1771,7 +1771,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: Iteration kick off meeting
 * ⚠️ Blockers: 
 
 </details>
@@ -1797,12 +1797,12 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: busy (quiz)
 * ⚠️ Blockers: 
 
 </details>
@@ -1864,7 +1864,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 </details>
@@ -1895,7 +1895,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: Change EC2 connection for db-change
 * ⚠️ Blockers: 
 
 </details>
@@ -1927,7 +1927,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: keep working no db-change
 * ⚠️ Blockers: 
 
 </details>
@@ -1958,7 +1958,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 </details>
@@ -1989,7 +1989,8 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: Fix: cover page duplicate upload, only call MainActivity once when it exists 
+Add: Change ui compatible with our design when getting out of the app, deleting the previous readings.
 * ⚠️ Blockers: 
 
 </details>
@@ -2020,7 +2021,7 @@
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today: db change
+* 🔧 Today: merge and organize refactoring branches
 * ⚠️ Blockers: 
 
 </details>
