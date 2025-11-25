@@ -2000,27 +2000,27 @@
 
 👤 김솔지
 * ✅ Yesterday:
-* 🔧 Today:
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 손유진
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 한태호
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: db change
 * ⚠️ Blockers: 
 
 </details>
