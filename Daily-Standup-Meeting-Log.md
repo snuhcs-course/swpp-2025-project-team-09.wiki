@@ -1922,7 +1922,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: BE refactoring
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1953,7 +1953,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: BE refactoring
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1984,7 +1984,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: Write testing code for translation
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -2047,7 +2047,7 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: reference free translation scoring
 * ⚠️ Blockers: 
 
 👤 한태호
