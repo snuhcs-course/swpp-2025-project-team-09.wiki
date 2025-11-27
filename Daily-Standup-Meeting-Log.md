@@ -1766,7 +1766,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: 
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1797,7 +1797,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today: 
+* 🔧 Today: Testing TTS for different language
 * ⚠️ Blockers: 
 
 👤 한태호
@@ -1828,7 +1828,7 @@
 
 👤 이신원
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: User study
 * ⚠️ Blockers: 
 
 👤 한태호
