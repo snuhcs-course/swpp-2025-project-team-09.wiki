@@ -1874,14 +1874,14 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: TA meeting
-* 🔧 Today: write design pattern report draft
-* ⚠️ Blockers: X
-
-👤 김리안
 * ✅ Yesterday: 
 * 🔧 Today: 
 * ⚠️ Blockers: 
+
+👤 김리안
+* ✅ Yesterday: TA meeting
+* 🔧 Today: write design pattern report draft
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: X
