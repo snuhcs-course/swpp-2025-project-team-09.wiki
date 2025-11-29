@@ -1728,9 +1728,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: BE testing code review
+* 🔧 Today: wrap-up meeting
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1760,9 +1760,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: wrap-up meeting
+* 🔧 Today: kick-off meeting
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1791,9 +1791,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: kick-off meeting
+* 🔧 Today: fix voice select page
+* ⚠️ Blockers: X 
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1822,9 +1822,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: fix voice select page
+* 🔧 Today: User study
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1853,9 +1853,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: user study
+* 🔧 Today: X
+* ⚠️ Blockers: X 
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1884,9 +1884,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: review user study recording
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1916,9 +1916,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: review user study recording
+* 🔧 Today: X
+* ⚠️ Blockers: X 
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1947,9 +1947,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: add profanity check
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -1978,9 +1978,9 @@
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: add profanity check
+* 🔧 Today: X
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -2010,9 +2010,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
+* ✅ Yesterday: X
 * 🔧 Today: X
-* ⚠️ Blockers: 
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -2041,9 +2041,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: X
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -2072,9 +2072,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: X
+* 🔧 Today: bounding box & play button bug fix
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -2103,9 +2103,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: bounding box & play button bug fix
+* 🔧 Today: wrap-up meeting, make tutorial figma 
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
@@ -2134,9 +2134,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: make tutorial figma 
+* 🔧 Today: wrap-up meeting, make tutorial figma 
+* ⚠️ Blockers: X
 
 👤 이신원
 * ✅ Yesterday: 
