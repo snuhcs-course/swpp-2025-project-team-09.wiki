@@ -2038,7 +2038,7 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 👤 김리안
 * ✅ Yesterday: merge branches into main
 * 🔧 Today: write user stories
-* ⚠️ Blockers: 
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: X
@@ -2131,7 +2131,7 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 👤 김리안
 * ✅ Yesterday: wrap-up meeting
 * 🔧 Today: prepare iteration 5 submission
-* ⚠️ Blockers: 
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: wrap-up meeting, make tutorial figma 
