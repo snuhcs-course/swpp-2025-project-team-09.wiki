@@ -1755,9 +1755,9 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: wrap-up meeting
+* 🔧 Today: kick-off meeting
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: wrap-up meeting
@@ -1786,9 +1786,9 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: kick-off meeting
+* 🔧 Today: prepare user study materials
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: kick-off meeting
@@ -1817,9 +1817,9 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: prepare user study materials
+* 🔧 Today: User study
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: fix voice select page
@@ -1848,9 +1848,9 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: user study
+* 🔧 Today: TA meeting preparation
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: user study
@@ -1874,9 +1874,9 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers: 
+* ✅ Yesterday: TA meeting
+* 🔧 Today: write design pattern report draft
+* ⚠️ Blockers: X
 
 👤 김리안
 * ✅ Yesterday: 
@@ -1911,9 +1911,9 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: write design pattern report draft
+* 🔧 Today: write design pattern report draft
+* ⚠️ Blockers: x
 
 👤 손유진
 * ✅ Yesterday: review user study recording
@@ -1942,8 +1942,8 @@
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: write design pattern report draft
+* 🔧 Today: write poster draft
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -1968,14 +1968,14 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
+* ✅ Yesterday: 
 * 🔧 Today:
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: write poster draft
+* 🔧 Today: write poster draft, mid meeting
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: add profanity check
@@ -2005,8 +2005,8 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: X
+* ✅ Yesterday: write poster draft, mid meeting
+* 🔧 Today: merge branches into main
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -2036,8 +2036,8 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: merge branches into main
+* 🔧 Today: write user stories
 * ⚠️ Blockers: 
 
 👤 손유진
@@ -2067,9 +2067,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: write user stories
+* 🔧 Today: TA meeting preparation
+* ⚠️ Blockers: UAT sheet
 
 👤 손유진
 * ✅ Yesterday: X
@@ -2098,9 +2098,9 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
-* ⚠️ Blockers: 
+* ✅ Yesterday: TA meeting
+* 🔧 Today: wrap-up meeting
+* ⚠️ Blockers: X
 
 👤 손유진
 * ✅ Yesterday: bounding box & play button bug fix
@@ -2129,13 +2129,13 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 * ⚠️ Blockers: 
 
 👤 김리안
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: wrap-up meeting
+* 🔧 Today: prepare iteration 5 submission
 * ⚠️ Blockers: 
 
 👤 손유진
-* ✅ Yesterday: make tutorial figma 
-* 🔧 Today: wrap-up meeting, make tutorial figma 
+* ✅ Yesterday: wrap-up meeting, make tutorial figma 
+* 🔧 Today: make tutorial figma 
 * ⚠️ Blockers: X
 
 👤 이신원
