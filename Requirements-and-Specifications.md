@@ -569,7 +569,7 @@ However, StoryBridge is designed specifically for **early education environments
 # 7. User Interface Requirements
 ## 7.1 Figma Prototype
 ### [Figma Design Page](https://www.figma.com/design/1K4tYXBMTXyl9ryiw0ypWV/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84-%EC%B4%88%EC%95%88?node-id=21-12&p=f&t=Wi7fr4yikOwmhsYz-0)
-<img width="564" height="706" alt="Figma Desing Page" src="https://github.com/user-attachments/assets/7ff6b0b0-f765-4334-b25b-6e1312303372" />
+<img width="564" height="706" alt="Figma Design Page" src="https://github.com/user-attachments/assets/7ff6b0b0-f765-4334-b25b-6e1312303372" />
 
 ### [Figma Prototype](https://www.figma.com/proto/1K4tYXBMTXyl9ryiw0ypWV/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=117-6&p=f&t=ezZM7gR19YVBguUu-0&scaling=min-zoom&content-scaling=fixed&page-id=117%3A2&starting-point-node-id=117%3A4&show-proto-sidebar=1)
 <img width="564" alt="2-1 Main Page" src="https://github.com/user-attachments/assets/f5dcda9b-60a0-416c-b945-f01e49682519" />
@@ -587,6 +587,8 @@ However, StoryBridge is designed specifically for **early education environments
   * Currently supporting English and Chinese.
 * This screen appears only when the app is launched for the first time. The language can be changed later in Settings.
 <img width="200" alt="1-2  Language Selection Page-1" src="https://github.com/user-attachments/assets/1954f86b-dd09-4920-ba8b-ada375970410" />
+![language](https://github.com/user-attachments/assets/9417f302-d968-479c-bce9-491f74b9467b)
+
 
 ### 3. Main Page
 * Top Navigation Bar
