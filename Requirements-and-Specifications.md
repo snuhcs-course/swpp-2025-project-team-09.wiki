@@ -586,8 +586,7 @@ However, StoryBridge is designed specifically for **early education environments
   * Language buttons for the languages supported by the service appear. Tapping a button moves to the main page.
   * Currently supporting English and Chinese.
 * This screen appears only when the app is launched for the first time. The language can be changed later in Settings.
-<img width="200" alt="1-2  Language Selection Page-1" src="https://github.com/user-attachments/assets/1954f86b-dd09-4920-ba8b-ada375970410" />
-![language](https://github.com/user-attachments/assets/9417f302-d968-479c-bce9-491f74b9467b)
+<img width="200" alt="1-2  Language Selection Page-1" src="https://github.com/user-attachments/assets/9417f302-d968-479c-bce9-491f74b9467b" />
 
 
 ### 3. Main Page
