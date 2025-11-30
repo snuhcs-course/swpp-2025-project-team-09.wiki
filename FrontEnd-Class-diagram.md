@@ -69,11 +69,13 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `voiceRadioGroup: RadioGroup` - Voice preference (Male/Female)
 
 - **Methods:**
-  - `onCreate(savedInstanceState: Bundle?)` - Initializes settings UI
+  - `onCreate(savedInstanceState: Bundle?)` - Initializes settings UI with current preferences
   - `setupLanguageOptions()` - Sets up language radio buttons with current selection
-  - `setupVoiceOptions()` - Sets up voice radio buttons with current selection
+  - `setupVoiceOptions()` - Sets up voice radio buttons with current selection  
   - `setupSaveButton()` - Handles save button click, updates server and local settings
   - `observeLangResponse()` - Observes language update API response
+  - `onBackPressed()` - Handles back navigation with proper language change propagation
+  - `applyLanguageChange()` - Applies locale changes and recreates MainActivity if needed
 
 - **Relationships:**
   - Uses: `SettingViewModel`
@@ -309,10 +311,9 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `loadPage(newPageIndex: Int)` - Switches to a different page
   - `updateBottomNavStatus()` - Updates page counter and prev/next button visibility
   - `fetchAllThumbnails()` - Loads all page thumbnails for sidebar
-  - `navigateToFinish()` - Goes to FinishActivity
+  - `navigateToFinish()` - Goes to FinishActivity with balloon interaction
   - `navigateToCamera()` - Adds new page to session
-  - `onBackPressed()` - Shows exit confirmation dialog
-
+  - `onBackPressed()` - Shows exit confirmation dialog; ensures proper cleanup before exiting reading session
 - **UI Behavior:**
   - **Screen Tap:** Toggles top/bottom navigation bars
   - **Menu Button:** Toggles thumbnail sidebar (slides in from left)
@@ -333,19 +334,21 @@ This document contains a comprehensive list of all classes, methods, and relatio
 ---
 
 ### **1.11 FinishActivity**
-
 - **Class: FinishActivity(AppCompatActivity)**
 - **Properties:**
   - `viewModel: FinishViewModel` - Fetches session statistics
   - `binding: ActivityFinishBinding` - View binding
   - `isNewSession: Boolean` - Whether session is new or resumed
   - `sessionId: String` - Current session ID
+  - `balloonInteractionView: BalloonInteractionView` - Custom view for balloon popping animation
 
 - **Methods:**
-  - `onCreate(savedInstanceState: Bundle?)` - Displays session summary statistics
+  - `onCreate(savedInstanceState: Bundle?)` - Displays session summary statistics with balloon interaction
   - `observeSessionStats()` - Observes session statistics from API
   - `displayStats(stats: SessionStatsResponse)` - Shows total words, pages, time spent
+  - `setupBalloonInteraction()` - Initializes balloon popping feature
   - `navigateNext()` - Goes to DecideSaveActivity (new) or MainActivity (resumed)
+  - `onBackPressed()` - Handles back navigation after balloon interaction completion
 
 - **Displayed Statistics:**
   - Total words read
@@ -355,6 +358,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 - **Relationships:**
   - Uses: `FinishViewModel`
   - Uses: `SessionRepository`
+  - Uses: `BalloonInteractionView` (custom view component)
   - Calls: `SessionApi.endSession()`, `getSessionStats()`
   - Navigates to: DecideSaveActivity (new session) or MainActivity (resumed session)
 
@@ -516,6 +520,32 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - Used in ReadingActivity's LeftOverlay
   - Displays vertical list of page thumbnails
   - Click thumbnail to navigate to that page
+
+### **2.7 BalloonInteractionView**
+
+- **Class: BalloonInteractionView(View)**
+
+- **Properties:**
+  - `balloons: List<Balloon>` - List of balloon objects with positions and text
+  - `poppedBalloons: MutableSet<Int>` - Set tracking which balloons have been popped
+  - `isAnimating: Boolean` - Flag indicating if animation is in progress
+  - `balloonTexts: List<String>` - Text content displayed in each balloon
+
+- **Methods:**
+  - `onDraw(canvas: Canvas)` - Renders balloons with animations
+  - `onTouchEvent(event: MotionEvent): Boolean` - Handles balloon tap detection
+  - `popBalloon(index: Int)` - Triggers balloon pop animation
+  - `startFloatingAnimation()` - Initiates upward floating animation for balloons
+  - `stopAnimation()` - Stops all balloon animations (for testing)
+  - `getBalloonText(index: Int): String?` - Retrieves text from specific balloon (for testing)
+  - `areAllBalloonsPopped(): Boolean` - Checks if all balloons have been popped
+  - `resetBalloons()` - Resets view to initial state
+
+- **Usage:**
+  - Used in FinishActivity
+  - Provides interactive congratulations UI
+  - Balloons float upward and can be popped in any order
+  - Displays reading statistics or encouragement messages
 
 ---
 
@@ -1223,7 +1253,7 @@ ReadingActivity
 ├─ Add Page → CameraSessionActivity → LoadingActivity → ReadingActivity
 ├─ Prev/Next → Internal page navigation
 ├─ Thumbnail → Internal page navigation
-└─ Finish → FinishActivity
+└─ Finish → FinishActivity (with balloon interaction)
 
 FinishActivity
 ├─ (New) → DecideSaveActivity → MainActivity
@@ -1417,7 +1447,8 @@ DecideSaveActivity
 | ContentInstructionActivity | Activity | Reading instructions |
 | LoadingActivity | Activity | Image upload + OCR/TTS processing |
 | ReadingActivity | Activity | Main reading interface with translations and audio |
-| FinishActivity | Activity | Session summary and statistics |
+| FinishActivity | Activity | Session summary, statistics, and interactive balloon congratulations UI |
+| BalloonInteractionView | Custom View | Interactive balloon popping animation with floating effects |
 | DecideSaveActivity | Activity | Save or discard session decision |
 | SessionCard | Custom View | Session list item display |
 | TopNavigationBar | Custom View | Settings button (MainActivity) |
