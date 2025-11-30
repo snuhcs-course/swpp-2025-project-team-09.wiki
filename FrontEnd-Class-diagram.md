@@ -520,6 +520,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - Used in ReadingActivity's LeftOverlay
   - Displays vertical list of page thumbnails
   - Click thumbnail to navigate to that page
+---
 
 ### **2.7 BalloonInteractionView**
 
