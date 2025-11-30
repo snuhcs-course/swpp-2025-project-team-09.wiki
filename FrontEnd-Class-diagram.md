@@ -23,16 +23,54 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `registerNewUser(deviceId: String, language: String)` - Registers new user with selected language
   - `showLanguageSelection()` - Displays language selection dialog (English/Chinese)
   - `navigateToMain()` - Navigates to MainActivity
+  - `navigateToTutorial()` - Navigates to TutorialActivity for first-time users
+  - `checkTutorialStatus()` - Determines whether to show tutorial or go directly to main
 
 - **Relationships:**
   - Uses: `LandingViewModel`
   - Uses: `UserApi` (via repository)
-  - Uses: `AppSettings.setLanguage()`
-  - Navigates to: MainActivity
+  - Uses: `AppSettings.setLanguage()`, `AppSettings.isTutorialCompleted()`
+  - Navigates to: TutorialActivity (first-time users) OR MainActivity (returning users)
 
 ---
+### **1.2 TutorialActivity**
+- **Class: TutorialActivity(AppCompatActivity)**
+- **Properties:**
+  - `binding: ActivityTutorialBinding` - View binding
+  - `viewPager: ViewPager2` - Swipeable tutorial pages container
+  - `tutorialAdapter: TutorialAdapter` - Adapter for tutorial pages
+  - `dotsIndicator: DotsIndicator` - Page indicator dots
+  - `skipButton: Button` - Button to skip tutorial
+  - `nextButton: Button` - Button to proceed to next page
+  - `finishButton: Button` - Button to complete tutorial (visible on last page)
+  - `currentPage: Int` - Current tutorial page index
 
-### **1.2 MainActivity**
+- **Methods:**
+  - `onCreate(savedInstanceState: Bundle?)` - Initializes tutorial UI and checks if tutorial should be shown
+  - `setupViewPager()` - Configures ViewPager2 with tutorial pages
+  - `setupButtons()` - Configures skip, next, and finish button behaviors
+  - `setupPageIndicator()` - Configures dots indicator for page position
+  - `onPageChanged(position: Int)` - Updates button visibility based on current page
+  - `skipTutorial()` - Marks tutorial as completed and navigates to MainActivity
+  - `nextPage()` - Advances to next tutorial page
+  - `finishTutorial()` - Completes tutorial and navigates to MainActivity
+  - `shouldShowTutorial(): Boolean` - Checks if user has completed tutorial before
+
+- **Tutorial Pages:**
+  - Page 1: App introduction and overview
+  - Page 2: Camera capture instructions
+  - Page 3: Translation and TTS features
+  - Page 4: Reading interface guide
+  - Final page: Shows finish button instead of next
+
+- **Relationships:**
+  - Uses: `TutorialAdapter`
+  - Uses: `AppSettings.setTutorialCompleted()`, `AppSettings.isTutorialCompleted()`
+  - Navigates to: MainActivity
+  - Called from: LandingActivity (first-time users)
+---
+
+### **1.3 MainActivity**
 
 - **Class: MainActivity(AppCompatActivity)**
 - **Properties:**
@@ -59,13 +97,13 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.3 SettingActivity**
+### **1.4 SettingActivity**
 
 - **Class: SettingActivity(AppCompatActivity)**
 - **Properties:**
   - `viewModel: SettingViewModel` - Manages settings state
   - `binding: ActivitySettingBinding` - View binding
-  - `languageRadioGroup: RadioGroup` - Language selection (EN/ZH)
+  - `languageRadioGroup: RadioGroup` - Language selection (EN/ZH/VI)
   - `voiceRadioGroup: RadioGroup` - Voice preference (Male/Female)
 
 - **Methods:**
@@ -85,7 +123,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.4 StartSessionActivity**
+### **1.5 StartSessionActivity**
 
 - **Class: StartSessionActivity(AppCompatActivity)**
 - **Properties:**
@@ -106,7 +144,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.5 CameraActivity**
+### **1.6 CameraActivity**
 
 - **Class: CameraActivity(AppCompatActivity)**
 - **Properties:**
@@ -132,7 +170,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.6 CameraSessionActivity**
+### **1.7 CameraSessionActivity**
 
 - **Class: CameraSessionActivity(AppCompatActivity)**
 - **Properties:**
@@ -164,7 +202,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.7 VoiceSelectActivity**
+### **1.8 VoiceSelectActivity**
 
 - **Class: VoiceSelectActivity(AppCompatActivity)**
 - **Properties:**
@@ -197,7 +235,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.8 ContentInstructionActivity**
+### **1.9 ContentInstructionActivity**
 
 - **Class: ContentInstructionActivity(AppCompatActivity)**
 - **Properties:**
@@ -215,7 +253,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.9 LoadingActivity**
+### **1.10 LoadingActivity**
 
 - **Class: LoadingActivity(AppCompatActivity)**
 - **Properties:**
@@ -259,7 +297,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.10 ReadingActivity**
+### **1.11 ReadingActivity**
 
 - **Class: ReadingActivity(AppCompatActivity)**
 - **Properties:**
@@ -333,7 +371,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.11 FinishActivity**
+### **1.12 FinishActivity**
 - **Class: FinishActivity(AppCompatActivity)**
 - **Properties:**
   - `viewModel: FinishViewModel` - Fetches session statistics
@@ -364,7 +402,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 ---
 
-### **1.12 DecideSaveActivity**
+### **1.13 DecideSaveActivity**
 
 - **Class: DecideSaveActivity(AppCompatActivity)**
 - **Properties:**
@@ -547,9 +585,33 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - Provides interactive congratulations UI
   - Balloons float upward and can be popped in any order
   - Displays reading statistics or encouragement messages
-
 ---
+### **2.8 TutorialAdapter**
 
+- **Class: TutorialAdapter(RecyclerView.Adapter<TutorialAdapter.TutorialViewHolder>)**
+
+- **Data Class:**
+  - `TutorialPage(title: String, description: String, imageResId: Int)` - Represents a single tutorial page
+
+- **Properties:**
+  - `pages: List<TutorialPage>` - List of tutorial pages to display
+
+- **Methods:**
+  - `onCreateViewHolder(parent, viewType)` - Creates ViewHolder for tutorial page
+  - `onBindViewHolder(holder, position)` - Binds tutorial page data to view
+  - `getItemCount()` - Returns number of tutorial pages
+
+- **ViewHolder:**
+  - `titleTextView: TextView` - Tutorial page title
+  - `descriptionTextView: TextView` - Tutorial page description text
+  - `imageView: ImageView` - Tutorial illustration/screenshot
+  - `bind(page: TutorialPage)` - Binds page data to views
+
+- **Usage:**
+  - Used in TutorialActivity's ViewPager2
+  - Displays tutorial content with images and text
+  - Supports horizontal swipe navigation
+---
 ## **3. API INTERFACE CLASSES (Retrofit)**
 
 ### **3.1 UserApi**
@@ -564,14 +626,14 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 **UserRegisterRequest:**
 - `device_info: String` - Android device ID
-- `language_preference: String` - "en" or "zh"
+- `language_preference: String` - "en", "zh", or "vi"
 
 **UserLoginRequest:**
 - `device_info: String` - Android device ID
 
 **UserLangRequest:**
 - `device_info: String` - Android device ID
-- `language_preference: String` - "en" or "zh"
+- `language_preference: String` - "en", "zh", or "vi"
 
 - **Response Data Classes:**
 
@@ -618,7 +680,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 
 **SelectVoiceRequest:**
 - `session_id: String` - UUID
-- `voice_style: String` - "onyx" (male) or "shimmer" (female)
+- `voice_style: String` - "echo" (male) or "shimmer" (female)
 
 **EndSessionRequest:**
 - `session_id: String` - UUID
@@ -689,7 +751,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 **UploadImageRequest:**
 - `session_id: String` - UUID
 - `page_index: Int`
-- `lang: String` - "en" or "zh"
+- `lang: String` - "en", "zh", or "vi"
 - `image_base64: String` - Base64 encoded JPEG
 
 - **Response Data Classes:**
@@ -820,10 +882,10 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `KEY_RUN = "run"` - Previously used for tutorial flag (deprecated)
 
 - **Methods:**
-  - `setLanguage(context: Context, languageCode: String)` - Saves language preference ("en" or "zh")
+  - `setLanguage(context: Context, languageCode: String)` - Saves language preference ("en", "zh", or "vi")
   - `getLanguage(context: Context, default: String = "en"): String` - Retrieves language preference
-  - `setVoice(context: Context, voiceType: String)` - Saves voice preference ("onyx" or "shimmer")
-  - `getVoice(context: Context, default: String = "onyx"): String` - Retrieves voice preference
+  - `setVoice(context: Context, voiceType: String)` - Saves voice preference ("echo" or "shimmer")
+  - `getVoice(context: Context, default: String = "echo"): String` - Retrieves voice preference
   - `setPref(context: Context, run: String)` - Deprecated method
   - `clearAll(context: Context)` - Clears all settings
 
@@ -1225,8 +1287,9 @@ sealed class SessionUiState {
 
 ```
 LandingActivity
-├─ (New User) → Language Selection → MainActivity
-└─ (Existing User) → MainActivity
+├─ (New User) → Language Selection → TutorialActivity → MainActivity
+├─ (First-time User) → TutorialActivity → MainActivity
+└─ (Returning User) → MainActivity
 
 MainActivity
 ├─ Settings → SettingActivity → MainActivity (recreate)
@@ -1370,8 +1433,8 @@ DecideSaveActivity
 ### **8.5 Settings and Persistence**
 
 - **SharedPreferences:**
-  - Language preference ("en" or "zh")
-  - Voice preference ("onyx" or "shimmer")
+  - Language preference ("en", "zh", or "vi")
+  - Voice preference ("echo" or "shimmer")
   - Synchronized with server
 
 - **Device ID:**
@@ -1439,6 +1502,8 @@ DecideSaveActivity
 | Component | Type | Key Responsibility |
 |-----------|------|-------------------|
 | LandingActivity | Activity | User authentication, first launch |
+| TutorialActivity | Activity | First-time user onboarding with swipeable tutorial pages |
+| TutorialAdapter | RecyclerView Adapter | Tutorial page content display |
 | MainActivity | Activity | Session list, main hub |
 | SettingActivity | Activity | Language/voice preferences |
 | StartSessionActivity | Activity | Create new reading session |
@@ -1477,5 +1542,6 @@ DecideSaveActivity
 | CameraViewModel | ViewModel | ML Kit scanner management |
 | CameraSessionViewModel | ViewModel | Camera result handling |
 | FinishViewModel | ViewModel | Session statistics fetching |
+
 
 
