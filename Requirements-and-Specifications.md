@@ -618,13 +618,14 @@ However, StoryBridge is designed specifically for **early education environments
 * Male and Female voice options are displayed.
 * Before selecting, the user can preview each voice reading the extracted book title aloud, helping them decide which tone they prefer.
 * After selection, navigates to the Content Instruction Page.
-<img width= "200" alt="3-3 Voice (confirmed)" src="https://github.com/user-attachments/assets/5b3de5e4-06e7-4600-9467-dea8399311e1" />
+<img width= "200" alt="3-3 Voice (confirmed)" src="https://github.com/user-attachments/assets/f7f78b10-4c8a-4dd8-a8db-2cd39d658de5" />
 
 ### 7. Content Instruction Page
 * Instruction text "Now take a photo of the page you are reading!" is displayed.
 * A Start! button appears at the bottom.
 * Tapping the Start! button navigates to the Camera Page for taking a photo of the content page.
-<img width="200" alt="3-1 Content" src="https://github.com/user-attachments/assets/a3762fb7-df89-4b3d-b164-376368c06adf" />
+<img width="200" alt="3-1 Content" src="https://github.com/user-attachments/assets/a470cba4-4836-40fd-a978-36e1128f4081" />
+
 
 ### 8. Loading Page
 * A loading animation is displayed while the app processes the scanned page.
@@ -651,7 +652,8 @@ However, StoryBridge is designed specifically for **early education environments
 * A learning report is displayed showing reading progress (pages, word counts, minutes).
 * Congratulations message "Congratulations! You achieved..." appears.
 * A Next button appears at the bottom to proceed to the Save Decision Page.
-<img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/73e94f5f-b6f3-4342-abdb-e22c7a0fa834" />
+<img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/c519cbfb-4b82-40fa-9524-edca916bc2f9" />
+<img width="200" alt="5-2 Finish" src="https://github.com/user-attachments/assets/56a19386-ac63-4ab9-9503-219999ebfa6f" />
 
 ### 11. Save Decision Page
 * Question "Do you want to save this session?" is displayed.
@@ -659,4 +661,4 @@ However, StoryBridge is designed specifically for **early education environments
 * Tapping YES saves the reading session to the previous reading list.
 * Tapping NO discards the reading session.
 * After making a decision, the Go Back to Main button appears at the bottom.
-<img width="200" alt="5-1 Finish-3" src="https://github.com/user-attachments/assets/94d36de2-1ff2-423e-8f70-6f0088422566" />
+<img width="200" alt="5-1 Finish-3" src="https://github.com/user-attachments/assets/8219bd17-b5ac-4cc8-a081-d179d07f0e5d" />
