@@ -338,9 +338,11 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `llm: ChatOpenAI` - Language model for translation
   - `translation_chain: Chain` - LangChain pipeline for translation
   - `sentiment_chain: Chain` - LangChain pipeline for sentiment analysis
+  - `profanity_lang_map: Dict[str, str]` - Maps target languages to profanity check language codes
 
 - **Public Async Methods:**
-  - `translate(text_with_context: str) -> Dict[str, Any]` - Translate text with retry logic
+  - `translate(text_with_context: str) -> Dict[str, Any]` - Translate text with retry logic and profanity filtering
+    - Applies _remove_profanity() to translated text before returning
   - `sentiment(korean_text: str) -> Dict[str, Any]` - Analyze sentiment with retry logic
   - `synthesize_tts(voice, text, instructions, out_path, response_format) -> Tuple[float, bytes]` - Synthesize TTS audio
   - `synthesize_tts_lite(voice, text, out_path, response_format) -> Tuple[float, bytes]` - Light TTS synthesis
@@ -355,6 +357,11 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `_create_translation_chain()` - Creates LangChain pipeline for translation
   - `_create_sentiment_chain()` - Creates LangChain pipeline for sentiment
   - `_write_to_csv(results, file_name, check_latency)` - Logs results to CSV
+  - `_remove_profanity(text: str) -> str`
+    - Removes profanity from translated text
+    - Uses language-specific profanity word lists
+    - Performs regex-based word replacement
+    - Normalizes whitespace after removal
 
 **Supporting Pydantic Models:**
 - `Translation` - Structured output for translation
@@ -364,6 +371,26 @@ This document contains a comprehensive list of all classes, methods, and relatio
 - External API: OpenAI (for translation, sentiment, and TTS)
 - Libraries: langchain, openai, pydantic, kss (Korean sentence segmentation)
 
+### 3.3 ProfanityCheckModule
+
+**Module: profanity_check**
+- **Location:** `apis/modules/profanity_check.py`
+
+**Global Variables:**
+- `PROFANITY_LISTS: Dict[str, Set[str]]` - Cached profanity word lists by language
+
+**Functions:**
+- `load_profanity_lists()` - Loads profanity lists from CSV files into memory
+  - Called once at Django app startup via ApisConfig.ready()
+  - Loads: en.csv, zh.csv, vi.csv
+  - Stores in global PROFANITY_LISTS dictionary
+  
+- `is_clean(text: str, lang: str = "en") -> Tuple[bool, List[str]]` - Checks text for profanity
+  - Returns: (is_clean: bool, found_words: List[str])
+  - Case-insensitive matching
+
+**Dependencies:**
+- CSV files: `profanity_lists/en.csv`, `zh.csv`, `vi.csv`
 ---
 
 ## 4. CLASS RELATIONSHIPS AND DEPENDENCIES
@@ -398,6 +425,7 @@ User (1) ----> (N) Session
   - OpenAI API (for translation, sentiment, TTS)
   - LangChain (for LLM chain orchestration)
   - kss (Korean sentence segmentation)
+  - profanity_check module (for content filtering)
 
 - **OCRModule** depends on:
   - External OCR API (Naver Clova OCR)
@@ -473,3 +501,10 @@ User (1) ----> (N) Session
 - Sessions can be started, ended, or discarded
 - Pages are associated with sessions (One-to-Many)
 - Sessions track metadata: title, voice preference, total pages, total words
+
+### 7.5 Profanity Filtering
+- Profanity word lists loaded at Django app startup (ApisConfig.ready())
+- Applied automatically during translation process
+- Supports English, Chinese, and Vietnamese
+- Removes detected profanity words using regex pattern matching
+- Transparent to API consumers (no changes to response format)
