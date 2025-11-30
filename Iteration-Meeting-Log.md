@@ -595,6 +595,299 @@ reloadAllSession은 지금  “””  “”” 로 처음 명세 부분 없음
 - 지금 decideSaveActivity unclick이 안된다. (그냥 한번 누르면 결정되는 과정)
 - 지금 언어 연동이 온전하지 않음. (중국어로 되어있을 때 처음에 앱을 들어가면 아직 영어로 나오다가 번역에 가서야 중국어로 연동되는 문제)
 
+
+# Iteration 5
+## Kick-off meeting (11/17 18:00 ~ 19:00, ZOOM)
+### 🎯 Iteration 5 Goals
+- **User Study Design Patterns**
+- **Pair 2 (손유진, 한태호)**: User Study Design Pattern Tasks
+- **Pair 1 (김솔지, 이신원)**: Finalization Tasks
+- **UAT 5개 완료**
+- **Preliminary Main에 최신 working code 업데이트 PR 생성**
+- **리안:** 태블릿 1대 확보
+- **GitHub 브랜치 정리 (총 13개)**
+  - `main`, `iter1`, `iter2`, `iter3`, `iter4`
+  - `pair1`, `pair2`, `pair`, `programming`
+  - `deployment`, `db-change`
+  - `frontend`, `frontend-feature`, `ui`
+  - `server`?
+
+---
+
+### 🗓 Schedule
+
+#### **11월 19일 (수) — User Study**
+- User Study 진행  
+- 베트남어 지원 브랜치:
+  - `feature/vietnamese` ← `iteration-4-demo` fork
+  - 관련 커밋:  
+    - c64659aaddd32d1be6b74660fb9a09ac4ac43682  
+    - 94372449f19578263d5857da87b54dd1927c7f08
+
+**언어 연동 남은 사항**
+- 중국어 옵션에서 목소리 선택 시 영어로 “Welcome to StoryBridge” 읽음  
+  → 중국어 환영 문구로 변경 필요
+- `<유진>`: TTS 확인  
+- `<신원>`: Congratulations 메시지 확인
+
+---
+
+#### **11월 20일 (목) — TA Session**
+- User Study 결과 기반 **최종 Design Choice 발표**
+- 현재 적용 Design Pattern 발표  
+  - Factory  
+  - Singleton
+
+---
+
+#### **11월 24일 (월) — TA Session**
+- 번역 품질 개선 발표
+- 개선된 Design Pattern 발표
+
+---
+
+## 🧹 Todos
+
+### 🔧 Refactor
+- **긴 함수 정리**
+  - `MainActivity`: `observeUserInfo` (70줄) — 기능 분리 필요
+  - `VoiceSelectActivity`: `onCreate` (100줄)  
+  - `FinishActivity`: `onCreate` → `Congratulations` 화면 분리
+
+- **안 쓰는 API/코드 삭제**
+  - Cover 업로드 시 남아있는 제목 TTS 함수들 제거
+  - `User` model: `getSessions`, `deleteSession` 미사용 → 제거 검토
+
+- **주석 언어 통일 (영어 ↔ 한국어)**
+
+---
+
+### ✅ Finalize
+- **표지 촬영 Activity 에러 처리**
+  - 기존: 텍스트 추출 실패 → 다시 촬영  
+  - 변경: 업로드 에러 메시지 그대로 출력
+
+- **decideSaveActivity**
+  - 클릭 비활성화 동작 안 됨  
+  → 팝업 사용해 결정 과정 명확화
+
+- **언어 연동 완전한 구현**
+
+- **뒤로가기 여러 번 눌러야 종료되는 문제 해결**
+
+- **앱 새 시작 시 기존 설정 언어가 반영되지 않음**
+  - `<태호>`: 언어 연동 재구현
+
+---
+
+### 📌 Notes
+- User Study 관련 태블릿 준비: 리안 담당
+- GitHub 브랜치 재정리 필요 (13개 → 슬림화)
+
+## Mid-Iteration meeting (11/24 18:00 ~ 18:30, ZOOM)
+---
+
+## 📌 회의 Agenda
+
+### 1. Daily Stand-Up
+
+#### 🟦 신원 — Backend Refactoring / Translation Score
+- 번역 점수의 의미?
+  - ground truth 부재 문제
+  - 의역 고려
+  - Translation Score: Pretrained BERT Model 사용
+- 오늘까지 진행
+
+#### 🟩 태호 — DB 작업
+- 테스트 통과 확인
+- 표지 등장 오류 확인
+- Warning: voice selection function deprecation (고치던 중)
+- 내일까지 완료 예정
+
+#### 🟧 솔지
+- BE/FE 주석 영어 통일 (refactor branch)
+- FE 안 쓰는 API 정리 + BE 연동
+- Toast Message 다국어 처리
+
+#### 🟨 유진
+- Profanity filtering
+- BE logic 업데이트 → TTS module에서 translate 수행
+- 번역 재요청 or 블러 처리 방식 논의
+
+#### 🟥 리안
+- UAT Sheet Draft 소개
+- Design Pattern Draft 소개
+- (Poster Draft 소개)
+
+---
+
+### 2. 버그 리스트
+- 앱 시작 시 언어 선택 화면에서 Next 버튼을 누르지 않아도 자동으로 넘어감
+- Image fetch failed: **404**
+- Upload failed: **500**
+- 에러 상태로 끝난 session이 자동 저장됨 (저장 조건 점검 필요)
+- Save / Discard 즉시 선택됨  
+  → Next에서 data 삭제 방식 적용
+- 앱 종료 시 “Are you sure?” 팝업 필요  
+  → Trashcan 버튼에서도 동일하게 적용
+- 버튼 개선 필요  
+  - “finish reading”  
+  - “capture next page” (camera)
+- 표지 업로드 타이밍 문제  
+  → Voice selection 이후 자동 업로드 여부 논의
+
+---
+
+## 📅 앞으로의 일정
+
+### 🎯 목표 스케줄
+- **UAT → Bug Detection & Fix / UI Improvements (~11/27 목)**
+- ~~Design Pattern → Code Refactoring (~11/30 일)~~
+- **Poster → Further Research (~12/4 목)**
+- **Design Pattern Report (~12/7 일)**
+
+### 📊 Timeline
+(회의 자료의 이미지 참고)
+
+---
+
+## ✅ Iteration 5 Mid Todos (Due: 11/23 일요일 자정)
+
+Google Sheet:  
+https://docs.google.com/spreadsheets/d/1WXgj9XG5TSIR2mZhFEKAGD-xCXvtuFroQ5Uu7OoWbpc/edit?gid=1408718676#gid=1408718676
+
+- **P153~P164** → Branch: `refactor`
+- **P165~P170** → Branch: `feature/translations`
+- **P171~P172** → Branch: `db-change`, `deployment`
+
+(회의 자료 속 이미지 참고)
+
+---
+
+## 📚 참고자료
+
+### 🔧 Refactor — 긴 함수 정리 필요
+- `MainActivity`: `observeUserInfo` (70줄) — 기능 과다
+- `VoiceSelectActivity`: `onCreate` (100줄) — 표지 이미지 업로드 관련 수정 필요
+- `FinishActivity`: `onCreate` → Congratulations 화면 분리 필요
+
+### 🔧 Refactor — 불필요 코드 제거
+- Cover 업로드 시 남은 제목 TTS 함수들 삭제 필요
+- `User` model: `getSessions`, `deleteSession` 사용 여부 재확인
+
+---
+
+## 🌐 Reference-Free Translation Evaluation
+- **BLEURT-QE**  
+  https://github.com/google-research/bleurt
+- **COMET-QE**  
+  https://github.com/Unbabel/COMET#reference-free-evaluation
+
+---
+
+## 🚫 Profanity Filtering 참고
+- https://github.com/snguyenthanh/better_profanity  
+  → 영어만 지원 → 자체 단어 리스트 필요
+- 금지어 단어 리스트  
+  - https://github.com/censor-text/profanity-list
+
+---
+## Iteration 5 Wrap-up (11/28 21:00 ~ 21:30, ZOOM)
+---
+
+## 1. Daily Stand-up
+
+### 🧑‍💻 태호 — *[refactor]*
+- 리팩토링 작업 진행
+
+### 🧑‍💻 신원 — *[fix/error-msg]*
+- 에러 메시지 수정 및 다국어 지원 추가 (`strings.xml`)
+- 테스트 예정
+
+### 🧑‍💻 솔지 — *[refactor]*
+- 백엔드 코드 push 완료
+- FE/BE 리팩토링 작업 진행
+
+### 🧑‍💻 유진 — *[fix/ui]*
+- 텍스트 바운딩 박스 MAX_WIDTH를 뷰포트의 90%로 제한
+- 로딩 인디케이터 위치 화면 안쪽으로 조정
+- 오디오 재생 버튼을 바운딩 박스 우상단으로 이동
+
+### 🧑‍🎨 리안
+- 포스터 수정 작업 진행 중
+
+---
+
+## 2. Iteration 5 제출물 (Submission)
+
+### 📄 문서 제출
+- **요구사항 및 명세서** → `team9-iter5-reqspec.pdf`
+- **디자인 문서** → `team9-iter5-design.pdf`
+- **프로젝트 일정표** → `team9-iter5-schedule.xlsx`
+
+### 📁 Github 제출 항목
+- Daily Standup Meeting Log
+- `iteration-5-demo` 브랜치
+  - `demo/`
+  - `readme`
+- 기타 문서:
+  - Iteration Meeting Log
+  - Backend Class Diagram (Profanity Search 포함)
+
+---
+
+## 3. UAT 피드백 정리
+
+### 🔎 구조 및 흐름
+- User story 단위가 너무 작음 → 더 큰 단위로 묶을 필요 있음
+- **Tutorial Page 제작 필요**
+  - 5페이지 이내
+  - 스크린샷 포함
+  - 하나의 user story 흐름으로 구성
+
+### 🎤 언어/보이스 플로우 개선
+- **언어 선택 + 목소리 선택**을 하나의 흐름으로 통합
+
+### 📸 Auto-capture 테스트 환경
+- 아이들이 자연스럽게 사용할 수 있도록 분리된 환경 필요
+  - 튜토리얼에서 보여주거나
+  - 초반 흐름에서 자연스럽게 노출
+
+### 📝 Reading Summary 개선
+- 최소한의 핵심 키워드 추가
+- 버블 터지는 UI로 키워드 전달
+
+---
+
+## 4. Bug Fix 상태
+
+### 🐛 진행 중인 버그
+
+| 버그 내용 | 담당 | 상태 |
+|-----------|------|------|
+| 글자 없는 사진 촬영 시 에러 처리 | 솔지 | 진행 중 |
+| 바운딩 박스 및 재생 버튼 위치 오류 | 유진 | 진행 중 |
+| 에러 메시지 업데이트 | 신원 | 진행 중 |
+| image fetch failed: 404 | 신원 | 진행 중 |
+| upload failed: 500 | 신원 | 진행 중 |
+| save/discard 플로우 개선 (Next 버튼 제거) | 태호 | 진행 중 |
+| Settings: “Back” → “Back to main” 문구 변경 | 태호 | 진행 중 |
+| 언어 선택에서 Next 누르지 않아도 넘어가는 버그 | 태호 | 진행 중 |
+
+### 🧹 해결된 버그
+- Settings에서 언어 변경 잘 반영되지 않던 문제 — **해결**
+- 에러 상태 세션이 자동 저장되는 문제 — **해결**
+- 휴지통 버튼에서도 “Are you sure?” 팝업 뜨지 않던 문제 — **해결**
+
+---
+
+## 5. 기타 공유 사항
+
+- 전체적인 UI/UX 일관성 점검 필요
+- 언어 연동 문제 마지막 점검 필요
+- Tutorial Page / Reading Summary 개선 방향 확정 예정
+
+---
 ***
 
 
