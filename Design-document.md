@@ -37,7 +37,7 @@
     - [**Backend (Django – Modular Layered)**](#backend-django--modular-layered)
     - [Acceptance Testing (UAT)](#acceptance-testing-uat)
   - [3.3 Coverage (Testing Schedule \& Trigger)](#33-coverage-testing-schedule--trigger)
-    - [Overall FE Test Coverage (Jacoco, 25.11.16)](#overall-fe-test-coverage-jacoco-251116)
+    - [Overall FE Test Coverage (Jacoco, 25.12.01)](#overall-fe-test-coverage-jacoco-251201)
     - [Trigger](#trigger)
     - [Coverage Breakdown](#coverage-breakdown)
     - [Covered Components](#covered-components)
@@ -60,6 +60,7 @@
 |Rev 1.3|2025-10-19|Overall Update: class diagrams, api specification|
 |Rev 1.4|2025-11-2|Api specification & testing plan update|
 |Rev 1.5|2025-11-16|Class Digram, Database model, api specification, Testing plan & result update|
+|Rev 1.6|2025-12-01|FE Testing result update|
 
 # 2. System Design
 ## 2.1 System Architecture
@@ -1252,11 +1253,15 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 
 ## 3.3 Coverage (Testing Schedule & Trigger)
 
-### Overall FE Test Coverage (Jacoco, 25.11.16)
-<img width="950" height="250" alt="image" src="https://github.com/user-attachments/assets/53c9f4f0-bfbc-44c8-9f6c-03476750c16f" />
+### Overall FE Test Coverage (Jacoco, 25.12.01)
+<img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/8317a02e-3d56-43f4-b740-44ec1871feaa" />
 
-- **Instruction Coverage:** 82% (Meets the criteria)
-- **Branch Coverage:** 64% (70% achievement goal before iter5 UAT)
+- **Instruction(Line) Coverage:** 80% (Meets the criteria)
+- **Branch Coverage:** 52%
+
+<img width="625" height="107" alt="image" src="https://github.com/user-attachments/assets/39c3f5b9-9ade-45cc-8cd5-e0d32d05e82a" />
+
+- **Only unit(data, network packages) test:** 88% (Meets the criteria)
 
 ### Trigger
 Run `./gradlew clean jacocoTestReport` with a real device connected.  
