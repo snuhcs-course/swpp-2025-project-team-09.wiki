@@ -22,6 +22,7 @@
 |Rev 1.2|2025-10-19|Update Test cases to align with new flow|
 |Rev 1.2|2025-11-2|Minor revision on voice selection|
 |Rev 1.2|2025-11-16|Update Test cases and User story & Acception Criterion to align with new flow, update UI implementations|
+|Rev 1.3|2025-11-30|Update App FLow & UI Specification|
 
 
 # 2. Project Abstract
@@ -578,13 +579,12 @@ However, StoryBridge is designed specifically for **early education environments
 ### 1. Landing Page
 * A service named "STORY BRIDGE" appears
 * **handling of failure cases**: If there is no internet connection, the service will show pop-up alerting the user that an internet connection is required to proceed.
-  * Failure cases will be handled in iteration 3 (TBD)
 <img width="200" alt="1-1  Landing Page " src="https://github.com/user-attachments/assets/b5fd895e-2cae-42ae-aa50-3acde1c21e14" />
 
 ### 2. Language Selection Page
 * A text prompt appears asking for the native language (or mother tongue).
   * Language buttons for the languages supported by the service appear. Tapping a button moves to the main page.
-  * Currently supporting English and Chinese.
+  * Currently supporting English, Chinese, and Vietnamese.
 * This screen appears only when the app is launched for the first time. The language can be changed later in Settings.
 <img width="200" alt="1-2  Language Selection Page-1" src="https://github.com/user-attachments/assets/9417f302-d968-479c-bce9-491f74b9467b" />
 
@@ -616,16 +616,15 @@ However, StoryBridge is designed specifically for **early education environments
 * Similar layout to Language Selection Page.
 * User can choose their voice preference for every reading session.
 * Male and Female voice options are displayed.
-* Before selecting, the user can preview each voice reading the extracted book title aloud, helping them decide which tone they prefer.
+* Before selecting, the user can preview each voice reading "Welcome to StoryBridge", helping them decide which voice they prefer.
 * After selection, navigates to the Content Instruction Page.
 <img width= "200" alt="3-3 Voice (confirmed)" src="https://github.com/user-attachments/assets/f7f78b10-4c8a-4dd8-a8db-2cd39d658de5" />
 
 ### 7. Content Instruction Page
-* Instruction text "Now take a photo of the page you are reading!" is displayed.
+* Instruction text "Now, take photos of the book pages" is displayed.
 * A Start! button appears at the bottom.
 * Tapping the Start! button navigates to the Camera Page for taking a photo of the content page.
 <img width="200" alt="3-1 Content" src="https://github.com/user-attachments/assets/a470cba4-4836-40fd-a978-36e1128f4081" />
-
 
 ### 8. Loading Page
 * A loading animation is displayed while the app processes the scanned page.
@@ -633,15 +632,13 @@ However, StoryBridge is designed specifically for **early education environments
 <img width="200" alt="4-1 Loading" src="https://github.com/user-attachments/assets/6a2559ea-a916-4090-9489-0722bc6792f8" />
 
 ### 9. Reading Page
-* The translated text is presented on a black, translucent background.
-* A Text-to-Speech (TTS) button is located in the top-right corner of the text box. It is initially disabled and becomes active once the TTS function has loaded.
+* The translated text is presented on a white background.
+* A play button is located in the top-right corner of the text box. It is initially disabled and becomes active once the TTS function has loaded.
 * Tapping the page reveals the top and bottom navigation bars.
   * Top Navigation Bar: Contains a Menu button and an Exit button.
   * Bottom Navigation Bar: Contains a Start New Capture button. Tapping this button moves to the camera screen. If there are previous capture records, a button or option to navigate to them will also be available (implicitly needed for navigation to past captures).
 * Tapping the Menu button opens an overlay from the left, showing previous capture history as images. This section is scrollable.
   * Tapping an image navigates the user to that specific page. Translation and TTS are provided on this page, and the rest of the UI remains the same.
-
-
 <img width="200" alt="4-2 Reading (4)" src="https://github.com/user-attachments/assets/5e1107e5-d68c-4fc4-864e-3173e7526282" />
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/c046952e-e400-40bd-9820-f57d383a8305" />
 <img width="200" alt="4-2 Reading (1)" src="https://github.com/user-attachments/assets/2256bc38-4685-47ba-a0cb-aeea77a83782" />
@@ -650,15 +647,16 @@ However, StoryBridge is designed specifically for **early education environments
 ### 10. Finish - Report
 * Click the Finish Reading button to navigate to this page.
 * A learning report is displayed showing reading progress (pages, word counts, minutes).
-* Congratulations message "Congratulations! You achieved..." appears.
+* Congratulations message "Congratulations! You read..." appears.
+* The message shows the word counts, pages, time one by one after popping each balloon.
 * A Next button appears at the bottom to proceed to the Save Decision Page.
 <img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/c519cbfb-4b82-40fa-9524-edca916bc2f9" />
 <img width="200" alt="5-2 Finish" src="https://github.com/user-attachments/assets/56a19386-ac63-4ab9-9503-219999ebfa6f" />
 
 ### 11. Save Decision Page
 * Question "Do you want to save this session?" is displayed.
-* Two buttons appear: YES and NO.
-* Tapping YES saves the reading session to the previous reading list.
-* Tapping NO discards the reading session.
+* Two buttons appear: 'Save' and 'Discard'.
+* Tapping 'Save' saves the reading session to the previous reading list.
+* Tapping 'Discard' discards the reading session.
 * After making a decision, the Go Back to Main button appears at the bottom.
 <img width="200" alt="5-1 Finish-3" src="https://github.com/user-attachments/assets/8219bd17-b5ac-4cc8-a081-d179d07f0e5d" />
