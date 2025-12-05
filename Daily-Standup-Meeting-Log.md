@@ -1750,9 +1750,9 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers: 
+* ✅ Yesterday: wrap-up meeting
+* 🔧 Today: kick-off meeting
+* ⚠️ Blockers: X
 
 👤 김리안
 * ✅ Yesterday: wrap-up meeting
@@ -1781,8 +1781,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: kick-off meeting
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1812,8 +1812,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: X
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1843,8 +1843,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: X
+* 🔧 Today: TA meeting
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1874,8 +1874,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday: 
-* 🔧 Today: 
+* ✅ Yesterday: TA meeting
+* 🔧 Today: refactoring long functions
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1906,8 +1906,8 @@
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: refactoring long functions
+* 🔧 Today: refactoring long functions
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1938,7 +1938,7 @@
 
 👤 김솔지
 * ✅ Yesterday:
-* 🔧 Today:
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -1969,7 +1969,7 @@
 
 👤 김솔지
 * ✅ Yesterday: 
-* 🔧 Today:
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -2001,7 +2001,7 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 
 👤 김솔지
 * ✅ Yesterday:
-* 🔧 Today: X
+* 🔧 Today: change test code
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -2032,7 +2032,7 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 
 👤 김솔지
 * ✅ Yesterday:
-* 🔧 Today:
+* 🔧 Today: X
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -2062,8 +2062,8 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: X
+* 🔧 Today: merge all refactoring branches
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -2093,8 +2093,8 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: 
+* 🔧 Today: add loading while processing cover image
 * ⚠️ Blockers: 
 
 👤 김리안
@@ -2124,8 +2124,8 @@ Add: Change ui compatible with our design when getting out of the app, deleting 
 <br>
 
 👤 김솔지
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: add loading while processing cover image
+* 🔧 Today: testing refactoring
 * ⚠️ Blockers: 
 
 👤 김리안
