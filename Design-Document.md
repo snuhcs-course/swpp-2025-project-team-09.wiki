@@ -1258,7 +1258,7 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 
 **Unit & Integration test**
 
-<img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/36c2023a-a0d2-4c51-9866-23781eb87061" />
+<img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/2d202aaa-a07b-4863-8a56-ab1363623e0c" />
 
 - **Instruction(Line) Coverage:** 80% (Meets the criteria)
 - **Branch Coverage:** 54%
