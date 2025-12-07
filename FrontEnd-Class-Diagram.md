@@ -1,6 +1,6 @@
 # StoryBridge Frontend (Android) Class Diagram Information
 
-<img width="1000" alt="FE image" src="https://github.com/user-attachments/assets/60db88d2-52c9-4530-8b0a-d5c8e44ba2c3" />
+<img width="1000" alt="FE image" src="https://github.com/user-attachments/assets/f04860bb-c5bb-41e2-9c93-431bc726e0b8" />
 
 
 ## Overview
