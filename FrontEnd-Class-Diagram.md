@@ -672,7 +672,6 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `@GET("/session/reload") reloadSession(@Query("user_id") userId: String, @Query("started_at") startedAt: String, @Query("page_index") pageIndex: Int): Response<ReloadSessionResponse>`
   - `@GET("/session/reload_all") reloadAllSession(@Query("user_id") userId: String, @Query("started_at") startedAt: String): Response<ReloadAllSessionResponse>`
   - `@POST("/session/discard") discardSession(@Body request: DiscardSessionRequest): Response<DiscardSessionResponse>`
-  - `@POST("/process/word_picker") pickWords(@Body request: WordPickerRequest): Response<WordPickerResponse>`
 - **Request Data Classes:**
 
 **StartSessionRequest:**
@@ -745,7 +744,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `@POST("/process/upload_cover/") uploadCoverImage(@Body request: UploadImageRequest): Response<UploadCoverResponse>`
   - `@GET("/process/check_ocr/") checkOcrStatus(@Query("session_id") sessionId: String, @Query("page_index") pageIndex: Int): Response<CheckOcrResponse>`
   - `@GET("/process/check_tts/") checkTtsStatus(@Query("session_id") sessionId: String, @Query("page_index") pageIndex: Int): Response<CheckTtsResponse>`
-
+  - `@POST("/process/word_picker") pickWords(@Body request: WordPickerRequest): Response<WordPickerResponse>`
 - **Request Data Classes:**
 
 **UploadImageRequest:**
@@ -792,6 +791,18 @@ This document contains a comprehensive list of all classes, methods, and relatio
 - `status: String` - "pending", "processing", "ready", "failed"
 - `has_audio: Boolean`
 
+**WordPickerRequest:**
+- `session_id: String`
+- `lang: String`
+
+**WordPickerResponse:**
+- `session_id: String`
+- `status: String` - "pending", "processing", "ready", "failed"
+- `items: List<WordItem>`
+
+**WordItem:**
+- `word: String`
+- `meaning_ko: String`
 ---
 
 ### **3.4 PageApi**
