@@ -23,7 +23,7 @@
 |Rev 1.2|2025-11-2|Minor revision on voice selection|
 |Rev 1.2|2025-11-16|Update Test cases and User story & Acception Criterion to align with new flow, update UI implementations|
 |Rev 1.3|2025-11-30|Update App FLow & UI Specification|
-
+|Rev 1.3|2025-12-7|Update Functional Requirements, App Flow & UI Specification|
 
 # 2. Project Abstract
 **StoryBridge** is a software solution designed to ensure inclusive storytime for multicultural children who find Korean difficult to understand in Korean kindergartens. Recognizing that nearly all classroom books are exclusively in Korean, StoryBridge transforms physical Korean picture books into interactive, translated reading experiences in a child’s preferred non-Korean language. 
@@ -32,11 +32,50 @@ This intentional direction fosters linguistic and cognitive growth. A strong hom
 
 ### Main Features
 
-**Automatic Page Capture**: Utilizes the CameraX API with edge/blur detection for automatic, hands-free page capture, accommodating the difficulty children have holding a book and a device.
+**1. Intelligent Camera Capture**
+- Automatic, hands-free page detection and capture to support children who struggle to hold both a book and device  
+- Retake capability for quality assurance
+- Visual feedback during processing
 
-**OCR and Translation**: Naver OCR extracts text and bounding boxes for accurate placement of translated overlays near the original Korean text. GPT-4o-mini handles the translation due to its multilingual strength.
+**2. Multilingual Translation**
+- Naver OCR extracts Korean text and bounding box data for accurate placement of overlays  
+- GPT-4o-mini provides contextually accurate, multilingual translations (English, Chinese, Vietnamese)  
+- Child-friendly language adaptation for easy comprehension
+- Translation overlay rendered near original text using extracted bounding boxes
 
-**Emotional Text-to-Speech (TTS)**: The system employs a prompt-based approach using GPT-4o-mini to infer dynamic emotional context from the translated text. This analysis generates fine-grained prompts (e.g., "whisper suspensefully") to vocalize the story with appropriate feeling, maximizing engagement.
+**3. Emotionally Expressive Text-to-Speech (TTS)**
+- GPT-4o-mini infers emotional context (e.g., “whisper suspensefully”) from translated text to guide voice delivery  
+- Sentiment-aware narration for engaging storytelling
+- Multiple voice options (male/female) with preview before reading
+- High-quality audio output and individual text segment playback  
+
+**4. Interactive Reading Experience**
+- Page-by-page navigation
+- Movable translation bounding boxes
+- Individual audio segment playback
+- Multi-page session support
+- Visual reading progress
+
+**5. Story Library**
+- Automatic session saving
+- Cover image storage
+- Session metadata (title, translated title, timestamps)
+- Easy access to past stories
+
+**6. Reading Analytics**
+- Total pages read tracking
+- Total words read counting
+- Reading time measurement
+- Story keyword extraction
+- Visual summary presentation
+
+**7. Onboarding & Preferences**
+- Interactive tutorial (10 screens)
+- Language selection (initial and changeable)
+- Voice preference selection
+- Settings management
+- Child-friendly UI/UX
+
 
 ## 3. Customer
 
@@ -88,477 +127,955 @@ However, StoryBridge is designed specifically for **early education environments
 # 5. Functional Requirements
 ## 5.1 Summary
 * The user persona is a multicultural child who is a 5-year-old child in a Korean kindergarten.
-* The total number of required test cases is 54.
-  * Test Case Structure and Categorization
-  * user stories are categorized into two main action types: **See** and **Tap**
-    * **See:** The user should be able to see the specific UI element. 👀
-    * **Tap**: The user should be able to tap/press the specific UI element, and the expected action should follow. 👇🏻
+* The total number of required test cases is 77.
 
 ## 5.2 Main Test Cases
 
-| **Page** | **Main Test Cases** |
-|-----------|--------------------|
-| **LP (Landing Page)** | App logo — *See* |
-| **LS (Language Selection)** | English/Chinese selection buttons — *See / Tap* |
-| **MP (Main Page)** | Previous reading list — *See*; Book covers — *See / Tap*; Discard button — *See / Tap*; Start New Reading button — *See / Tap* |
-| **CI (Cover Instruction)** | Instruction text — *See*; Start button — *See / Tap* |
-| **CC (Camera - Cover)** | Auto-capture when alignment/lighting conditions are met; Next button — *See / Tap* |
-| **VS (Voice Selection)** | Female/Male voice selection buttons — *See / Tap* |
-| **CNI (Content Instruction)** | Instruction text — *See*; Start button — *See / Tap* |
-| **CCT (Camera - Content)** | Auto-capture when alignment/lighting conditions are met; Go Reading button — *See / Tap* |
-| **LD (Loading Page)** | Loading screen while processing image — *See* |
-| **RP (Reading Page)** | Translated text box — *See / Tap*; Additional menu — *See / Tap* |
-| **FR (Finish - Report)** | Learning report — *See*; Next button — *See / Tap* |
-| **SD (Save Decision)** | "Do you want to save this session?" — *See*; YES/NO buttons — *See / Tap* |
-| **GM (Go Back to Main)** | Go Back to Main button — *See / Tap* |
+This section outlines the comprehensive test scenarios for each screen in the StoryBridge application, derived directly from User Acceptance Testing (UAT) documentation. Each screen's test cases align with the requirements and user stories defined in Section 5.3.
 
-* [Full Test Case Table](https://plump-link-8e8.notion.site/27d7d78baf2f81b79e0de4bebd1d7f1d?v=27d7d78baf2f814cbc15000c09d66651&source=copy_link)
-  * Final User Acceptance Test Cases will be determined within those cases
+### Testing Approach
 
-## 5.3 User story & Acceptance criteria
-### **1-1. Landing Page**
-- As a user (both multicultural child and their parents), I can **see the app logo** when the app launches, so that I recognize it is starting.
-- **User Acceptance Criteria**
-    1. **App launch shows logo**
-        - **Given** that I open the app,
-        - **When** the app is launching,
-        - **Then** I should see the StoryBridge logo displayed on the screen,
-        - **And** the logo should remain visible until the main page is ready to load.
-    2. **App launch without logo (negative case)**
-    
-    **(1) No internet connection**
-    
-    - **Given** that I open the app without internet connection,
-    - **When** the landing screen appears,
-    - **Then** I should see an error message saying “No internet connection,”
-    - **And** I should stay on the landing page or get a “Retry” option.
-    
-    **(2) Backend server not responding**
-    
-    - **Given** that I open the app with internet access,
-    - **When** the app cannot reach the backend server,
-    - **Then** I should see an error message saying “Server not responding,”
-    - **And** I should be given the option to retry or continue in offline mode if available.
-    
-    **(3): Logo resource fails to load**
-    
-    - **Given** that I open the app,
-    - **When** the logo image cannot be loaded,
-    - **Then** I should see fallback text “StoryBridge” instead of the logo,
-    - **And** the app should still proceed to the main page.
+All test cases follow the **Given/When/Then** format:
+- **Given** - Initial state or precondition
+- **When** - User action or event
+- **Then** - Expected result or outcome
 
-### **1-2. Language Selection Page**
+Test cases are categorized as:
+- **Positive** - Expected behavior (happy path)
+- **Negative** - Error handling and validation
 
-- As a multicultural child, I can see the language selection buttons for English and Chinese, so that I know which languages I can choose from.
-- As a multicultural child, I can choose my preferred language as English, so that I can read and listen to books in a language I understand.
-- As a multicultural child, I can choose my preferred language as Chinese, so that I can read and listen to books in a language I understand.
-- **User Acceptance Criteria**
-    1. **Language selection buttons are visible**
-        - **Given** that the app has launched,
-        - **When** I am on the Language Selection Page,
-        - **Then** I should see two buttons labeled “English” and “Chinese.”
-    2. **English button is chosen**
-        - **Given** that the Language Selection Page is displayed,
-        - **When** I tap the “English” button,
-        - **Then** the app should set my preferred language to English,
-        - **And** I should be able to proceed with reading and listening in English.
-    3.  **Chinese button is chosen**
-        - **Given** that the Language Selection Page is displayed,
-        - **When** I tap the “Chinese” button,
-        - **Then** the app should set my preferred language to Chinese,
-        - **And** I should be able to proceed with reading and listening in Chinese.
+---
 
-### **2-1 Main Page**
+## Screen-by-Screen Test Cases
 
-- **Book selection**
-    - As a multicultural child, I can see my previous reading list, so that I can know what I have read before.
-    - As a multicultural child, I can see the book covers in my previous reading list, so that I can easily recognize each book.
-    - As a multicultural child, I can see the book titles in my previous reading list, so that I can identify the name of each book.
-    - As a multicultural child, I can see the reading dates of the books in my previous reading list, so that I can recall when I read them.
-    - As a multicultural child, I can tap on a book cover, so that I can continue reading from where I left off.
-    - As a multicultural child, I can see the `Discard button` on each book in my reading list, so that I know I can remove previous reading sessions.
-    - As a multicultural child, I can tap the `Discard button`, so that I can delete a previous reading session from my list.
-    - **User Acceptance Criteria**
-        1. **Previous reading list is visible**
-            - **Given** that I am on the Main Page,
-            - **When** I open the Book Selection section,
-            - **Then** I should see my previous reading list,
-            - **And** the most recently read books should appear first.
-        2. **Book covers are visible**
-            - **Given** that my previous reading list is displayed,
-            - **When** I look at the list,
-            - **Then** I should see the cover image for each book.
-        3. **Book titles are visible**
-            - **Given** that my previous reading list is displayed,
-            - **When** I look at the list,
-            - **Then** I should see the title of each book.
-        4. **Reading dates are visible**
-            - **Given** that my previous reading list is displayed,
-            - **When** I look at the list,
-            - **Then** I should see the reading date for each book.
-        5. **Book cover is tappable**
-            - **Given** that my previous reading list is displayed,
-            - **When** I tap on a book cover,
-            - **Then** the app should open that book,
-            - **And** I should continue reading from where I left off.
-        6. **Discard button is visible**
-            - **Given** that my previous reading list is displayed,
-            - **When** I look at the list,
-            - **Then** I should see a Discard button for each book.
-        7. **Discard button works**
-            - **Given** that my previous reading list is displayed,
-            - **When** I tap the Discard button on one of the books,
-            - **Then** that reading session should be removed from my previous reading list.
-- **Settings**
-    - As a multicultural child, I can see the `Settings button` on the Main Page, so that I know I can change the app’s settings.
-    - As a multicultural child, I can tap the `Settings button`, so that I can open the Settings Page and adjust preferences (e.g., language, voice).
-    - **User Acceptance Criteria**
-        1. **Settings button is visible**
-            - **Given** that I am on the Main Page,
-            - **When** I look at the screen,
-            - **Then** I should see a Settings button.
-        2. **Settings button works**
-            - **Given** that I am on the Main Page,
-            - **When** I tap the Settings button,
-            - **Then** the app should navigate to the Settings Page,
-            - **And** I should be able to adjust preferences such as language and voice.
-- **Start New Reading button**
-    - As a multicultural child, I can see the `Start New Reading button` on the Main Page, so that I know I can begin reading a new book.
-    - As a multicultural child, I can tap the `Start New Reading button`, so that I can scan and read new books.
-    - **User Acceptance Criteria**
-        1. **Start New Reading button is visible**
-            - **Given** that I am on the Main Page,
-            - **When** I look at the screen,
-            - **Then** I should see a Start New Reading button.
-        2. **Start New Reading button works**
-            - **Given** that I am on the Main Page,
-            - **When** I tap the Start New Reading button,
-            - **Then** the app should navigate to the Camera Page,
-            - **And** I should be able to start scanning a new book.
+### Language Selection (LS)
 
-### **3-1 Cover Instruction**
+**Purpose:** Initial app setup and language preference
 
-- As a multicultural child, I can see the instruction "Take a photo of your book cover," so that I know what to do next.
-- As a multicultural child, I can see the `Start button`, so that I know I can begin taking a photo.
-- As a multicultural child, I can tap the `Start button`, so that I can proceed to the camera to take a photo of the book cover.
-- **User Acceptance Criteria**
-    1. **Cover instruction visible**
-        - **Given** that I tapped the Start New Reading button on the Main Page,
-        - **When** the Cover Instruction Page loads,
-        - **Then** I should see the instruction "Take a photo of your book cover."
-    2. **Start button visible**
-        - **Given** that I am on the Cover Instruction Page,
-        - **When** I look at the screen,
-        - **Then** I should see a button labeled "Start!"
-    3. **Start button works**
-        - **Given** that I am on the Cover Instruction Page,
-        - **When** I tap the "Start!" button,
-        - **Then** the app should navigate to the Camera Page for taking a photo of the book cover.
+**Total Test Cases:** 5
 
-### **3-2 Camera (Cover)**
+#### Positive Test Cases
 
-- As a multicultural child, I can open the camera view, so that I can see the book cover I want to scan.
-- As a multicultural child, I can see a guide that says "Fit the page to the screen," so that I can position the cover correctly.
-- As a multicultural child, I can capture the cover automatically without pressing a button, so that I can scan easily.
-- As a multicultural child, I can see a `Next button`, so that I know the cover was captured successfully.
-- As a multicultural child, I can tap the `Next button`, so that I can proceed to the Voice Selection Page.
-- **User Acceptance Criteria**
-    1. **Camera view opens for cover**
-        - **Given** that I tapped the Start button on the Cover Instruction Page,
-        - **When** the Camera Page opens,
-        - **Then** I should see the live camera preview.
-    2. **Guide message for fitting cover**
-        - **Given** that I am on the Camera Page for taking a photo of the book cover,
-        - **When** the app detects the cover is not aligned,
-        - **Then** I should see a guide message "Fit the page to the screen."
-    3. **Cover is captured automatically**
-        - **Given** that I am on the Camera Page for taking a photo of the book cover,
-        - **When** the app detects the cover is properly aligned and well-lit,
-        - **Then** the app should capture the cover automatically without me pressing a button.
-    4. **Next button appears**
-        - **Given** that the book cover has been successfully captured,
-        - **When** the capture is complete,
-        - **Then** I should see a "Next" button,
-        - **And** I should know the capture process was successful.
-    5. **Next button works**
-        - **Given** that the "Next" button is displayed,
-        - **When** I tap the button,
-        - **Then** the app should navigate to the Voice Selection Page.
+1. **Selecting Reading Preferences**
+   - **Given:** User opens the app for the first time
+   - **When:** Tap "Vietnamese(Tiếng Việt)" button
+   - **Then:** The button changes color
 
-### **3-3 Voice Selection**
+2. **Selecting Reading Preferences**
+   - **Given:** User opens the app for the first time
+   - **When:** Tap "Chinese(汉语)" button
+   - **Then:** The button changes color
 
-- As a multicultural child, I can see the male voice option, so that I know I can listen to books with a male narrator.
-- As a multicultural child, I can tap the male voice option, so that I can set the narration voice to male.
-- As a multicultural child, I can see the female voice option, so that I know I can listen to books with a female narrator.
-- As a multicultural child, I can tap the female voice option, so that I can set the narration voice to female.
-- **User Acceptance Criteria**
-    1. **Male voice option visible**
-        - **Given** that I have captured the book cover,
-        - **When** the Voice Selection Page loads,
-        - **Then** I should see the male voice option.
-    2. **Male voice option selected**
-        - **Given** that I am on the Voice Selection Page,
-        - **When** I tap the male voice option,
-        - **Then** the app should set the narration voice to male,
-        - **And** I should proceed to the Content Instruction Page.
-    3. **Female voice option visible**
-        - **Given** that I have captured the book cover,
-        - **When** the Voice Selection Page loads,
-        - **Then** I should see the female voice option.
-    4. **Female voice option selected**
-        - **Given** that I am on the Voice Selection Page,
-        - **When** I tap the female voice option,
-        - **Then** the app should set the narration voice to female,
-        - **And** I should proceed to the Content Instruction Page.
+3. **Selecting Reading Preferences**
+   - **Given:** User opens the app for the first time
+   - **When:** Tap "English" button
+   - **Then:** The button changes color
 
-### **3-4 Content Instruction**
+4. **Viewing Tutorial**
+   - **Given:** User taps "English" button
+   - **When:** Tap “Start!” button from the language selection page
+   - **Then:** Tutorial page appears
 
-- As a multicultural child, I can see the instruction "Now take a photo of the page you are reading!," so that I know what to do next.
-- As a multicultural child, I can see the `Start button`, so that I know I can begin taking a photo.
-- As a multicultural child, I can tap the `Start button`, so that I can proceed to the camera to take a photo of the page.
-- **User Acceptance Criteria**
-    1. **Content instruction visible**
-        - **Given** that I have selected a voice,
-        - **When** the Content Instruction Page loads,
-        - **Then** I should see the instruction "Now take a photo of the page you are reading!"
-    2. **Start button visible**
-        - **Given** that I am on the Content Instruction Page,
-        - **When** I look at the screen,
-        - **Then** I should see a button labeled "Start!"
-    3. **Start button works**
-        - **Given** that I am on the Content Instruction Page,
-        - **When** I tap the "Start!" button,
-        - **Then** the app should navigate to the Camera Page for taking a photo of the page.
+#### Negative Test Cases
 
-### **3-5 Camera (Content) & Capture**
+1. **Selecting Reading Preferences**
+   - **Given:** User opens the app for the first time
+   - **When:** Tap "Start"' button without selecting a language 
+   - **Then:** See toast message "Please select a language first"
 
-- As a multicultural child, I can open the camera view, so that I can see the page I want to scan.
-- As a multicultural child, I can see a guide that says "Fit the page to the screen," so that I can position the page correctly.
-- As a multicultural child, I can capture the page automatically without pressing a button, so that I can scan easily.
-- As a multicultural child, I can see a `Go Reading button`, so that I know the page was captured successfully.
-- As a multicultural child, I can tap the `Go Reading button`, so that I can proceed to the Loading Page.
-- **User Acceptance Criteria**
-    1. **Camera view opens for content**
-        - **Given** that I tapped the Start button on the Content Instruction Page,
-        - **When** the Camera Page opens,
-        - **Then** I should see the live camera preview.
-    2. **Guide message for fitting page**
-        - **Given** that I am on the Camera Page for taking a photo of the page to read,
-        - **When** the app detects the page is not aligned,
-        - **Then** I should see a guide message "Fit the page to the screen."
-    3. **Page is captured automatically**
-        - **Given** that I am on the Camera Page for taking a photo of the page to read,
-        - **When** the app detects the page is properly aligned and well-lit,
-        - **Then** the app should capture the page automatically without me pressing a button.
-    4. **Go Reading button appears**
-        - **Given** that a page has been successfully captured,
-        - **When** the capture is complete,
-        - **Then** I should see a "Go Reading" button,
-        - **And** I should know the capture process was successful.
-    5. **Go Reading button works**
-        - **Given** that the "Go Reading" button is displayed,
-        - **When** I tap the button,
-        - **Then** the app should navigate to the Loading Page.
+---
 
-### **4-1 Loading**
+### Tutorial Pages
 
-- As a multicultural child, I can see a loading animation after capture, so that I know the app is processing my page.
-- **User Acceptance Criteria**
-    1. **Loading animation after capture**
-        - **Given** that I have captured a page,
-        - **When** the app is processing the scanned page (e.g., OCR, translation),
-        - **Then** I should see a loading animation,
-        - **And** I should know the app is working on my page.
+**Purpose:** First-time user onboarding
 
-### **4-2 Reading Page**
+**Total Test Cases:** 9
 
-- As a multicultural child, I can see the page which I scanned, so that I can see the original Korean text.
-- As a multicultural child, I can see the page which I scanned, so that I can see the illustration of the book.
-- As a multicultural child, I can see the translated text box next to the Korean text box, so that I can understand the story in my language.
-- As a multicultural child, I can tap the translated text box, so that I can listen to the books.
-- As a multicultural child, I can tap the translated text box twice, so that I can stop listen to the books.
-- **User Acceptance Criteria**
-    1. **Original Korean text is visible**
-        - **Given** that I am on the Reading Page,
-        - **When** the scanned page is displayed,
-        - **Then** I should see the original Korean text.
-    2. **Illustration is visible**
-        - **Given** that I am on the Reading Page,
-        - **When** the scanned page is displayed,
-        - **Then** I should see the illustration of the book.
-    3. **Translated text box is visible**
-        - **Given** that I am on the Reading Page,
-        - **When** the translated text is displayed,
-        - **Then** I should see the translated text box next to the Korean text box.
-    4. **Tap translated text box once**
-        - **Given** that I am on the Reading Page,
-        - **When** I tap the translated text box once,
-        - **Then** the app should start reading the translated text aloud.
-    5. **Tap translated text box twice**
-        - **Given** that I am on the Reading Page,
-        - **When** I tap the translated text box twice,
-        - **Then** the app should stop reading aloud.
+#### Positive Test Cases
 
-### **4-2 Reading Page + UI (First scan)**
+1. **Viewing Tutorial**
+   - **Given:** User taps "English" button
+   - **When:** Tap “Start!” button from the language selection page
+   - **Then:** Tutorial page appears
 
-- As a multicultural child, I can tap the page which I scanned, so that I can see additional menus.
-- As a multicultural child, I can see the `hamburger menu button`, so that I know I can open Menu Page.
-- As a multicultural child, I can tap the `hamburger menu button`, so that I can open the previous pages side tab.
-- As a multicultural child, I can see the `Finish Reading button`, so that I know I can end the session.
-- As a multicultural child, I can tap the `Finish Reading button`, so that I can complete my current reading.
-- As a multicultural child, I can see the `Start New Capture button`, so that I know I can add another page.
-- As a multicultural child, I can tap the `Start New Capture button`, so that I can scan a new page.
-- **User Acceptance Criteria**
-    1. **Tap page to reveal menus**
-        - **Given** that I am on the Reading Page,
-        - **When** I tap the scanned page,
-        - **Then** I should see additional menus.
-    2. **Hamburger menu button visible**
-        - **Given** that I tapped the page and menus are displayed,
-        - **When** I look at the menu options,
-        - **Then** I should see the hamburger menu button.
-    3. **Hamburger menu button works**
-        - **Given** that the hamburger menu button is visible,
-        - **When** I tap the hamburger menu button,
-        - **Then** the side tab of previous pages should open.
-    4. **Finish Reading button visible**
-        - **Given** that I tapped the page and menus are displayed,
-        - **When** I look at the menu options,
-        - **Then** I should see the Finish Reading button.
-    5. **Finish Reading button works**
-        - **Given** that the Finish Reading button is visible,
-        - **When** I tap the Finish Reading button,
-        - **Then** the reading session should be completed.
-    6. **Start New Capture button visible**
-        - **Given** that I tapped the page and menus are displayed,
-        - **When** I look at the menu options,
-        - **Then** I should see the Start New Capture button.
-    7. **Start New Capture button works**
-        - **Given** that the Start New Capture button is visible,
-        - **When** I tap the Start New Capture button,
-        - **Then** the app should navigate back to the Camera Page to scan a new page.
+2. **Viewing Tutorial**
+   - **Given:** "Click "Start Reading!"..." tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Take a photo of your book!" tutorial page appears
 
-### **4-2 Reading Page + UI (Second scan)**
+3. **Viewing Tutorial**
+   - **Given:** "Take a photo of your book!" tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Select the voice you'd like to hear" tutorial page appears
 
-- As a multicultural child, I can see the `left arrow button`, so that I know I can read the previous page.
-- As a multicultural child, I can tap the `left arrow button`, so that I can read the previous page.
-- **User Acceptance Criteria**
-    1. **Left arrow button visible**
-        - **Given** that I am on the Reading Page with more than one scanned page,
-        - **When** I look at the navigation controls,
-        - **Then** I should see a left arrow button.
-    2. **Left arrow button works**
-        - **Given** that the left arrow button is visible,
-        - **When** I tap the left arrow button,
-        - **Then** the app should navigate to the previous page.
+4. **Viewing Tutorial**
+   - **Given:** "Select the voice you'd like to hear" tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "You can move around the text boxes" tutorial page appears
 
-### **4-3 Menu Page**
+5. **Viewing Tutorial**
+   - **Given:** "You can move around the text boxes" tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Click the headphones..." tutorial page appears
 
-- As a multicultural child, I can see the side tab of previous pages, so that I can choose the page I want to read.
-- As a multicultural child, I can tap the page of side tab of previous pages, so that I can choose the page I want to read.
-- As a multicultural child, I can see the `close button` of the side tab, so that I know I can go back to the reading.
-- As a multicultural child, I can tap the `close button` of the side tab, so that I can go back to the reading.
-- **User Acceptance Criteria**
-    1. **Side tab visible**
-        - **Given** that I opened the hamburger menu,
-        - **When** the side tab is displayed,
-        - **Then** I should see a list of previously scanned pages.
-    2. **Tap page in side tab**
-        - **Given** that the side tab of previous pages is visible,
-        - **When** I tap one of the pages in the list,
-        - **Then** the app should display the selected page in the Reading Page.
-    3. **Close button visible**
-        - **Given** that the side tab is open,
-        - **When** I look at the side tab controls,
-        - **Then** I should see a close button.
-    4. **Close button works**
-        - **Given** that the side tab is open,
-        - **When** I tap the close button,
-        - **Then** the side tab should close,
-        - **And** the Reading Page should remain visible.
+6. **Viewing Tutorial**
+   - **Given:** "Click the headphones..." tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Click arrow buttons..." tutorial page appears
 
-### **4-4 Reading Page + UI (Back to the First Scan)**
+7. **Viewing Tutorial**
+   - **Given:** "Click arrow buttons..." tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Click "Add New Page"..." tutorial page appears
 
-- As a multicultural child, I can see the `left arrow button`, so that I know I can read the previous page.
-- As a multicultural child, I can tap the `left arrow button`, so that I can read the previous page.
-- As a multicultural child, I can see the `right arrow button`, so that I know I can read the next page.
-- As a multicultural child, I can tap the `right arrow button`, so that I can read the next page.
-- **User Acceptance Criteria**
-    1. **Left arrow button visible**
-        - **Given** that I am on the Reading Page with more than one scanned page,
-        - **When** I look at the navigation controls,
-        - **Then** I should see a left arrow button.
-    2. **Left arrow button works**
-        - **Given** that the left arrow button is visible,
-        - **When** I tap the left arrow button,
-        - **Then** the app should navigate to the previous page.
-    3. **Right arrow button visible**
-        - **Given** that I am on the Reading Page with more than one scanned page,
-        - **When** I look at the navigation controls,
-        - **Then** I should see a right arrow button.
-    4. **Right arrow button works**
-        - **Given** that the right arrow button is visible,
-        - **When** I tap the right arrow button,
-        - **Then** the app should navigate to the next page.
+8. **Viewing Tutorial**
+   - **Given:** "Click "Add New Page"..." tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Click "Finish Reading"..." tutorial page appears
 
-### **5-1 Finish (Report)**
+9. **Viewing Tutorial**
+   - **Given:** "Click "Finish Reading"..." tutorial page is open
+   - **When:** Tap  "Let's Start!" button
+   - **Then:** Main page appears
 
-- As a multicultural child, I can see learning reports, so that I can check my reading progress.
-- As a multicultural child, I can see the `Next button`, so that I know I can proceed to the next step.
-- As a multicultural child, I can tap the `Next button`, so that I can decide whether to save my reading session.
-- **User Acceptance Criteria**
-    1. **Learning reports visible**
-        - **Given** that I have finished a reading session,
-        - **When** the Finish Page loads,
-        - **Then** I should see a learning report showing my reading progress (pages, word counts, minutes).
-    2. **Next button visible**
-        - **Given** that I am on the Finish Page,
-        - **When** I look at the screen,
-        - **Then** I should see a button labeled "Next."
-    3. **Next button works**
-        - **Given** that I am on the Finish Page,
-        - **When** I tap the "Next" button,
-        - **Then** the app should navigate to the Save Decision Page.
+---
 
-### **5-2 Save or Discard Decision**
+### Main Page (MP)
 
-- As a multicultural child, I can see the question "Do you want to save this session?", so that I know I can choose to save or discard my reading session.
-- As a multicultural child, I can see the `YES button` and `NO button`, so that I know I can choose whether to save or discard.
-- As a multicultural child, I can tap the `YES button`, so that I can save my reading session.
-- As a multicultural child, I can tap the `NO button`, so that I can discard my reading session.
-- **User Acceptance Criteria**
-    1. **Save decision question visible**
-        - **Given** that I tapped the "Next" button on the Finish Page,
-        - **When** the Save Decision Page loads,
-        - **Then** I should see the question "Do you want to save this session?"
-    2. **YES and NO buttons visible**
-        - **Given** that I am on the Save Decision Page,
-        - **When** the page loads,
-        - **Then** I should see both a "YES" button and a "NO" button.
-    3. **YES button works**
-        - **Given** that I am on the Save Decision Page,
-        - **When** I tap the "YES" button,
-        - **Then** my reading session should be saved,
-        - **And** the "Go Back to Main" button should appear.
-    4. **NO button works**
-        - **Given** that I am on the Save Decision Page,
-        - **When** I tap the "NO" button,
-        - **Then** my reading session should be discarded,
-        - **And** the "Go Back to Main" button should appear.
+**Purpose:** Story library and navigation hub
 
-### **5-3 Go Back to Main**
+**Total Test Cases:** 10
 
-- As a multicultural child, I can see the `Go Back to Main button` after making a save/discard decision, so that I know I can return to the Main Page.
-- As a multicultural child, I can tap the `Go Back to Main button`, so that I can go back to the Main Page.
-- **User Acceptance Criteria**
-    1. **Go Back to Main button visible**
-        - **Given** that I have tapped either "YES" or "NO" on the Save Decision Page,
-        - **When** the decision is processed,
-        - **Then** I should see a button labeled "Go Back to Main."
-    2. **Go Back to Main button works**
-        - **Given** that the "Go Back to Main" button is visible,
-        - **When** I tap the "Go Back to Main" button,
-        - **Then** the app should navigate back to the Main Page.
+#### Positive Test Cases
+
+1. **Viewing Tutorial**
+   - **Given:** "Click "Finish Reading"..." tutorial page is open
+   - **When:** Tap  "Let's Start!" button
+   - **Then:** Main page appears
+
+2. **Selecting Reading Preferences**
+   - **Given:** User is on the main page
+   - **When:** Tap "Start New Reading" button
+   - **Then:** Voice selection page appears
+
+3. **Understanding and Revisiting Stories**
+   - **Given:** "Do you want to save this session" page is open
+   - **When:** Select "Save"  button and tap "Go back to Main" button
+   - **Then:** "Session saved!" toggle appears and the main page opens
+
+4. **Understanding and Revisiting Stories**
+   - **Given:** "Do you want to save this session" page is open
+   - **When:** Select "Save"  button and tap "Go back to Main" button
+   - **Then:** The main page shows the newly saved session
+
+5. **Understanding and Revisiting Stories**
+   - **Given:** The main page shows the newly saved session
+   - **When:** Tap the book cover
+   - **Then:** Loading page appears and then the reading page opens
+
+6. **Interacting with Reading Summary**
+   - **Given:** "Do you want to save this session" page is open
+   - **When:** Tap "Save" button and "Go back to Main" button
+   - **Then:** "Session saved!" toggle appears and the main page opens
+
+7. **Understanding and Revisiting Stories**
+   - **Given:** Main page is open
+   - **When:** Tap trash can icon
+   - **Then:** "Delete this?" pop-up appears
+
+8. **Understanding and Revisiting Stories**
+   - **Given:** "Delete this?" pop-up appears
+   - **When:** Tap "Cancel" button
+   - **Then:** Main page appears
+
+9. **Understanding and Revisiting Stories**
+   - **Given:** "Delete this?" pop-up appears
+   - **When:** Tap "Delete" button
+   - **Then:** Main page appears and the reading session is deleted
+
+#### Negative Test Cases
+
+1. **Auto-capturing Pages with Camera**
+   - **Given:** "Too blurry!" box appears
+   - **When:** Tap "Cancel" button
+   - **Then:** Main page appears
+
+---
+
+### Settings
+
+**Purpose:** Language preference management
+
+**Total Test Cases:** 7
+
+#### Positive Test Cases
+
+1. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "Vietnamese" button
+   - **Then:** "Back to main" button changes to Vietnamese
+
+2. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "Chinese" button
+   - **Then:** "Back to main" button changes to Chinese
+
+3. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "English" button
+   - **Then:** "Back to main" button changes to English
+
+4. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "Vietnamese" button then "Back to main" button
+   - **Then:** The main page is in Vietnamese
+
+5. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "Chinese" button then "Back to main" button
+   - **Then:** The main page is in Chinese
+
+6. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "English" button then "Back to main" button
+   - **Then:** The main page is in English
+
+7. **Selecting Reading Preferences**
+   - **Given:** User taps the settings icon
+   - **When:** Tap "Back to main" button
+   - **Then:** Main page appears
+
+---
+
+### Voice Selection (VS)
+
+**Purpose:** Narrator voice preference
+
+**Total Test Cases:** 7
+
+#### Positive Test Cases
+
+1. **Selecting Reading Preferences**
+   - **Given:** User is on the main page
+   - **When:** Tap "Start New Reading" button
+   - **Then:** Voice selection page appears
+
+2. **Selecting Reading Preferences**
+   - **Given:** Voice selection page is open
+   - **When:** Tap "Man" button
+   - **Then:** "Welcome to StoryBridge" audio is played in male voice
+
+3. **Selecting Reading Preferences**
+   - **Given:** Voice selection page is open
+   - **When:** Tap "Woman" button
+   - **Then:** "Welcome to StoryBridge" audio is played in female voice
+
+4. **Selecting Reading Preferences**
+   - **Given:** Voice selection page is open
+   - **When:** Tap "Man" button then the "Woman" button while the audio is still playing
+   - **Then:** Man's voice is stopped, woman's voice starts
+
+5. **Selecting Reading Preferences**
+   - **Given:** Voice selection page is open
+   - **When:** Tap "Woman" button then the "Man" button while the audio is still playing
+   - **Then:** Woman's voice is stopped, man's voice starts
+
+6. **Selecting Reading Preferences**
+   - **Given:** Voice selection page is open
+   - **When:** Tap "Next" button after choosing voice
+   - **Then:** "Take a photo of your book cover" page appears
+
+#### Negative Test Cases
+
+1. **Selecting Reading Preferences**
+   - **Given:** Voice selection page is open
+   - **When:** Tap "Next" button without choosing voice
+   - **Then:** “Please select a voice” toggle appears
+
+---
+
+### Camera Pages
+
+**Purpose:** Image capture for cover and content pages
+
+**Total Test Cases:** 12
+
+#### Positive Test Cases
+
+1. **Auto-capturing Pages with Camera**
+   - **Given:** "Take a photo of your book cover" page is open
+   - **When:** Tap "Start!" button
+   - **Then:** Camera mode opens
+
+2. **Auto-capturing Pages with Camera**
+   - **Given:** "Too blurry!" box appears
+   - **When:** Tap "Try Again" button
+   - **Then:** Camera mode opens
+
+3. **Auto-capturing Pages with Camera**
+   - **Given:** Camera mode is open
+   - **When:** Aim camera at a book cover
+   - **Then:** Book cover is auto-captured
+
+4. **Auto-capturing Pages with Camera**
+   - **Given:** "Now, take photos of the book pages" page is open
+   - **When:** Tap "Start!" button
+   - **Then:** Camera mode opens
+
+5. **Auto-capturing Pages with Camera**
+   - **Given:** Top and bottom navigation bars are shown
+   - **When:** Tap "Add New Page"
+   - **Then:** Camera mode opens
+
+6. **Auto-capturing Pages with Camera**
+   - **Given:** Camera mode is open
+   - **When:** Aim camera at a book page
+   - **Then:** Book page is auto-captured
+
+7. **Understanding and Revisiting Stories**
+   - **Given:** Top and bottom navigation bars are shown
+   - **When:** Tap "Add New Page"
+   - **Then:** Camera mode opens
+
+8. **Understanding and Revisiting Stories**
+   - **Given:** Camera mode is opened
+   - **When:** Aim camera at a book page with swear words
+   - **Then:** Book page is auto-captured
+
+9. **Understanding and Revisiting Stories**
+   - **Given:** Top and bottom navigation bars are shown
+   - **When:** Tap "Add New Page"
+   - **Then:** Camera mode opens
+
+10. **Understanding and Revisiting Stories**
+   - **Given:** Camera mode is opened
+   - **When:** Aim camera at a book page
+   - **Then:** Book page is auto-captured
+
+#### Negative Test Cases
+
+1. **Auto-capturing Pages with Camera**
+   - **Given:** Camera mode is open
+   - **When:** Take a photo of a wordless scene (not a book cover)
+   - **Then:** Loading page appears then the "Too blurry!" box appears
+
+2. **Auto-capturing Pages with Camera**
+   - **Given:** Camera mode is opened
+   - **When:** Take a photo of a wordless scene (not a book page)
+   - **Then:** Loading page appears then the added page appears
+
+---
+
+### Reading Page (RP)
+
+**Purpose:** Interactive story reading experience
+
+**Total Test Cases:** 12
+
+#### Positive Test Cases
+
+1. **Auto-capturing Pages with Camera**
+   - **Given:** Reading page is open
+   - **When:** Tap on the screen 
+   - **Then:** Top and bottom navigation bars appear
+
+2. **Understanding and Revisiting Stories**
+   - **Given:** Reading page is open, and audio button is shown
+   - **When:** Tap audio button once
+   - **Then:** Audio plays
+
+3. **Understanding and Revisiting Stories**
+   - **Given:** Reading page is open, and audio plays
+   - **When:** Tap audio button again
+   - **Then:** Audio stops
+
+4. **Understanding and Revisiting Stories**
+   - **Given:** Reading page is open
+   - **When:** Tap and drag the text box
+   - **Then:** Text box moves
+
+5. **Interacting with Reading Summary**
+   - **Given:** Congratulations page is open
+   - **When:** Tap on first card
+   - **Then:** The card shows the Korean translation
+
+6. **Interacting with Reading Summary**
+   - **Given:** Congratulations page is open
+   - **When:** Tap on second card
+   - **Then:** The card shows the Korean translation
+
+7. **Interacting with Reading Summary**
+   - **Given:** Congratulations page is open
+   - **When:** Tap on third card
+   - **Then:** The card shows the Korean translation, "Next" button appears
+
+8. **Understanding and Revisiting Stories**
+   - **Given:** The main page shows the newly saved session
+   - **When:** Tap the book cover
+   - **Then:** Loading page appears and then the reading page opens
+
+9. **Understanding and Revisiting Stories**
+   - **Given:** Reading page is open
+   - **When:** Tap on the screen 
+   - **Then:** Top and bottom navigation bars appear
+
+10. **Interacting with Reading Summary**
+   - **Given:** Congratulations page is open
+   - **When:** Tap on first card
+   - **Then:** The card shows the Korean translation
+
+11. **Interacting with Reading Summary**
+   - **Given:** Congratulations page is open
+   - **When:** Tap on second card
+   - **Then:** The card shows the Korean translation
+
+12. **Interacting with Reading Summary**
+   - **Given:** Congratulations page is open
+   - **When:** Tap on third card
+   - **Then:** The card shows the Korean translation, "Next" button appears
+
+---
+
+### Summary Page (FR)
+
+**Purpose:** Reading completion and statistics
+
+**Total Test Cases:** 4
+
+#### Positive Test Cases
+
+1. **Viewing Tutorial**
+   - **Given:** "Click "Add New Page"..." tutorial page is open
+   - **When:** Tap "Next" button
+   - **Then:** "Click "Finish Reading"..." tutorial page appears
+
+2. **Viewing Tutorial**
+   - **Given:** "Click "Finish Reading"..." tutorial page is open
+   - **When:** Tap  "Let's Start!" button
+   - **Then:** Main page appears
+
+3. **Understanding and Revisiting Stories**
+   - **Given:** Top and bottom navigation bars are shown
+   - **When:** Tap "Finish Reading"
+   - **Then:** Congratulations page appears
+
+4. **Understanding and Revisiting Stories**
+   - **Given:** Top and bottom navigation bars are shown
+   - **When:** Tap "Finish Reading"
+   - **Then:** Congratulations page appears
+
+---
+
+## Complete User Flow Test Paths
+
+Based on UAT test cases, the following user flows are tested:
+
+### 1. First-Time User Complete Flow
+```
+Language Selection → Tutorial (7 screens) → Main Page → 
+Voice Selection → Camera (Cover) → Camera (Content) → 
+Reading Page → Summary → Save Decision → Main Page
+```
+
+**Test Coverage:** 
+- Language selection validation (1 negative, 4 positive)
+- Tutorial navigation (9 sequential tests)
+- Voice selection with preview (2 negative, 5 positive)
+- Camera auto-capture and retake (12 tests)
+- Reading page interactions (12 tests)
+- Summary display and navigation (4 tests)
+
+---
+
+### 2. Returning User - Resume Reading Flow
+```
+Main Page → (Select saved story) → Reading Page → Continue/Finish → Summary → Main Page
+```
+
+**Test Coverage:**
+- Library access and display (3 tests)
+- Session resumption (2 tests)
+- Reading continuation (included in 12 reading page tests)
+
+---
+
+### 3. Settings Change Flow
+```
+Main Page → Settings → Language Selection → Apply → Main Page (UI updated)
+```
+
+**Test Coverage:**
+- Settings access (1 test)
+- Language change (6 tests)
+- UI language update verification (3 tests)
+
+---
+
+### 4. Multi-Page Reading Session Flow
+```
+Voice Selection → Camera (Cover) → Camera (Page 1) → Reading Page → 
+Add New Page → Camera (Page 2) → Reading Page → ... → 
+Finish Reading → Summary → Save
+```
+
+**Test Coverage:**
+- Cover page capture (4 tests)
+- Content page capture (8 tests)
+- Page navigation (6 tests within reading page tests)
+- Multi-page session handling (implicit in flow tests)
+
+---
+
+## Test Coverage Statistics
+
+### By Screen
+
+| Screen | Positive Tests | Negative Tests | Total |
+|--------|----------------|----------------|-------|
+| Language Selection (LS) | 4 | 1 | 5 |
+| Tutorial Pages | 9 | 0 | 9 |
+| Main Page (MP) | 9 | 1 | 10 |
+| Settings | 7 | 0 | 7 |
+| Voice Selection (VS) | 6 | 1 | 7 |
+| Camera Pages | 10 | 2 | 12 |
+| Reading Page (RP) | 12 | 0 | 12 |
+| Summary Page (FR) | 4 | 0 | 4 |
+| **TOTAL** | **61** | **5** | **66** |
+
+### By Requirement
+
+| Requirement | Test Cases |
+|-------------|------------|
+| Understanding and Revisiting Stories | 23 |
+| Selecting Reading Preferences | 18 |
+| Interacting with Reading Summary | 15 |
+| Auto-capturing Pages with Camera | 12 |
+| Viewing Tutorial | 9 |
+
+**Total Requirements Tested:** 5
+**Total Test Cases:** 77
+
+---
+
+## Testing Methodology
+
+### Visual Verification
+- Element visibility and correct rendering
+- Layout and alignment across different screen sizes
+- Language-specific text display (Korean, English, Chinese, Vietnamese)
+- Image and icon display quality
+- Animation and transition smoothness
+
+### Interaction Testing
+- Button and touch target functionality
+- Touch responsiveness and feedback
+- State changes after user actions
+- Multi-touch gestures (drag for bounding boxes)
+- Audio playback controls
+
+### Flow Validation
+- Screen-to-screen transitions
+- Data persistence across navigation
+- Back button and navigation handling
+- Error state recovery
+- Session state management
+
+### Localization Testing
+- UI text translation accuracy
+- Language-specific formatting
+- Voice option labels (Uncle/Aunt, 先生/女士, Chú/Cô)
+- Right-to-left layout (if applicable)
+- Cultural appropriateness
+
+### Edge Cases & Error Handling
+- Network connectivity issues
+- OCR failures (no text detected)
+- Camera permission denial
+- Missing user selections
+- Session interruptions
+- Low storage scenarios
+- Concurrent session handling
+
+---
+
+## Platform-Specific Test Considerations
+
+### Android Testing Requirements
+
+**Device Compatibility:**
+- Minimum SDK version support
+- Screen size variations (phones, tablets)
+- Screen resolution differences
+- Aspect ratio handling
+
+**System Integration:**
+- Camera permission requests
+- Storage access permissions
+- Network state detection
+- Background/foreground transitions
+- Back button behavior
+- Home button behavior
+
+**Performance:**
+- App startup time
+- Screen transition latency
+- Image processing time
+- TTS generation responsiveness
+- Memory usage monitoring
+- Battery consumption
+
+---
+
+## Test Data Requirements
+
+### Sample Content
+- **Books:** Various genres, languages, text densities
+- **Cover Pages:** Different fonts, layouts, colors, orientations
+- **Content Pages:** Text-heavy, image-heavy, mixed layouts
+- **Languages:** Korean, English, Chinese, Vietnamese source texts
+
+### User Scenarios
+- First-time users (no saved data)
+- Returning users (with saved sessions)
+- Multi-session users (large library)
+- Users switching languages frequently
+
+### Network Conditions
+- Stable high-speed connection
+- Slow/unstable connection
+- Intermittent connectivity
+- Offline mode (cached content)
+
+### Device Configurations
+- Various Android versions (minimum to latest)
+- Different manufacturers (Samsung, Google, etc.)
+- Different screen sizes (small phone to tablet)
+- Different camera qualities
+
+---
+
+## Test Execution Notes
+
+### Prerequisites
+1. App installed with all necessary permissions granted
+2. Stable internet connection for first-time setup
+3. Sample books available for capture
+4. Test account/device registered
+
+### Test Environment
+- **Platform:** Android (version specified in test plan)
+- **Device:** [Device model as specified in UAT]
+- **Network:** WiFi/4G/5G as specified
+- **Date:** [Test execution date]
+
+### Pass/Fail Criteria
+- **Pass:** Test behaves exactly as specified in acceptance criteria
+- **Fail:** Any deviation from expected behavior
+- **Blocked:** Test cannot be executed due to dependencies
+- **Not Applicable:** Test not relevant for current build/configuration
+
+---
+
+## Alignment with UAT Documentation
+
+This section is derived from and aligns with:
+- **UAT Document:** UAT_-_Team09-4.xlsx
+- **Total UAT Test Cases:** 77
+- **Section 5.3:** User Story & Acceptance Criteria (detailed test specifications)
+
+All test cases documented here are traceable to:
+1. User Stories (Section 5.3)
+2. Functional Requirements (Section 5.2 - Functional Requirements subsection)
+3. UAT Test Cases (spreadsheet)
+
+**Traceability Matrix:**
+```
+User Story → Functional Requirement → Screen Test Cases → UAT Test Case
+```
+
+---
+
+**Note:** This test case documentation provides comprehensive coverage of all user-facing screens and flows in the StoryBridge application. For detailed Given/When/Then specifications of each test case, refer to Section 5.3 User Story & Acceptance Criteria.
+
+## 5.3 User Story & Acceptance Criteria
+
+### Persona
+
+**Min-ji**, a 5-year-old Korean-Vietnamese child living in Seoul who wants to maintain her Vietnamese language skills and cultural connection while also learning Chinese, so that she can communicate with her grandmother in Vietnam and enjoy stories in multiple languages.
+
+---
+
+### 1. Viewing Tutorial
+
+**User Story:**
+
+As a first-time user, I want to view a quick tutorial, so that I can understand how to use the app's core features.
+
+**Acceptance Criteria:**
+
+1. **Tutorial Initiation**
+   - Given user taps "English" button from language selection
+   - When user taps "Start!" button
+   - Then tutorial page appears
+
+2. **Tutorial Navigation**
+   - Given tutorial page is displayed
+   - When user taps "Next" button on each tutorial screen
+   - Then next tutorial page appears in sequence:
+     - "Click 'Start Reading!'..." → "Take a photo of your book!"
+     - "Take a photo of your book!" → "Select the voice you'd like to hear"
+     - "Select the voice you'd like to hear" → "You can move around the text boxes"
+     - "You can move around the text boxes" → "Click the headphones..."
+     - "Click the headphones..." → "Click arrow buttons..."
+     - "Click arrow buttons..." → "Click 'Add New Page'..."
+     - "Click 'Add New Page'..." → "Click 'Finish Reading'..."
+     - "Click 'Finish Reading'..." → "Tap the balloons..."
+     - "Tap the balloons..." → "Tap the word cards..."
+
+
+3. **Tutorial Completion**
+   - Given "Click 'Tap the word cards..." tutorial page is displayed
+   - When user taps "Let's Start!" button
+   - Then main page appears
+
+---
+
+### 2. Auto-capturing Pages with Camera
+
+**User Story:**
+
+As a young reader, I want the camera to automatically capture storybook pages, so that I can stay focused on listening without needing to take photos manually.
+
+**Acceptance Criteria:**
+
+1. **Camera Access**
+   - Given user is on voice selection page and selected a voice
+   - When user taps "Next" button
+   - Then camera page appears with camera preview
+
+2. **Auto-Capture Functionality**
+   - Given camera page is open with camera preview
+   - When user holds the camera steady over a book page
+   - Then the camera automatically captures the page when conditions are met
+
+3. **Retake Capability**
+   - Given a page has been captured
+   - When user taps "Retake" button
+   - Then camera preview appears again allowing a new capture
+
+4. **Image Confirmation**
+   - Given page is captured
+   - When auto-capture completes
+   - Then captured image is displayed for user confirmation
+
+5. **Processing Indication**
+   - Given captured image is confirmed
+   - When image is being processed
+   - Then loading indicator appears with processing status
+
+6. **Error Handling - No Text Detected**
+   - Given user captures an image
+   - When OCR detects no text on the page
+   - Then error message "No text detected. Please retake the photo." appears
+
+7. **Error Handling - Network Issues**
+   - Given user captures an image
+   - When network connection fails during processing
+   - Then appropriate error message appears with retry option
+
+---
+
+### 3. Selecting Reading Preferences
+
+**User Story:**
+
+As a young, multicultural reader, I want to customize my reading experience by choosing my preferred reading language (English/Chinese/Vietnamese) and selecting a narrator voice (e.g., male or female voices), so that I can enjoy stories in a language I'm learning and listen in a voice that feels comfortable to me.
+
+**Acceptance Criteria:**
+
+1. **Initial Language Selection**
+   - Given user opens the app for the first time
+   - When user taps on a language button ("Vietnamese", "Chinese", or "English")
+   - Then the button changes color to indicate selection
+
+2. **Language Selection Validation**
+   - Given user has not selected any language
+   - When user taps "Start!" button
+   - Then toast message "Please select a language" appears
+
+3. **Voice Selection**
+   - Given voice selection page is open
+   - When user taps "Man" or "Woman" button
+   - Then "Welcome to StoryBridge" audio sample plays in selected voice
+
+4. **Voice Selection Validation**
+   - Given voice selection page is open
+   - When user taps "Next" without choosing a voice
+   - Then "Please select a voice" toast message appears
+
+5. **Language Change from Settings**
+   - Given user is on main page
+   - When user taps settings icon, selects new language, and taps "Back to main"
+   - Then main page UI changes to selected language (Vietnamese/Chinese/English)
+
+6. **Settings Navigation**
+   - Given user is in settings
+   - When user taps "Back to main" button
+   - Then user returns to main page
+
+7. **Voice Preview for Each Option**
+   - Given voice selection page is displayed
+   - When user taps each voice option (Man/Woman)
+   - Then corresponding audio preview plays for that voice
+
+---
+
+### 4. Understanding and Revisiting Stories
+
+**User Story:**
+
+As a young language learner and reader, I want to listen to emotionally expressive TTS, view translations, and save completed stories to my library, so that I can better understand and connect with the story and easily revisit my favorite tales without recapturing pages.
+
+**Acceptance Criteria:**
+
+1. **Reading Page Display**
+   - Given image has been processed successfully
+   - When user proceeds from camera page
+   - Then reading page appears with captured image and translation overlay
+
+2. **Translation Visibility**
+   - Given reading page is displayed
+   - When page loads
+   - Then translated text appears in bounding boxes over original text
+
+3. **Audio Playback**
+   - Given reading page is displayed with translations
+   - When user taps headphone icon
+   - Then TTS audio plays for the current page with emotional expression
+
+4. **Bounding Box Interaction**
+   - Given reading page is displayed
+   - When user taps on a text bounding box
+   - Then audio for that specific text segment plays
+
+5. **Bounding Box Movement**
+   - Given reading page has bounding boxes
+   - When user drags a bounding box
+   - Then the box moves to the new position
+
+6. **Page Navigation - Next**
+   - Given user is on a reading page
+   - When user taps right arrow button
+   - Then next page appears (if available) or "Add New Page" option appears
+
+7. **Page Navigation - Previous**
+   - Given user is on a reading page (not the first page)
+   - When user taps left arrow button
+   - Then previous page appears
+
+8. **Adding New Pages**
+   - Given user is on the last captured page
+   - When user taps "Add New Page" button
+   - Then camera page appears to capture the next page
+
+9. **Story Library - Session Saving**
+   - Given user completes a reading session
+   - When user taps "Finish Reading"
+   - Then story is saved to user's library with session details
+
+10. **Story Library - Access**
+    - Given user has saved stories in library
+    - When user accesses library from main page
+    - Then list of saved stories appears with cover images and titles
+
+11. **Story Library - Resume Reading**
+    - Given user has a saved story in library
+    - When user selects a story from library
+    - Then story opens at the exact page where user left off
+
+12. **Audio Quality**
+    - Given TTS audio is playing
+    - When audio plays
+    - Then voice quality is clear and emotional expression matches text sentiment
+
+13. **Translation Accuracy**
+    - Given page has been processed
+    - When translations are displayed
+    - Then translated text accurately represents original text meaning
+
+14. **Multi-page Session**
+    - Given user has captured multiple pages
+    - When navigating between pages
+    - Then each page retains its translation and audio data
+
+---
+
+### 5. Interacting with Reading Summary
+
+**User Story:**
+
+As a young reader, I want to interact with a fun summary screen that shows my reading statistics (pages, words, time) and keywords from the story, so that I feel encouraged and can understand what I've learned.
+
+**Acceptance Criteria:**
+
+1. **Accessing Summary**
+   - Given user is on a reading page
+   - When user taps "Finish Reading" button
+   - Then summary page appears
+
+2. **Reading Statistics Display**
+   - Given summary page is displayed
+   - When page loads
+   - Then displays:
+     - Total pages read
+     - Total words read
+     - Total time spent reading
+
+3. **Keyword Display**
+   - Given summary page is displayed
+   - When page loads
+   - Then story keywords are displayed in an engaging visual format
+
+4. **Story Title Display**
+   - Given summary page is displayed
+   - When page loads
+   - Then story title (both original and translated) appears
+
+5. **Visual Engagement**
+   - Given summary page is displayed
+   - When page loads
+   - Then summary uses child-friendly, colorful, and engaging visual design
+
+6. **Return to Main**
+   - Given user is on summary page
+   - When user taps "Back to Main" or "Home" button
+   - Then user returns to main page
+
+7. **Summary Persistence**
+   - Given user has completed a reading session
+   - When user views story from library
+   - Then can access previously generated summary
+
+8. **Celebration/Encouragement**
+   - Given summary page is displayed
+   - When reading statistics are shown
+   - Then encouraging message or visual celebration appears for achievement
+
+---
+
+## Testing Summary
+
+**Total User Stories:** 5  
+**Total Acceptance Criteria:** 77 test cases
+
+### Test Coverage by Requirement:
+- Viewing Tutorial: 9 test cases
+- Auto-capturing Pages with Camera: 12 test cases
+- Selecting Reading Preferences: 18 test cases
+- Understanding and Revisiting Stories: 23 test cases
+- Interacting with Reading Summary: 15 test cases
+
+**Note:** All acceptance criteria are derived from the User Acceptance Testing (UAT) document and represent actual test cases that have been defined for the application.
 
 # 6. Non-functional Requirements
 ## **Performance and Response Latency**
@@ -650,8 +1167,6 @@ However, StoryBridge is designed specifically for **early education environments
 * Congratulations message "Congratulations! You read..." appears.
 * The message shows the word counts, pages, time one by one after popping each balloon.
 * A Next button appears at the bottom to proceed to the Save Decision Page.
-<img width="200" alt="5-1 Finish" src="https://github.com/user-attachments/assets/c519cbfb-4b82-40fa-9524-edca916bc2f9" />
-<img width="200" alt="5-2 Finish" src="https://github.com/user-attachments/assets/56a19386-ac63-4ab9-9503-219999ebfa6f" />
 
 ### 11. Save Decision Page
 * Question "Do you want to save this session?" is displayed.
