@@ -672,7 +672,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
   - `@GET("/session/reload") reloadSession(@Query("user_id") userId: String, @Query("started_at") startedAt: String, @Query("page_index") pageIndex: Int): Response<ReloadSessionResponse>`
   - `@GET("/session/reload_all") reloadAllSession(@Query("user_id") userId: String, @Query("started_at") startedAt: String): Response<ReloadAllSessionResponse>`
   - `@POST("/session/discard") discardSession(@Body request: DiscardSessionRequest): Response<DiscardSessionResponse>`
-
+  - `@POST("/process/word_picker") pickWords(@Body request: WordPickerRequest): Response<WordPickerResponse>`
 - **Request Data Classes:**
 
 **StartSessionRequest:**
@@ -1488,7 +1488,7 @@ DecideSaveActivity
 - **POST** `/process/upload_cover/` - Upload cover image
 - **GET** `/process/check_ocr/` - Check OCR processing status
 - **GET** `/process/check_tts/` - Check TTS processing status
-
+- **GET** `/process/word_picker/` - Get keywords from session
 ### **Page Endpoints**
 
 - **GET** `/page/get_image/` - Get page image
