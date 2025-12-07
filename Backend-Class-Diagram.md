@@ -174,7 +174,7 @@ This document contains a comprehensive list of all classes, methods, and relatio
 * GET /process/check_ocr
 * GET /process/check_tts
 * POST /process/upload_cover
-
+* POST /process/word_picker
 ---
 
 ## 7. KEY FEATURES AND PATTERNS
@@ -206,3 +206,10 @@ This document contains a comprehensive list of all classes, methods, and relatio
 - Supports English, Chinese, and Vietnamese
 - Removes detected profanity words using regex pattern matching
 - Transparent to API consumers (no changes to response format)
+
+### 7.6 Key Vocabulary Extraction
+- Extracts 3 important words using an LLM.
+- Activates only when the translated text has 20+ words.
+- For each word, the system provides the original form and its Korean meaning.
+- Stored in the session and shown to the user at session end for quick review.
+
