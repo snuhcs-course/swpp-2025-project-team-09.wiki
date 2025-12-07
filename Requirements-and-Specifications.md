@@ -173,7 +173,7 @@ Test cases are categorized as:
 
 #### Positive Test Cases
 
-1. **Viewing Tutorial**
+- **Viewing Tutorial**
    - **Given:** User taps "English" button
    - **When:** Tap “Start!” button from the language selection page
    - **Then:** Tutorial page appears
