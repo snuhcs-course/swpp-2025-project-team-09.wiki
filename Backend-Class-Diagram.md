@@ -1,6 +1,6 @@
 # StoryBridge Backend Class Diagram Information
 
-<img width="1000" alt="Backend Class diagram" src="https://github.com/user-attachments/assets/17c7a6e7-ea26-4fbd-aec0-2a471c252e0c" />
+<img width="1000" alt="Backend Class diagram" src="https://github.com/user-attachments/assets/9199fa9c-294e-42ed-918b-f7fff8f48eb3" />
 
 ## Overview
 This document contains a comprehensive list of all classes, methods, and relationships for the StoryBridge backend codebase. This information is suitable for creating a detailed class diagram.
