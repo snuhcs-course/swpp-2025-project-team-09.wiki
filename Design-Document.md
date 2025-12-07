@@ -37,7 +37,7 @@
     - [**Backend (Django – Modular Layered)**](#backend-django--modular-layered)
     - [Acceptance Testing (UAT)](#acceptance-testing-uat)
   - [3.3 Coverage (Testing Schedule \& Trigger)](#33-coverage-testing-schedule--trigger)
-    - [Overall FE Test Coverage (Jacoco, 25.12.01)](#overall-fe-test-coverage-jacoco-251201)
+    - [Overall FE Test Coverage (Jacoco, 25.12.07)](#overall-fe-test-coverage-jacoco-251207)
     - [Trigger](#trigger)
     - [Coverage Breakdown](#coverage-breakdown)
     - [Covered Components](#covered-components)
@@ -61,6 +61,7 @@
 |Rev 1.4|2025-11-2|Api specification & testing plan update|
 |Rev 1.5|2025-11-16|Class Digram, Database model, api specification, Testing plan & result update|
 |Rev 1.6|2025-12-01|FE Testing result update|
+|Rev 1.7|2025-12-07|FE Testing result final update|
 
 # 2. System Design
 ## 2.1 System Architecture
@@ -1253,44 +1254,56 @@ StoryBridge adopts the **MVVM (Model–View–ViewModel)** architecture for the 
 
 ## 3.3 Coverage (Testing Schedule & Trigger)
 
-### Overall FE Test Coverage (Jacoco, 25.12.01)
-<img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/8317a02e-3d56-43f4-b740-44ec1871feaa" />
+### Overall FE Test Coverage (Jacoco, 25.12.07)
+
+**Unit & Integration test**
+
+<img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/36c2023a-a0d2-4c51-9866-23781eb87061" />
 
 - **Instruction(Line) Coverage:** 80% (Meets the criteria)
-- **Branch Coverage:** 52%
+- **Branch Coverage:** 54%
 
-<img width="625" height="107" alt="image" src="https://github.com/user-attachments/assets/39c3f5b9-9ade-45cc-8cd5-e0d32d05e82a" />
+**Unit test(data, network packages) only**
 
-- **Only unit(data, network packages) test:** 88% (Meets the criteria)
+<img width="625" height="500" alt="image" src="https://github.com/user-attachments/assets/d38c0c78-e79a-47f5-8811-11d83ca59414" />
+
+- **Instruction(Line) Coverage:** 91% (Meets the criteria)
+- **Branch Coverage:** 63%
 
 ### Trigger
-Run `./gradlew clean jacocoTestReport` with a real device connected.  
+**Unit & Integration test**
 
-After execution, the Jacoco coverage report can be viewed at:
+- Run `./gradlew clean jacocoTestReport` with a real device connected.  
+
+- After execution, the Jacoco coverage report can be viewed at:
 `app/build/reports/jacoco/jacocoTestReport/html/index.html`
+
+**Unit test only**
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/3db39a9a-dca9-492f-8573-c15b4e8168a5" />
+
+- Change test configuration: `Modify Run configuration > Specify packages > only select data, ntework packages (w/o ui package)`
+- Then `Run unit test`
 
 ### Coverage Breakdown
 | Test Type | Description | Coverage Contribution |
 |----------|-------------|-----------------------|
 | **Local Unit Test – Parsing** | Gson parsing tests for OCR/TTS/Session/Page response models | High (100%) |
-| **Local Unit Test – ViewModel** | StateFlow transitions, error handling | High (100%) except branch coverage(50%) |
-| **Local Unit Test – Repository** | Retrofit + MockWebServer endpoint tests | Medium |
-| **UI Instrumentation Test - Activity(View, ViewModelFactory)** | Espresso test on real device (navigation, visibility, button logic) | Low (UI tests have lower branch tracking) |
+| **Local Unit Test – ViewModel** | StateFlow transitions, error handling | High (100%) except branch coverage |
+| **Local Unit Test – Repository** | Retrofit + MockWebServer endpoint tests | High |
+| **UI Instrumentation Test - Activity(View, ViewModelFactory)** | Espresso test on real device (navigation, visibility, button logic) | Medium except branch coverage |
 
 - Repository test
-<img width="750" height="120" alt="image" src="https://github.com/user-attachments/assets/28f226c4-9115-440f-a636-649bd4a0db19" />
+<img width="750" height="120" alt="image" src="https://github.com/user-attachments/assets/f177cdea-d6be-44bb-8650-7844d14ff1ea" />
 
-- MVVM test example 1 - Main page
-<img width="750" height="120" alt="image" src="https://github.com/user-attachments/assets/8f270472-962a-43c7-8b62-4599dbde9e93" />
-
-- MVVM test example 2 - Reading page
-<img width="750" height="150" alt="image" src="https://github.com/user-attachments/assets/d11cd2ae-a037-437a-9d74-e0f7fa15ab80" />
+- MVVM test example - Main page
+<img width="750" height="120" alt="image" src="https://github.com/user-attachments/assets/f71f0b24-08b5-4ede-83a1-a18e62d8cc55" />
 
 ### Covered Components
 - Retrofit data models (OCR, TTS, Session, Page)
-- ViewModel state machines (DecideSaveViewModel)
+- ViewModel state machines (e.g., DecideSaveViewModel)
 - Repository API logic and HTTP edge cases
-- Activity-level UI flows (Save / Discard flow)
+- Activity-level UI flows (Camera, Reading, Save / Discard flow)
 
 ### Known Gaps / Future Improvements
 - CameraX / MLKit pipeline excluded from coverage
