@@ -1167,6 +1167,9 @@ As a young reader, I want to interact with a fun summary screen that shows my re
 * Congratulations message "Congratulations! You read..." appears.
 * The message shows the word counts, pages, time one by one after popping each balloon.
 * A Next button appears at the bottom to proceed to the Save Decision Page.
+<img width="200" alt="tutorial_9" src="https://github.com/user-attachments/assets/cb295ac2-5fd3-455d-9fb1-00bca7c9bbc1" />
+<img width="200" alt="tutorial_10" src="https://github.com/user-attachments/assets/71a10824-f996-483b-80ac-f207d3b3dfb2" />
+
 
 ### 11. Save Decision Page
 * Question "Do you want to save this session?" is displayed.
