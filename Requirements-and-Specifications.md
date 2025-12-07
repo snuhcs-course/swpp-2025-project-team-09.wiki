@@ -57,9 +57,9 @@ This intentional direction fosters linguistic and cognitive growth. A strong hom
 - Visual reading progress
 
 **5. Story Library**
-- Automatic session saving
+- Session saving
 - Cover image storage
-- Session metadata (title, translated title, timestamps)
+- Session metadata (title, translated title, date created)
 - Easy access to past stories
 
 **6. Reading Analytics**
@@ -67,10 +67,10 @@ This intentional direction fosters linguistic and cognitive growth. A strong hom
 - Total words read counting
 - Reading time measurement
 - Story keyword extraction
-- Visual summary presentation
+- Interactive summary presentation
 
 **7. Onboarding & Preferences**
-- Interactive tutorial (10 screens)
+- Tutorial (10 screens)
 - Language selection (initial and changeable)
 - Voice preference selection
 - Settings management
@@ -127,7 +127,7 @@ However, StoryBridge is designed specifically for **early education environments
 # 5. Functional Requirements
 ## 5.1 Summary
 * The user persona is a multicultural child who is a 5-year-old child in a Korean kindergarten.
-* The total number of required test cases is 77.
+* The total number of test cases is 77.
 
 ## 5.2 Main Test Cases
 
@@ -152,11 +152,6 @@ Test cases are categorized as:
 
 #### Positive Test Cases
 
-- **Selecting Reading Preferences**
-   - **Given:** User opens the app for the first time
-   - **When:** Tap "English" button
-   - **Then:** The button changes color
-
 -  **Viewing Tutorial**
    - **Given:** User taps "English" button
    - **When:** Tap “Start!” button from the language selection page
@@ -166,7 +161,7 @@ Test cases are categorized as:
 
 -  **Selecting Reading Preferences**
    - **Given:** User opens the app for the first time
-   - **When:** Tap "Start"' button without selecting a language 
+   - **When:** Tap "Start" button without selecting a language 
    - **Then:** See toast message "Please select a language first"
 
 ---
@@ -191,22 +186,10 @@ Test cases are categorized as:
 
 #### Positive Test Cases
 
--  **Selecting Reading Preferences**
-   - **Given:** User is on the main page
-   - **When:** Tap "Start New Reading" button
-   - **Then:** Voice selection page appears
-
 -  **Understanding and Revisiting Stories**
    - **Given:** The main page shows the newly saved session
    - **When:** Tap the book cover
    - **Then:** Loading page appears and then the reading page opens
-
-#### Negative Test Cases
-
-- **Auto-capturing Pages with Camera**
-   - **Given:** "Too blurry!" box appears
-   - **When:** Tap "Cancel" button
-   - **Then:** Main page appears
 
 ---
 
@@ -221,16 +204,6 @@ Test cases are categorized as:
    - **Given:** User taps the settings icon
    - **When:** Tap "Vietnamese" button then "Back to main" button
    - **Then:** The main page is in Vietnamese
-
--  **Selecting Reading Preferences**
-   - **Given:** User taps the settings icon
-   - **When:** Tap "Chinese" button then "Back to main" button
-   - **Then:** The main page is in Chinese
-
--  **Selecting Reading Preferences**
-   - **Given:** User taps the settings icon
-   - **When:** Tap "English" button then "Back to main" button
-   - **Then:** The main page is in English
 
 ---
 
@@ -314,8 +287,6 @@ Test cases are categorized as:
    - **Given:** Congratulations page is open
    - **When:** Tap on card
    - **Then:** The card shows the Korean translation
-
-
 ---
 
 ## 5.3 User Story & Acceptance Criteria
@@ -464,57 +435,52 @@ As a young language learner and reader, I want to listen to emotionally expressi
    - When user taps headphone icon
    - Then TTS audio plays for the current page with emotional expression
 
-4. **Bounding Box Interaction**
-   - Given reading page is displayed
-   - When user taps on a text bounding box
-   - Then audio for that specific text segment plays
-
-5. **Bounding Box Movement**
+4. **Bounding Box Movement**
    - Given reading page has bounding boxes
    - When user drags a bounding box
    - Then the box moves to the new position
 
-6. **Page Navigation - Next**
+5. **Page Navigation - Next**
    - Given user is on a reading page
    - When user taps right arrow button
-   - Then next page appears (if available) or "Add New Page" option appears
+   - Then next page appears
 
-7. **Page Navigation - Previous**
+6. **Page Navigation - Previous**
    - Given user is on a reading page (not the first page)
    - When user taps left arrow button
    - Then previous page appears
 
-8. **Adding New Pages**
-   - Given user is on the last captured page
+7. **Adding New Pages**
+   - Given user is on the reading page and the top and bottom navigation bars are shown
    - When user taps "Add New Page" button
    - Then camera page appears to capture the next page
 
-9. **Story Library - Session Saving**
+8. **Story Library - Session Saving**
    - Given user completes a reading session
    - When user taps "Finish Reading"
-   - Then story is saved to user's library with session details
+   - Then the save/discard page opens
 
-10. **Story Library - Access**
+9. **Story Library - Access**
     - Given user has saved stories in library
     - When user accesses library from main page
     - Then list of saved stories appears with cover images and titles
 
-11. **Story Library - Resume Reading**
+10. **Story Library - Resume Reading**
     - Given user has a saved story in library
     - When user selects a story from library
-    - Then story opens and is how the user left off
+    - Then story opens
 
-12. **Audio Quality**
+11. **Audio Quality**
     - Given TTS audio is playing
     - When audio plays
     - Then voice quality is clear and emotional expression matches text sentiment
 
-13. **Translation Accuracy**
+12. **Translation Accuracy**
     - Given page has been processed
     - When translations are displayed
     - Then translated text accurately represents original text meaning
 
-14. **Multi-page Session**
+13. **Multi-page Session**
     - Given user has captured multiple pages
     - When navigating between pages
     - Then each page retains its translation and audio data
